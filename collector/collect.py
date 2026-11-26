@@ -144,8 +144,8 @@ def add_details(evs, f):
 # --------------------------------------------------------------------------- Aufbereiten
 # Orte mit festem Schwerpunkt: gilt fuer Sammelquellen (Songkick, rausgegangen, muenchen.de ...)
 VENUE_CATS = [
-    (r"\bNUTS\b|Kulturfabrik|Gimplkeller|Jazzkeller|Live ?Club|Rockfabrik|Chiemsee Summer|Summerjam", ["musik-modern"]),
-    (r"Villa Sawallisch|Sawallisch|Festspielhaus Erl|Gut Immling|Konzertrotunde|Spiegelsaal", ["musik-klassisch"]),
+    (r"\bNUTS\b|Kulturfabrik|Gimplkeller|Jazzkeller|Live ?Club|Rockfabrik|Chiemsee Summer|Summerjam", ["musik"]),
+    (r"Villa Sawallisch|Sawallisch|Festspielhaus Erl|Gut Immling|Konzertrotunde|Spiegelsaal", ["musik"]),
     (r"Bauernbühne|Bauerntheater|Volksbühne|Theater Wasserburg|Theater im Ballhaus", ["theater"]),
     (r"Kloster Seeon|Kulturforum Klosterkirche|KU'?KO|Kultur- und Kongresszentrum|\bk1\b|Heftersaal", []),
 ]

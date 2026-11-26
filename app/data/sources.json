@@ -137,7 +137,7 @@
   "name": "NUTS – Die Kulturfabrik Traunstein",
   "url": "https://www.nuts-diekulturfabrik.de/veranstaltungen.php",
   "categories": [
-   "musik-modern"
+   "musik"
   ],
   "region": "Traunstein",
   "active": true,
@@ -154,7 +154,7 @@
   "name": "Herrenchiemsee Festspiele",
   "url": "https://herrenchiemsee-festspiele.de/programm-karten/",
   "categories": [
-   "musik-klassisch"
+   "musik"
   ],
   "region": "Herrenchiemsee",
   "active": true,
@@ -183,7 +183,7 @@
   "name": "Immling Festival (Gut Immling)",
   "url": "https://www.immling.de/de",
   "categories": [
-   "musik-klassisch"
+   "musik"
   ],
   "region": "Halfing",
   "active": true,
@@ -200,7 +200,7 @@
   "name": "Tiroler Festspiele Erl",
   "url": "https://www.tiroler-festspiele.at/spielplan-karten",
   "categories": [
-   "musik-klassisch"
+   "musik"
   ],
   "region": "Erl",
   "active": true,
@@ -250,7 +250,7 @@
   "name": "DAV Sektion Rosenheim",
   "url": "https://www.dav-rosenheim.de/",
   "categories": [
-   "gruppen"
+   "sport"
   ],
   "region": "Rosenheim",
   "active": true,

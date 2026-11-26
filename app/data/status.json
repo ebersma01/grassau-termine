@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-26T12:23:42+01:00",
- "total": 2156,
+ "generated": "2026-11-26T14:28:18+01:00",
+ "total": 2459,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2152,
-   "events": 2034,
+   "found": 2154,
+   "events": 2036,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 25,
-   "events": 23,
+   "found": 423,
+   "events": 395,
    "ok": true,
    "error": null
   },
