@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-26T14:28:18+01:00",
- "total": 2459,
+ "generated": "2026-11-26T14:39:06+01:00",
+ "total": 3396,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,10 +13,10 @@
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 0,
+   "found": 10,
    "events": 0,
    "ok": false,
-   "error": "keine Termine erkannt"
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
    "id": "achental",
@@ -37,8 +37,8 @@
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 423,
-   "events": 395,
+   "found": 1605,
+   "events": 1491,
    "ok": true,
    "error": null
   },
