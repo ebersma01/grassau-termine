@@ -1,0 +1,512 @@
+{
+"83119 obing": {
+"address": "83119, Obing, Obing (VGem), Landkreis Traunstein, Bayern, Deutschland",
+"lat": 48.01419,
+"lng": 12.40058
+},
+"83224 grassau": {
+"address": "83224, Grassau, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.78342,
+"lng": 12.45486
+},
+"83224 rottau": {
+"address": "Rottau, Grassau, Landkreis Traunstein, Bayern, 83224, Deutschland",
+"lat": 47.79462,
+"lng": 12.41369
+},
+"83236 übersee": {
+"address": "83236, Übersee, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.82677,
+"lng": 12.47746
+},
+"83242 reit im winkl": {
+"address": "83242, Reit im Winkl, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.66764,
+"lng": 12.52101
+},
+"83246 oberwössen": {
+"address": "Oberwössen, Unterwössen, Landkreis Traunstein, Bayern, 83246, Deutschland",
+"lat": 47.70888,
+"lng": 12.4812
+},
+"83246 unterwössen": {
+"address": "83246, Unterwössen, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.72005,
+"lng": 12.47134
+},
+"83250 marquartstein": {
+"address": "83250, Marquartstein, Marquartstein (VGem), Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.75773,
+"lng": 12.45142
+},
+"83256 frauenchiemsee": {
+"address": "Chiemsee, Breitbrunn am Chiemsee (VGem), Landkreis Rosenheim, Bayern, Deutschland",
+"lat": 47.87419,
+"lng": 12.42627
+},
+"83259 schleching": {
+"address": "83259, Schleching, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.72185,
+"lng": 12.38307
+},
+"83278 traunstein": {
+"address": "83278, Gemarkung Traunstein, Traunstorf, Traunstein, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.87964,
+"lng": 12.64398
+},
+"83278 traunstein-wolkersdorf": {
+"address": "Straßenmeisterei Traunstein, Unterhaid, Gemarkung Wolkersdorf, Traunstorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86956,
+"lng": 12.61899
+},
+"83301 traunreut": {
+"address": "83301, Traunreut, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.95562,
+"lng": 12.58292
+},
+"83317 teisendorf": {
+"address": "83317, Teisendorf, Landkreis Berchtesgadener Land, Bayern, Deutschland",
+"lat": 47.85495,
+"lng": 12.8189
+},
+"83334 inzell": {
+"address": "83334, Inzell, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.76821,
+"lng": 12.76829
+},
+"83339 chieming": {
+"address": "83339, Chieming, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.91409,
+"lng": 12.53941
+},
+"83346 bergen": {
+"address": "83346, Bergen, Bergen (VGem), Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.79401,
+"lng": 12.57275
+},
+"83352 altenmarkt a. d. alz": {
+"address": "83352, Altenmarkt an der Alz, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 48.00207,
+"lng": 12.5058
+},
+"83355 grabenstätt": {
+"address": "83355, Grabenstätt, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.84546,
+"lng": 12.55045
+},
+"83358 seebruck": {
+"address": "83358, Seeon-Seebruck, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.93812,
+"lng": 12.4557
+},
+"83367 petting, traunstein": {
+"address": "83367, Petting, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.90379,
+"lng": 12.8221
+},
+"83370 seeon": {
+"address": "83370, Seeon-Seebruck, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.97223,
+"lng": 12.45914
+},
+"83413 fridolfing": {
+"address": "83413, Fridolfing, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.99435,
+"lng": 12.82275
+},
+"83530 schnaitsee": {
+"address": "83530, Schnaitsee, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 48.07869,
+"lng": 12.39391
+},
+"alpengasthof hindenburghütte, reit im winkl": {
+"address": "Alpengasthof Hindenburghütte, Alpenstraße, Seegatterl, Reit im Winkl, Landkreis Traunstein, Bayern, 83242, Deutschland",
+"lat": 47.64666,
+"lng": 12.50154
+},
+"alte rathaussstraße 22, 83209 prien am chiemsee": null,
+"am anger 1, 83358 seebruck": {
+"address": "Heinrich Kirchner Galerie, 1, Am Anger, Graben, Seebruck, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
+"lat": 47.93452,
+"lng": 12.47451
+},
+"aschau i.chiemgau": {
+"address": "Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
+"lat": 47.74347,
+"lng": 12.30153
+},
+"bad endorf": {
+"address": "Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
+"lat": 47.90641,
+"lng": 12.30137
+},
+"bahnhofsplatz 14, 83512 wasserburg": {
+"address": "Ehem. Stadtbahnhof Wasserburg, 14, Bahnhofsplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06264,
+"lng": 12.22696
+},
+"bahnhofstraße 41, 83093 bad endorf": {
+"address": "41, Bahnhofstraße, Kurf, Antwort, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
+"lat": 47.9058,
+"lng": 12.30153
+},
+"bergstation gondelbahn, reit im winkl": null,
+"bernau": {
+"address": "Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.81163,
+"lng": 12.37339
+},
+"bernau a. chiemsee": {
+"address": "Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.81163,
+"lng": 12.37339
+},
+"brandhofen  4, 83367 petting, traunstein": {
+"address": "Brandhofen, Petting, Landkreis Traunstein, Bayern, 83367, Deutschland",
+"lat": 47.92033,
+"lng": 12.83173
+},
+"bruckgasse 2, 83512 wasserburg": {
+"address": "2, Bruckgasse, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06001,
+"lng": 12.23228
+},
+"chieming": {
+"address": "Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
+"lat": 47.89426,
+"lng": 12.53815
+},
+"chieming-ising": {
+"address": "Ising, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
+"lat": 47.92468,
+"lng": 12.5055
+},
+"deutschland, rosenheim": {
+"address": "Rosenheim, Bayern, Deutschland",
+"lat": 47.85579,
+"lng": 12.1273
+},
+"dorfstraße 24, 83246 oberwössen": {
+"address": "Dorfstraße, Oberwössen, Brem, Oberwössen, Unterwössen, Landkreis Traunstein, Bayern, 83246, Deutschland",
+"lat": 47.70777,
+"lng": 12.4806
+},
+"dämpft farbe und entfernt blinzeln, marquartstein": null,
+"eglseer feld 2, 83370 seeon": null,
+"erlenstraße 14, 83233 bernau a. chiemsee": {
+"address": "Hallenbad BernaMare, 14, Erlenstraße, Bergham, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.80819,
+"lng": 12.37866
+},
+"fasanenweg 6, 83413 fridolfing": {
+"address": "Fasanenweg, Engelschalling, Götzing, Fridolfing, Landkreis Traunstein, Bayern, 83413, Deutschland",
+"lat": 47.98462,
+"lng": 12.80181
+},
+"festsaal, reit im winkl": {
+"address": "Festsaal, Tiroler Straße, Unterbichl, Reit im Winkl, Landkreis Traunstein, Bayern, 83242, Deutschland",
+"lat": 47.67539,
+"lng": 12.46574
+},
+"frauenchiemsee": {
+"address": "Chiemsee, Breitbrunn am Chiemsee (VGem), Landkreis Rosenheim, Bayern, Deutschland",
+"lat": 47.87419,
+"lng": 12.42627
+},
+"geigelsteinstraße  55, 83259 schleching": {
+"address": "55, Geigelsteinstraße, Ettenhausen, Schleching, Landkreis Traunstein, Bayern, 83259, Deutschland",
+"lat": 47.70418,
+"lng": 12.3786
+},
+"grassau": {
+"address": "Grassau, Landkreis Traunstein, Bayern, 83224, Deutschland",
+"lat": 47.77946,
+"lng": 12.4538
+},
+"grassauer str.  1, 83224 rottau": {
+"address": "Gasthof Messerschmied, 1, Grassauer Straße, Rottau, Grassau, Landkreis Traunstein, Bayern, 83224, Deutschland",
+"lat": 47.79371,
+"lng": 12.41209
+},
+"hammerergraben 29, 83246 oberwössen": {
+"address": "Atelier Moni Stein, 29, Hammerergraben, Brem, Oberwössen, Unterwössen, Landkreis Traunstein, Bayern, 83246, Deutschland",
+"lat": 47.71232,
+"lng": 12.48604
+},
+"hauptstraße 18, 83527 haag, wasserburg am inn": null,
+"herrengasse 10, 83512 wasserburg": {
+"address": "10, Herrengasse, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06098,
+"lng": 12.23232
+},
+"herrengasse 10, 83512 wasserburg am inn": {
+"address": "10, Herrengasse, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06098,
+"lng": 12.23232
+},
+"hochschulstr. 1, 83024 rosenheim": {
+"address": "1, Hochschulstraße, Scharn, Unterfürstätt, Westerndorf St. Peter, Rosenheim, Baiern (VGem Glonn), Bayern, 83024, Deutschland",
+"lat": 47.86712,
+"lng": 12.10911
+},
+"hochschulstraße 1, 83024 rosenheim": {
+"address": "1, Hochschulstraße, Scharn, Unterfürstätt, Westerndorf St. Peter, Rosenheim, Baiern (VGem Glonn), Bayern, 83024, Deutschland",
+"lat": 47.86712,
+"lng": 12.10911
+},
+"im zentrum von reit im winkl": null,
+"innstraße 52, 83088 kiefersfelden": {
+"address": "Industriemuseum Blaahaus, 52, Innstraße, Unterkiefer, Kiefersfelden, Landkreis Rosenheim, Bayern, 83088, Deutschland",
+"lat": 47.60746,
+"lng": 12.19508
+},
+"josef-heigenmooser-str. 45, 83339 chieming": {
+"address": "Grundschule und Mittelschule, 45, Josef-Heigenmooser-Straße, Egerer, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
+"lat": 47.89923,
+"lng": 12.53777
+},
+"kampenwandstr. 77c, 83229 aschau i.chiemgau": {
+"address": "77c, Kampenwandstraße, Brückl, Hohenaschau, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
+"lat": 47.7664,
+"lng": 12.32449
+},
+"kiefersfelden": {
+"address": "Kiefersfelden, Landkreis Rosenheim, Bayern, 83088, Deutschland",
+"lat": 47.61384,
+"lng": 12.18878
+},
+"kienberger str.  5, 83119 obing": {
+"address": "Gemeinde Obing, 5, Kienberger Straße, Pfaffing, Obing, Obing (VGem), Landkreis Traunstein, Bayern, 83119, Deutschland",
+"lat": 48.00144,
+"lng": 12.40661
+},
+"kloster seeon, mesnerhaus": null,
+"klosterweg 1, 83370 seeon": {
+"address": "Kloster Seeon, Kultur- und Bildungszentrum des Bezirks Oberbayern, 1, 2, Klosterweg, Bräuhausen, Weinberg, Klosterseeon, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83370, Deutschland",
+"lat": 47.97474,
+"lng": 12.44771
+},
+"klosterweg 1, 83370 seeon-seebruck": {
+"address": "Kloster Seeon, Kultur- und Bildungszentrum des Bezirks Oberbayern, 1, 2, Klosterweg, Bräuhausen, Weinberg, Klosterseeon, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83370, Deutschland",
+"lat": 47.97474,
+"lng": 12.44771
+},
+"kolpingstraße 8, 83301 traunreut": {
+"address": "8, Kolpingstraße, Stocket, Weisbrunn, St. Georgen, Traunreut, Landkreis Traunstein, Bayern, 83301, Deutschland",
+"lat": 47.96492,
+"lng": 12.582
+},
+"marienplatz 2, 83512 wasserburg": {
+"address": "Rathaus, 2, Marienplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06121,
+"lng": 12.23301
+},
+"marienplatz 25, 83512 wasserburg": {
+"address": "25, Marienplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06021,
+"lng": 12.23213
+},
+"marienplatz 4, 83512 wasserburg": {
+"address": "Frauenkirche, 4, Marienplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06088,
+"lng": 12.2329
+},
+"marktplatz 6, 83530 schnaitsee": {
+"address": "Schnaitseer Wirth, 6, Marktplatz, Bergham, Schnaitsee, Landkreis Traunstein, Bayern, 83530, Deutschland",
+"lat": 48.07122,
+"lng": 12.37018
+},
+"max-josefs-platz 4, 83022 rosenheim": {
+"address": "Ellmaierhaus, 4, Max-Josefs-Platz, Innenstadt, Rosenheim, Bayern, 83022, Deutschland",
+"lat": 47.85509,
+"lng": 12.12649
+},
+"mozartstraße 14, 83308 trostberg": {
+"address": "14, Mozartstraße, Ort, Trostberg, Landkreis Traunstein, Bayern, 83308, Deutschland",
+"lat": 48.024,
+"lng": 12.55637
+},
+"niederfeldweg 26 a, 83246 unterwössen": {
+"address": "Heser - Farben und Basteln, 26a, Niederfeldweg, Hamprechtsau, Unterwössen, Landkreis Traunstein, Bayern, 83246, Deutschland",
+"lat": 47.74083,
+"lng": 12.45536
+},
+"nuts - die kulturfabrik - crailsheimstraße 12 - 83278 traunstein": {
+"address": "NUTS - Die Kulturfabrik, 12, Crailsheimstraße, Wochinger Spitz, Empfing, Gemarkung Traunstein, Seiboldsdorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86856,
+"lng": 12.63963
+},
+"oberaudorf": {
+"address": "Oberaudorf, Landkreis Rosenheim, Bayern, 83080, Deutschland",
+"lat": 47.6631,
+"lng": 12.11186
+},
+"poststraße  1, 83317 teisendorf": {
+"address": "1, Poststraße, Parmbichl, Oed, Teisendorf, Landkreis Berchtesgadener Land, Bayern, 83317, Deutschland",
+"lat": 47.84853,
+"lng": 12.82334
+},
+"prandtnerstraße  3, 83278 traunstein": {
+"address": "Staatliche Berufsschule II Traunstein, 3, Prandtnerstraße, Wartberghöhe, Empfing, Gemarkung Traunstein, Seiboldsdorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.8651,
+"lng": 12.63606
+},
+"prien am chiemsee": {
+"address": "Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.85417,
+"lng": 12.34555
+},
+"pullacher str.  14, 83358 seebruck": {
+"address": "EDEKA, 14, Pullacher Straße, Gewerbegebiet Seebruck, Graben, Seebruck, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
+"lat": 47.94056,
+"lng": 12.47915
+},
+"pürstlingstr. 47 a, 83024 rosenheim": {
+"address": "Tenniscenter Rosenheim, 47a, Pürstlingstraße, Scharn, Unterfürstätt, Fürstätt, Rosenheim, Baiern (VGem Glonn), Bayern, 83024, Deutschland",
+"lat": 47.86466,
+"lng": 12.10083
+},
+"raiffeisenplatz 4, 83346 bergen": {
+"address": "4, Raiffeisenplatz, Stocka, Bergen, Bergen (VGem), Landkreis Traunstein, Bayern, 83346, Deutschland",
+"lat": 47.8068,
+"lng": 12.59145
+},
+"rathausplatz 1, 83233 bernau": {
+"address": "Rathausplatz, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.81425,
+"lng": 12.37598
+},
+"rathausplatz 1, 83233 bernau a. chiemsee": {
+"address": "Rathausplatz, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.81425,
+"lng": 12.37598
+},
+"rathausplatz 5, 83088 kiefersfelden": {
+"address": "Innsola, 5, Rathausplatz, Rain, Kiefersfelden, Landkreis Rosenheim, Bayern, 83088, Deutschland",
+"lat": 47.61235,
+"lng": 12.18979
+},
+"rathausstraße 24, 83022 rosenheim": {
+"address": "Lokschuppen, 24, Rathausstraße, Innenstadt, Rosenheim, Bayern, 83022, Deutschland",
+"lat": 47.85266,
+"lng": 12.12825
+},
+"rosenheim": {
+"address": "Rosenheim, Bayern, Deutschland",
+"lat": 47.85579,
+"lng": 12.1273
+},
+"rosenheimer str. 14 a, 83080 oberaudorf": {
+"address": "14a, Rosenheimer Straße, Hoffeld, Niederaudorf, Oberaudorf, Landkreis Rosenheim, Bayern, 83080, Deutschland",
+"lat": 47.64933,
+"lng": 12.17247
+},
+"salinenweg  83, 83334 inzell": {
+"address": "83, Salinenweg, Wien, Gschwall, Inzell, Landkreis Traunstein, Bayern, 83334, Deutschland",
+"lat": 47.77946,
+"lng": 12.72192
+},
+"scheibenstr. 18, 83278 traunstein": {
+"address": "18, Scheibenstraße, Vorberg, Baumgarten, Gemarkung Traunstein, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86966,
+"lng": 12.65254
+},
+"schloßstrasse 15, 83355 grabenstätt": {
+"address": "Rathaus Grabenstätt, 15, Schloßstraße, Unteraschau, Winkl, Grabenstätt, Landkreis Traunstein, Bayern, 83355, Deutschland",
+"lat": 47.84291,
+"lng": 12.54369
+},
+"schwimmbadstrasse 10, 83334 inzell": {
+"address": "Schwimmbadstraße, Unterrain, Eck, Inzell, Landkreis Traunstein, Bayern, 83334, Deutschland",
+"lat": 47.7659,
+"lng": 12.75172
+},
+"schwimmbadstraße 10, 83334 inzell": {
+"address": "Schwimmbadstraße, Unterrain, Eck, Inzell, Landkreis Traunstein, Bayern, 83334, Deutschland",
+"lat": 47.7659,
+"lng": 12.75172
+},
+"schützing 1, 83339 chieming": {
+"address": "Urlaubshof Kirchmaier, 1, Schützing, Stöttham, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
+"lat": 47.90643,
+"lng": 12.50914
+},
+"seeberg 1, 83367 petting, traunstein": {
+"address": "1, Seeberg, Hainz am See, Petting, Landkreis Traunstein, Bayern, 83367, Deutschland",
+"lat": 47.91737,
+"lng": 12.79597
+},
+"seebruck": {
+"address": "Seebruck, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
+"lat": 47.93402,
+"lng": 12.47833
+},
+"seeon": {
+"address": "Seeon, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83370, Deutschland",
+"lat": 47.97657,
+"lng": 12.45987
+},
+"seeon kloster": {
+"address": "Seeon, Kloster, St 2094, Bräuhausen, Scheitzenberg, Klosterseeon, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83370, Deutschland",
+"lat": 47.97302,
+"lng": 12.44437
+},
+"seiboldsdorfer mühle  7, 83278 traunstein": {
+"address": "Volkshochschule Traunstein, 7, Seiboldsdorfer Mühle, Gewerbegebiet Mühlwiesen-Seiboldsdorf, Wegscheid, Gemarkung Haslach, Seiboldsdorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.85236,
+"lng": 12.63509
+},
+"stadtmuseum heimathaus traunstein": {
+"address": "Stadtmuseum Heimathaus, 2-3, Stadtplatz, Altstadt, Empfing, Gemarkung Traunstein, Traunstorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86943,
+"lng": 12.64705
+},
+"stadtplatz 38, 83278 traunstein": {
+"address": "Salzmaieramt, 38, Stadtplatz, Altstadt, Empfing, Gemarkung Traunstein, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86916,
+"lng": 12.64797
+},
+"stadtplatz 39, 83339 chieming": null,
+"steirergraben  3, 83346 bergen": {
+"address": "PUR VITAL Seniorenpark Hochfelln, 3, Steirergraben, Gries, Bergen, Bergen (VGem), Landkreis Traunstein, Bayern, 83346, Deutschland",
+"lat": 47.80663,
+"lng": 12.58705
+},
+"stetten 12, 83358 seebruck": {
+"address": "Marxhof-Cafe, 12, Stetten, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
+"lat": 47.9231,
+"lng": 12.42185
+},
+"strohhof 18c, 83413 fridolfing": {
+"address": "Strohhof, Dietwies, Pietling, Fridolfing, Landkreis Traunstein, Bayern, 83413, Deutschland",
+"lat": 48.00445,
+"lng": 12.81826
+},
+"ströbinger straße 18, 83093 bad endorf": {
+"address": "Chiemgau Thermen, 18, Ströbinger Straße, Rachenthal, Kurf, Antwort, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
+"lat": 47.90101,
+"lng": 12.29841
+},
+"tabinger straße 13, 83339 chieming": {
+"address": "Gasthaus Zum Bräu, 13, Tabinger Straße, Siedenberg, Hart, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
+"lat": 47.9265,
+"lng": 12.54928
+},
+"theodor-von-hötzendorff-str.  3, 83224 grassau": {
+"address": "3, Theodor-von-Hötzendorff-Straße, Obermoosbach, Mietenkam, Grassau, Landkreis Traunstein, Bayern, 83224, Deutschland",
+"lat": 47.77948,
+"lng": 12.44995
+},
+"traunerstraße 1, 83278 traunstein": {
+"address": "1, Traunerstraße, Vorberg, Baumgarten, Gemarkung Traunstein, Seiboldsdorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86932,
+"lng": 12.65191
+},
+"treffpunkt festsaal, reit im winkl": null,
+"treffpunkt tourist information, reit im winkl": null,
+"weinstraße 12, 83022 rosenheim": {
+"address": "Rizz Eat & Drink, 12, Weinstraße, Innenstadt, Rosenheim, Bayern, 83022, Deutschland",
+"lat": 47.8579,
+"lng": 12.12879
+}
+}

@@ -1,0 +1,262 @@
+[
+ {
+  "id": "grassau-info",
+  "name": "Tourist-Info Grassau & Rottau",
+  "url": "https://www.grassau.info/veranstaltungskalender",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Grassau",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "type": "chiemgau",
+   "days": 180,
+   "keywordsOnly": true,
+   "fallbackCats": [
+    "kultur"
+   ],
+   "longOk": true,
+   "maxEvents": 4000
+  }
+ },
+ {
+  "id": "chiemgau-tourismus",
+  "name": "Chiemgau Tourismus (Landkreis Traunstein)",
+  "url": "https://www.chiemsee-chiemgau.info/veranstaltungskalender",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Traunstein",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "type": "chiemgau",
+   "days": 120,
+   "keywordsOnly": true,
+   "fallbackCats": [
+    "kultur"
+   ],
+   "longOk": true,
+   "maxEvents": 4000
+  }
+ },
+ {
+  "id": "achental",
+  "name": "Achental (Marquartstein, Unterwössen, Schleching, Staudach)",
+  "url": "https://www.achental.com/erleben/veranstaltungen/",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Marquartstein",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "keywordsOnly": true,
+   "fallbackCats": [
+    "kultur"
+   ],
+   "exclude": "Epilepsie|abgesicherter Modus|Barrierefreiheit|Screenreader"
+  }
+ },
+ {
+  "id": "uebersee",
+  "name": "Übersee",
+  "url": "https://www.uebersee.com/freizeit-tourismus/veranstaltungen/veranstaltungen",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Übersee",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "keywordsOnly": true,
+   "fallbackCats": [
+    "kultur"
+   ]
+  }
+ },
+ {
+  "id": "reit-im-winkl",
+  "name": "Reit im Winkl",
+  "url": "https://www.reitimwinkl.de/highlight-veranstaltungen",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Reit im Winkl",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "keywordsOnly": true,
+   "fallbackCats": [
+    "kultur"
+   ]
+  }
+ },
+ {
+  "id": "chiemsee-alpenland",
+  "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
+  "url": "https://veranstaltungen.chiemsee-alpenland.de/region/",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Rosenheim",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "type": "rce",
+   "days": 60,
+   "keywordsOnly": true,
+   "fallbackCats": [
+    "kultur"
+   ],
+   "longOk": true,
+   "maxEvents": 4000
+  }
+ },
+ {
+  "id": "wasserburg",
+  "name": "Wasserburg am Inn",
+  "url": "https://www.wasserburg.de/de/tourismus-freizeit/veranstaltungen/veranstaltungskalender",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Wasserburg am Inn",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "keywordsOnly": true,
+   "fallbackCats": [
+    "kultur"
+   ],
+   "exclude": "^Wasserburg a\\. Inn( |$)"
+  }
+ },
+ {
+  "id": "nuts",
+  "name": "NUTS – Die Kulturfabrik Traunstein",
+  "url": "https://www.nuts-diekulturfabrik.de/veranstaltungen.php",
+  "categories": [
+   "musik-modern"
+  ],
+  "region": "Traunstein",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "venue": {
+    "name": "NUTS – Die Kulturfabrik",
+    "address": "Crailsheimstraße 12, 83278 Traunstein"
+   }
+  }
+ },
+ {
+  "id": "herrenchiemsee-festspiele",
+  "name": "Herrenchiemsee Festspiele",
+  "url": "https://herrenchiemsee-festspiele.de/programm-karten/",
+  "categories": [
+   "musik-klassisch"
+  ],
+  "region": "Herrenchiemsee",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "venue": {
+    "name": "Schloss Herrenchiemsee",
+    "address": "Herreninsel, 83209 Herrenchiemsee"
+   }
+  }
+ },
+ {
+  "id": "bauernbuehne-grassau",
+  "name": "Grassauer Bauernbühne",
+  "url": "https://www.grassauer-bauernbuehne.de/",
+  "categories": [
+   "theater"
+  ],
+  "region": "Grassau",
+  "active": true,
+  "builtin": true,
+  "fetch": false
+ },
+ {
+  "id": "immling",
+  "name": "Immling Festival (Gut Immling)",
+  "url": "https://www.immling.de/de",
+  "categories": [
+   "musik-klassisch"
+  ],
+  "region": "Halfing",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "venue": {
+    "name": "Gut Immling",
+    "address": "Immling 1, 83128 Halfing"
+   }
+  }
+ },
+ {
+  "id": "tiroler-festspiele",
+  "name": "Tiroler Festspiele Erl",
+  "url": "https://www.tiroler-festspiele.at/spielplan-karten",
+  "categories": [
+   "musik-klassisch"
+  ],
+  "region": "Erl",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "venue": {
+    "name": "Festspielhaus Erl",
+    "address": "Mühlgraben 56a, 6343 Erl, Österreich",
+    "lat": 47.688,
+    "lng": 12.182
+   }
+  }
+ },
+ {
+  "id": "lokschuppen",
+  "name": "Ausstellungszentrum Lokschuppen Rosenheim",
+  "url": "https://www.lokschuppen.de/",
+  "categories": [
+   "kultur"
+  ],
+  "region": "Rosenheim",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "venue": {
+    "name": "Lokschuppen",
+    "address": "Rathausstraße 24, 83022 Rosenheim"
+   }
+  }
+ },
+ {
+  "id": "th-rosenheim",
+  "name": "Technische Hochschule Rosenheim",
+  "url": "https://www.th-rosenheim.de/die-hochschule/aktuelles/veranstaltungen",
+  "categories": [
+   "wissenschaft"
+  ],
+  "region": "Rosenheim",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "scope": "filter"
+  }
+ },
+ {
+  "id": "dav-rosenheim",
+  "name": "DAV Sektion Rosenheim",
+  "url": "https://www.dav-rosenheim.de/",
+  "categories": [
+   "gruppen"
+  ],
+  "region": "Rosenheim",
+  "active": true,
+  "builtin": true,
+  "fetch": {
+   "exclude": "^Weitere Infos( |$)"
+  }
+ }
+]

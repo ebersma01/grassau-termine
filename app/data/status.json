@@ -1,0 +1,118 @@
+{
+ "generated": "2026-11-26T12:23:42+01:00",
+ "total": 2156,
+ "sources": [
+  {
+   "id": "herrenchiemsee-festspiele",
+   "name": "Herrenchiemsee Festspiele",
+   "found": 15,
+   "events": 0,
+   "ok": false,
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+  },
+  {
+   "id": "immling",
+   "name": "Immling Festival (Gut Immling)",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
+  },
+  {
+   "id": "achental",
+   "name": "Achental (Marquartstein, Unterwössen, Schleching, Staudach)",
+   "found": 6,
+   "events": 5,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "chiemgau-tourismus",
+   "name": "Chiemgau Tourismus (Landkreis Traunstein)",
+   "found": 2152,
+   "events": 2034,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "chiemsee-alpenland",
+   "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
+   "found": 25,
+   "events": 23,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "dav-rosenheim",
+   "name": "DAV Sektion Rosenheim",
+   "found": 56,
+   "events": 5,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "grassau-info",
+   "name": "Tourist-Info Grassau & Rottau",
+   "found": 120,
+   "events": 120,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "lokschuppen",
+   "name": "Ausstellungszentrum Lokschuppen Rosenheim",
+   "found": 2,
+   "events": 1,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "nuts",
+   "name": "NUTS – Die Kulturfabrik Traunstein",
+   "found": 4,
+   "events": 4,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "reit-im-winkl",
+   "name": "Reit im Winkl",
+   "found": 11,
+   "events": 11,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "th-rosenheim",
+   "name": "Technische Hochschule Rosenheim",
+   "found": 9,
+   "events": 2,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "tiroler-festspiele",
+   "name": "Tiroler Festspiele Erl",
+   "found": 7,
+   "events": 2,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "uebersee",
+   "name": "Übersee",
+   "found": 5,
+   "events": 3,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "wasserburg",
+   "name": "Wasserburg am Inn",
+   "found": 27,
+   "events": 22,
+   "ok": true,
+   "error": null
+  }
+ ]
+}
