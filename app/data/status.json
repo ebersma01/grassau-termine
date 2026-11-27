@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-26T14:39:06+01:00",
- "total": 3396,
+ "generated": "2026-11-27T06:32:07+01:00",
+ "total": 3358,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -19,6 +19,14 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
+   "id": "nuts",
+   "name": "NUTS – Die Kulturfabrik Traunstein",
+   "found": 4,
+   "events": 0,
+   "ok": false,
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+  },
+  {
    "id": "achental",
    "name": "Achental (Marquartstein, Unterwössen, Schleching, Staudach)",
    "found": 6,
@@ -29,16 +37,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2154,
-   "events": 2036,
+   "found": 2137,
+   "events": 2021,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1605,
-   "events": 1491,
+   "found": 1586,
+   "events": 1474,
    "ok": true,
    "error": null
   },
@@ -53,8 +61,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 120,
-   "events": 120,
+   "found": 118,
+   "events": 118,
    "ok": true,
    "error": null
   },
@@ -63,14 +71,6 @@
    "name": "Ausstellungszentrum Lokschuppen Rosenheim",
    "found": 2,
    "events": 1,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "nuts",
-   "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 4,
-   "events": 4,
    "ok": true,
    "error": null
   },

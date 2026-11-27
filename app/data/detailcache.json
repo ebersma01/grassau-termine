@@ -593,6 +593,15 @@
 "ts": 1795699531,
 "venue": "Evangelischer Gemeindesaal"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/adventskonzert-i374.3030333629.html": {
+"address": "Stephanskirchen 11, 83093 Bad Endorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795757525,
+"venue": "St. Rupertus / Kuratiekirche Stephanskirchen"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/adventssingen-der-gebirgsschuetzen-kompanie-endorf-ev-i374.3013159298.html": {
 "address": "Kirchplatz 1, 83093 Bad Endorf",
 "cost": "kostenlos",
@@ -1691,6 +1700,15 @@
 "ts": 1795700224,
 "venue": "ChiemseeHalle"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/benefizkonzert-musik-vom-und-fias-herz-mit-chrissi-und-maria-plank-i311.3028952810.html": {
+"address": "Am Sportplatz 1, 83254 Breitbrunn a. Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795757526,
+"venue": "ChiemseeHalle"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/benefizkonzert-musik-vom-und-fias-herz-mit-christine-und-maria-plank-i311.3028952810.html": {
 "address": "Am Sportplatz 1, 83254 Breitbrunn a. Chiemsee",
 "cost": "kostenlos",
@@ -1707,6 +1725,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700222,
+"venue": "ChiemseeHalle"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/fahrt-zum-biathlon-sprint-ruhpolding-i311.3028974497.html": {
+"address": "Am Sportplatz 1, 83254 Breitbrunn a. Chiemsee",
+"cost": "60 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795757525,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/familienkrippenfeier-i311.2961299068.html": {
@@ -3050,6 +3077,15 @@
 "ts": 1795700203,
 "venue": "Kursaal"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/konzert-mit-velluto-i327.3030161354.html": {
+"address": "Bad-Trißl-Straße 4, 83080 Oberaudorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795757525,
+"venue": "Cafe-Bar \"Leichtsinn\" am Kurpark"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/kostenlose-brauereifuehrung-in-der-privatbrauerei-oberaudorf-i327.3025458962.html": {
 "address": "Tiroler Str. 5, 83080 Oberaudorf",
 "cost": "kostenlos",
@@ -4112,6 +4148,15 @@
 "ts": 1795700212,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/eiskoenigin-1-2-musik-show-auf-eis-i268.2916452341.html": {
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795757526,
+"venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/emil-bach-feng-shui-am-vortag-i224.3001059889.html": {
 "address": "Chiemseestr. 31, 83022 Rosenheim",
 "cost": "17,00 €",
@@ -4957,6 +5002,24 @@
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1795691464,
 "venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-bergadvent-in-mallnitz-bis-0612-e8acb91e166c54973ae31e364b07268e9.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1795757526,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-bis-ca-600-hm-e12ccb34174a799e61ca99d1383033487.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1795757526,
+"venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-bis-ca-600-hm-e1a6c31b859fc47746fbd04f07cd215ca.html": {
 "address": "Marienplatz 2, 83512 Wasserburg",
@@ -9402,6 +9465,15 @@
 "lng": 12.589832186508147,
 "pagetitle": "Pfarrei Erlstätt: Christmette",
 "ts": 1795691427,
+"venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
+},
+"https://www.chiemsee-chiemgau.info/pfarrei-erlstaett-kinderosternacht": {
+"address": "Erlstätt null, 83355 Grabenstätt",
+"cost": null,
+"lat": 47.87396041918582,
+"lng": 12.589832186508147,
+"pagetitle": "Pfarrei Erlstätt: Osternacht für Kinder",
+"ts": 1795757525,
 "venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
 },
 "https://www.chiemsee-chiemgau.info/pfarrei-grabenstaett-christmette-1": {
