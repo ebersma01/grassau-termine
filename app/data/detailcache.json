@@ -287,6 +287,33 @@
 "ts": 1795699559,
 "venue": "Hans-Clarin-Platz"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/aschau-im-chiemgau/couchgeschichten-kinder-edition-hese-luna-sucht-den-winter-i304.3030333792.html": {
+"address": "Schulstraße 1, 83229 Aschau im Chiemgau",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795843501,
+"venue": "ZAM by Sarah Kolb"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/aschau-im-chiemgau/griass-di-fussmatten-bemalen-i304.3030333791.html": {
+"address": "Schulstraße 1, 83229 Aschau im Chiemgau",
+"cost": "43,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795843501,
+"venue": "ZAM by Sarah Kolb"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/aschau-im-chiemgau/karten-gestalten-i304.3030333793.html": {
+"address": "Schulstraße 1, 83229 Aschau im Chiemgau",
+"cost": "39,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795843501,
+"venue": "ZAM by Sarah Kolb"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibing/aibling-gemeinsam-jeder-ist-herzlichst-willkommen-i264.3023593710.html": {
 "address": "Irlachstr. 7, 83043 Bad Aibing",
 "cost": "kostenlos",
@@ -2726,6 +2753,15 @@
 "ts": 1795699546,
 "venue": "Kirche Wiederkunft Christi Kolbermoor"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/krippenfuehrung-i324.3030333637.html": {
+"address": "Bahnhofstraße 12, 83059 Kolbermoor",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795843501,
+"venue": "Heimat- und Industriemuseum"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/kroenungsball-faschingsverein-mangfalltal-ev-i324.3020894292.html": {
 "address": "Rosenheimer Straße 8, 83059 Kolbermoor",
 "cost": null,
@@ -2995,6 +3031,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699524,
 "venue": "Physio Angerer"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/fussballuebertragung-fc-bayern-muenchen-betis-sevilla-beginn-21-uhr-i327.2999416496.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1795843503,
+"venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/fussballuebertragung-fc-bayern-muenchen-slavia-prag-beginn-21-uhr-i327.2999416496.html": {
 "address": "Tiroler Str. 5, 83080 Oberaudorf",
@@ -3932,6 +3977,24 @@
 "ts": 1795699550,
 "venue": "Prienavera Erlebnisbad"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/riedering/kasperl-und-das-gluecksschweinchen-i224.3030812569.html": {
+"address": "Abersdorf 3a, 83083 Riedering",
+"cost": "6,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795843501,
+"venue": "Die \"Kasperlwerkstatt\""
+},
+"http://veranstaltungen.chiemsee-alpenland.de/riedering/kasperl-und-der-weihnachtsesel-i224.3030812562.html": {
+"address": "Abersdorf 3a, 83083 Riedering",
+"cost": "6,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795843501,
+"venue": "Die \"Kasperlwerkstatt\""
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rimsting-chiemsee/christkindl-salut-auf-der-ludwigshoehe-in-rimsting-i334.50154112.html": {
 "address": "83253 Rimsting/Chiemsee",
 "cost": "kostenlos",
@@ -4688,6 +4751,15 @@
 "ts": 1795700225,
 "venue": "Badria-Halle"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/cafe-miteinander-i346.2892038919.html": {
+"address": "Willi-Ernst-Ring 18, 27, 83512 Wasserburg a. Inn",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795843501,
+"venue": "Mehrgenerationenhaus Wasserburg"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/der-kleine-prinz-i383.2961909739.html": {
 "address": "Salzburger Strasse 15, 83512 Wasserburg a. Inn",
 "cost": "15,00 €",
@@ -4967,6 +5039,15 @@
 "ts": 1795691462,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/adventszauber-am-willi-ernst-ring-ea8140325a7a9932ce96e920637334899.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1795843503,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/aus-dem-leben-eines-taugenichts-ec08890e9920325cd0afffdb33e467542.html": {
 "address": "Hauptstraße 18, 83527 Haag",
 "cost": "27 €",
@@ -5172,6 +5253,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1795691465,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg/erste-hilfe-ausbildung-betriebliche-erste-hilfe-ausbildung-e9ed336f748b703b57d4009f2bad63a65.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": "70 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1795843503,
 "venue": null
 },
 "https://tickets.tiroler-festspiele.at/webshop/webticket/serie/seriedetails?serieNo=5&season=26": {
@@ -6479,6 +6569,15 @@
 "ts": 1795691442,
 "venue": "Braugasthof-Stadtsaal"
 },
+"https://www.chiemsee-chiemgau.info/burschenverein-theaterauffuehrung": {
+"address": "Raiffeisenstr. 1, 83355 Grabenstätt",
+"cost": null,
+"lat": 47.8735,
+"lng": 12.5912,
+"pagetitle": "Burschenverein Erlstätt: Theateraufführung",
+"ts": 1795843499,
+"venue": "Gasthof Fliegl"
+},
 "https://www.chiemsee-chiemgau.info/camba-backkurs": {
 "address": "Gewerbering 3, 83370 Seeon",
 "cost": "79 €",
@@ -7532,6 +7631,15 @@
 "ts": 1795691389,
 "venue": "Goldener Pflug"
 },
+"https://www.chiemsee-chiemgau.info/fotoausstellung-einfach-alm-wenn-der-tag-sich-selbst-genuegt-von-manuela-federl": {
+"address": "Marktplatz 1, 83352 Altenmarkt a.d. Alz",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Fotoausstellung \"Einfach Alm - wenn der Tag sich selbst genügt\" von Manuela Federl",
+"ts": 1795843499,
+"venue": "Trachten Strohmayer + Erl Mode Atelier"
+},
 "https://www.chiemsee-chiemgau.info/frau-holle": {
 "address": "Waginger Str.  5, 83301 Traunreut",
 "cost": null,
@@ -7675,6 +7783,15 @@
 "pagetitle": "Funkenzauber im Schnee - Erlebniswanderung zur Schwarzachenalm",
 "ts": 1795691425,
 "venue": "Holzknechtmuseum"
+},
+"https://www.chiemsee-chiemgau.info/ganghofer-musikanten-barmstoana-saengerinnen": {
+"address": "Klosterweg 1, 83370 Seeon",
+"cost": "24 €",
+"lat": 47.9747,
+"lng": 12.448,
+"pagetitle": "Kloster Seeon; Konzert; Mozartwoche; Ganghofer Musikanten; Barmstoana Sängerinnen; Ein musikalisches Fest zwischen Fürstenhöfen und Bauernstuben",
+"ts": 1795843499,
+"venue": "Kloster Seeon, Festsaal"
 },
 "https://www.chiemsee-chiemgau.info/ganzkoerpergymnastik": {
 "address": "Heideweg 1, 83242 Reit im Winkl",
@@ -7918,6 +8035,15 @@
 "pagetitle": "Gospels at Heaven",
 "ts": 1795691394,
 "venue": "Aula des Annette-Kolb-Gymnasiums"
+},
+"https://www.chiemsee-chiemgau.info/gottesdienst-zum-jahresabschluss": {
+"address": "Kirchplatz 1, 83242 Reit im Winkl",
+"cost": null,
+"lat": 47.67825,
+"lng": 12.47044,
+"pagetitle": "Gottesdienst",
+"ts": 1795843499,
+"venue": "Pfarrkirche St. Pankratius"
 },
 "https://www.chiemsee-chiemgau.info/grassauer-blechblaeser-neujahrskonzert": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
@@ -9386,6 +9512,15 @@
 "ts": 1795691445,
 "venue": "Sporthalle Erlstätt"
 },
+"https://www.chiemsee-chiemgau.info/osterhaserl-party-im-kurcafe": {
+"address": "Brunnenstraße 2a, 83242 Reit im Winkl",
+"cost": null,
+"lat": 47.67673,
+"lng": 12.46965,
+"pagetitle": "Osterhasal-Party im KurCafe",
+"ts": 1795843499,
+"venue": "KurCafe Reit im Winkl"
+},
 "https://www.chiemsee-chiemgau.info/ostermarkt-in-siegsdorf": {
 "address": "Rathausplatz 1, 83313 Siegsdorf",
 "cost": null,
@@ -9467,6 +9602,24 @@
 "ts": 1795691427,
 "venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
 },
+"https://www.chiemsee-chiemgau.info/pfarrei-erlstaett-feier-der-osternacht-mit-speisenweihe": {
+"address": "Erlstätt null, 83355 Grabenstätt",
+"cost": null,
+"lat": 47.87396041918582,
+"lng": 12.589832186508147,
+"pagetitle": "Pfarrei Erlstätt: Feier der Osternacht mit Speisenweihe",
+"ts": 1795843499,
+"venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
+},
+"https://www.chiemsee-chiemgau.info/pfarrei-erlstaett-festgottesdienst-mit-speisenweihe": {
+"address": "Erlstätt null, 83355 Grabenstätt",
+"cost": null,
+"lat": 47.87396041918582,
+"lng": 12.589832186508147,
+"pagetitle": "Pfarrei Erlstätt: Oster- Festgottesdienst mit Speisenweihe",
+"ts": 1795843499,
+"venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
+},
 "https://www.chiemsee-chiemgau.info/pfarrei-erlstaett-kinderosternacht": {
 "address": "Erlstätt null, 83355 Grabenstätt",
 "cost": null,
@@ -9529,6 +9682,15 @@
 "pagetitle": "Philosophen-Stammtisch",
 "ts": 1795691410,
 "venue": "SG Dorfstüberl Götzing"
+},
+"https://www.chiemsee-chiemgau.info/pixelkids-junge-musiktalente-am-dj-pult": {
+"address": "Haywards-Heath-Weg 1, 83278 Traunstein",
+"cost": null,
+"lat": 47.8698036,
+"lng": 12.6442521,
+"pagetitle": "PixelKids: Junge Musiktalente am DJ-Pult",
+"ts": 1795843499,
+"venue": "Kinder- und Jugendzentrum Traunstein"
 },
 "https://www.chiemsee-chiemgau.info/ponyreiten-auf-islandponys-4": {
 "address": "Wald 1, 83339 Chieming",

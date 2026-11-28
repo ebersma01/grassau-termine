@@ -180,6 +180,11 @@
 "lat": 48.00207,
 "lng": 12.5058
 },
+"83352 altenmarkt a.d. alz": {
+"address": "83352, Altenmarkt an der Alz, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 48.00207,
+"lng": 12.5058
+},
 "83355 grabenstätt": {
 "address": "83355, Grabenstätt, Landkreis Traunstein, Bayern, Deutschland",
 "lat": 47.84546,
@@ -214,6 +219,11 @@
 "address": "83530, Schnaitsee, Landkreis Traunstein, Bayern, Deutschland",
 "lat": 48.07869,
 "lng": 12.39391
+},
+"abersdorf 3a, 83083 riedering": {
+"address": "3a, Abersdorf, Moosen, Riedering, Landkreis Rosenheim, Bayern, 83083, Deutschland",
+"lat": 47.85143,
+"lng": 12.24268
 },
 "aiblinger str. 30, 83075 bad feilnbach": {
 "address": "Landgasthof Höß, 30, Aiblinger Straße, Derndorf, Litzldorf, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
@@ -314,6 +324,11 @@
 "lng": 13.03206
 },
 "aschau i.chiemgau": {
+"address": "Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
+"lat": 47.74347,
+"lng": 12.30153
+},
+"aschau im chiemgau": {
 "address": "Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
 "lat": 47.74347,
 "lng": 12.30153
@@ -1136,6 +1151,11 @@
 "lat": 47.89044,
 "lng": 12.53205
 },
+"marktplatz 1, 83352 altenmarkt a.d. alz": {
+"address": "Strohmaier, 1, Marktplatz, Baumburg, Altenmarkt an der Alz, Landkreis Traunstein, Bayern, 83352, Deutschland",
+"lat": 48.00424,
+"lng": 12.53463
+},
 "marktplatz 12, 83209 prien a. chiemsee": {
 "address": "Marktplatz, Gries, Au, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
 "lat": 47.85586,
@@ -1372,6 +1392,11 @@
 "lat": 47.78853,
 "lng": 12.00698
 },
+"riedering": {
+"address": "Riedering, Landkreis Rosenheim, Bayern, 83083, Deutschland",
+"lat": 47.83946,
+"lng": 12.20692
+},
 "rimsting": {
 "address": "Rimsting, Landkreis Rosenheim, Bayern, 83253, Deutschland",
 "lat": 47.87805,
@@ -1501,6 +1526,11 @@
 "address": "Rathaus Rimsting, 4, Schulstraße, Schafwaschen, Rimsting Bahnhof, Rimsting, Landkreis Rosenheim, Bayern, 83253, Deutschland",
 "lat": 47.8777,
 "lng": 12.33686
+},
+"schulstraße 1, 83229 aschau im chiemgau": {
+"address": "1, Schulstraße, Haindorf, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
+"lat": 47.77764,
+"lng": 12.32385
 },
 "schulstraße 5, 83539 pfaffing, rosenheim": {
 "address": "5, Schulstraße, Ried, Pfaffing, Pfaffing (VGem), Landkreis Rosenheim, Bayern, 83539, Deutschland",
@@ -1795,6 +1825,7 @@
 "lat": 47.86185,
 "lng": 12.00833
 },
+"willi-ernst-ring 18, 27, 83512 wasserburg a. inn": null,
 "übersee": {
 "address": "Übersee, Landkreis Traunstein, Bayern, 83236, Deutschland",
 "lat": 47.81959,

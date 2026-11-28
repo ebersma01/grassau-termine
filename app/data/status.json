@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-27T06:32:07+01:00",
- "total": 3358,
+ "generated": "2026-11-28T06:25:06+01:00",
+ "total": 3317,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -21,7 +21,7 @@
   {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 4,
+   "found": 3,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -30,23 +30,23 @@
    "id": "achental",
    "name": "Achental (Marquartstein, Unterwössen, Schleching, Staudach)",
    "found": 6,
-   "events": 5,
+   "events": 4,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2137,
-   "events": 2021,
+   "found": 2127,
+   "events": 2010,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1586,
-   "events": 1474,
+   "found": 1557,
+   "events": 1445,
    "ok": true,
    "error": null
   },
@@ -61,8 +61,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 118,
-   "events": 118,
+   "found": 115,
+   "events": 115,
    "ok": true,
    "error": null
   },
@@ -109,8 +109,8 @@
   {
    "id": "wasserburg",
    "name": "Wasserburg am Inn",
-   "found": 27,
-   "events": 22,
+   "found": 26,
+   "events": 23,
    "ok": true,
    "error": null
   }
