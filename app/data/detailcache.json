@@ -656,6 +656,15 @@
 "ts": 1795699536,
 "venue": "Brasserie Weissbräu"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/bettinas-lieblingskraeuter-pflanzenkosmetik-winterpflege-fuer-die-haut-i374.3013536778.html": {
+"address": "Chiemseeweg 13, 83093 Bad Endorf",
+"cost": "55,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795930106,
+"venue": "Lieblingskräuter Auszeitraum"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/buergerball-i374.2926184214.html": {
 "address": "Ströbingerstr. 18, 83093 Bad Endorf",
 "cost": "18,00 €",
@@ -3338,6 +3347,15 @@
 "ts": 1795700198,
 "venue": null
 },
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-toms-the-wolf-gang-i327.1728329164.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1795930106,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-tsw-the-secret-w-i327.1728329164.html": {
 "address": null,
 "cost": null,
@@ -3697,6 +3715,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700236,
 "venue": "König Ludwig Saal"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/konzert-bei-kerzenschein-mit-jonah-stabe-i329.3007388467.html": {
+"address": "Alte Rathausstr. 11, 83209 Prien am Chiemsee",
+"cost": "25 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1795930106,
+"venue": "Chiemsee Saal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/konzert-mit-grasset4-i329.3023593599.html": {
 "address": "Au 3, 83209 Prien am Chiemsee",
@@ -4922,6 +4949,15 @@
 "ts": 1795700209,
 "venue": "Theater Wasserburg GmbH"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/oedipus-theatertag-i383.2961805705.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1795930107,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/stadtfuehrung-adventliches-wasserburg-i346.3024792712.html": {
 "address": "Marienplatz 2, 83512 Wasserburg a. Inn",
 "cost": "10,00 €",
@@ -5029,6 +5065,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700198,
 "venue": "Gasthof Höhensteiger"
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/advent-in-der-sturm-galerie-von-vera-maria-sturm-an-der-frauenkirche-in-wasserburg-a-inn-ea17f09b72b09d8a7efb67d624aa3de14.html": {
+"address": "Marienplatz 4, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1795930107,
+"venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/advent-in-der-sturm-galerie-von-vera-maria-sturm-an-der-frauenkirche-in-wasserburg-a-inn-efa6b08d66e1dddeff0ef486694121bc1.html": {
 "address": "Marienplatz 4, 83512 Wasserburg",
@@ -5219,6 +5264,15 @@
 "ts": 1795691464,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/weihnachtsfeier-der-briefmarkenfreunde-ed68e6a2b98cd551b7112d4a2b26ef93c.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1795930107,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/whazho-e907acba7e1df7ee737cfe84a5c74723b.html": {
 "address": "Bahnhofsplatz 14, 83512 Wasserburg",
 "cost": null,
@@ -5253,6 +5307,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1795691465,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-am-inn/markus-bauer-gedaechtniscup-eb527e5fce161e58de5125c419d39f4bb.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1795930107,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg/erste-hilfe-ausbildung-betriebliche-erste-hilfe-ausbildung-e9ed336f748b703b57d4009f2bad63a65.html": {
@@ -7946,6 +8009,15 @@
 "ts": 1795691413,
 "venue": "Trachtenraum Eisenärzt"
 },
+"https://www.chiemsee-chiemgau.info/georgiritt-mit-schwertertanz-jahre-st-georgs-verein": {
+"address": "Stadtplatz null, 83278 Traunstein",
+"cost": null,
+"lat": 47.8695,
+"lng": 12.6487,
+"pagetitle": "Georgiritt und Schwerttanz Traunstein",
+"ts": 1795930105,
+"venue": "Stadtplatz"
+},
 "https://www.chiemsee-chiemgau.info/geselliges-tanzen-3": {
 "address": "Bahnhofstr. 1, 83278 Traunstein",
 "cost": null,
@@ -9538,6 +9610,15 @@
 "pagetitle": "Ostern in Ruhpolding - Heiliges Grab",
 "ts": 1795691456,
 "venue": "Schlosskapelle"
+},
+"https://www.chiemsee-chiemgau.info/ostern-in-ruhpolding-musikalischer-osterspaziergang": {
+"address": "Kirchberggasse 10, 83324 Ruhpolding",
+"cost": null,
+"lat": 47.7623,
+"lng": 12.6431,
+"pagetitle": "Ostern in Ruhpolding - Musikalischer Osterspaziergang",
+"ts": 1795930105,
+"venue": "Kath. Pfarrkirche St. Georg"
 },
 "https://www.chiemsee-chiemgau.info/osterwanderung": {
 "address": "Dorfstraße 38, 83242 Reit im Winkl",
@@ -11464,6 +11545,15 @@
 "pagetitle": "Zauberhafte Weihnachtsausstellung",
 "ts": 1795691397,
 "venue": "S´Wichtal"
+},
+"https://www.chiemsee-chiemgau.info/zehetbauer-von-kerssenbrock-schmid-linnemann": {
+"address": "Klosterweg 1, 83370 Seeon",
+"cost": "24 €",
+"lat": 47.9747,
+"lng": 12.448,
+"pagetitle": "Kloster Seeon; Konzert; Mozartwoche; Sieglinde Zehetbauer; Verena von Kerssenbrock; Iris Schmid-Linnemann; Frühlingserwachen Lust und Liebe",
+"ts": 1795930105,
+"venue": "Kloster Seeon, Festsaal"
 },
 "https://www.chiemsee-chiemgau.info/zen-im-wirbel-des-alltags-kraft-finden": {
 "address": "Prandtnerstraße  3, 83278 Traunstein",

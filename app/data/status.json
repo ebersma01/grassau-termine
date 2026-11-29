@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T06:25:06+01:00",
- "total": 3317,
+ "generated": "2026-11-29T06:28:28+01:00",
+ "total": 3249,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,15 +13,15 @@
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 10,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "keine Termine erkannt"
   },
   {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 3,
+   "found": 2,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -37,16 +37,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2127,
-   "events": 2010,
+   "found": 2099,
+   "events": 1984,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1557,
-   "events": 1445,
+   "found": 1506,
+   "events": 1397,
    "ok": true,
    "error": null
   },
@@ -61,8 +61,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 115,
-   "events": 115,
+   "found": 112,
+   "events": 112,
    "ok": true,
    "error": null
   },
@@ -109,8 +109,8 @@
   {
    "id": "wasserburg",
    "name": "Wasserburg am Inn",
-   "found": 26,
-   "events": 23,
+   "found": 25,
+   "events": 24,
    "ok": true,
    "error": null
   }
