@@ -1178,6 +1178,15 @@
 "ts": 1795700197,
 "venue": "Medical Park Reithofpark Bad Feilnbach"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/kulinarische-filmtage-im-gasthaus-baerenstubn-steckerlfischfiasko-i401.2853010965.html": {
+"address": "Schwarzenbergstr. 7, 83075 Bad Feilnbach",
+"cost": "55,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796016979,
+"venue": "Gasthaus Bärenstub´n"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/kulinarische-filmtage-im-gasthof-hoess-die-einfachen-dinge-i401.3016744401.html": {
 "address": "Aiblinger Str. 30, 83075 Bad Feilnbach",
 "cost": "55,00 €",
@@ -1384,6 +1393,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699545,
 "venue": "BernaMare Familienbad & Sauna"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bernau-a-chiemsee/weiber-und-dirndlkranzl-i309.3005516499.html": {
+"address": "Hittostraße 18a, 83233 Bernau a. Chiemsee",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796016980,
+"venue": "Trachtenheim Hittenkirchen"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bernau-a-chiemsee/wochenmarkt-am-bernauer-rathausplatz-i309.1519801746.html": {
 "address": "Rathausplatz 1, 83233 Bernau a. Chiemsee",
@@ -1682,6 +1700,15 @@
 "ts": 1795700226,
 "venue": "Talbahnhof der Wendelstein-Zahnradbahn"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/brannenburg/teenieball-i310.8956038.html": {
+"address": "Schloßstr. 2, 83098 Brannenburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796016979,
+"venue": "Wendelsteinhalle, Leseraum"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/brannenburg/vortrag-lola-montez-i310.2990586284.html": {
 "address": "Schloßstraße 1, 83098 Brannenburg",
 "cost": "8,00 €",
@@ -1788,6 +1815,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700228,
+"venue": "ChiemseeHalle"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/fussball-hallenturnier-der-b-jugend-i311.3029038824.html": {
+"address": "Am Sportplatz 1, 83254 Breitbrunn a. Chiemsee",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796016979,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/fussball-hallenturnier-der-herren-i311.3029038802.html": {
@@ -2158,6 +2194,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700220,
 "venue": "Gasthof \"Unterwirt\""
+},
+"http://veranstaltungen.chiemsee-alpenland.de/feldkirchen-westerham/weinleichen-feuer-und-wasser-kurzweiliger-abend-mit-krimis-und-wein-i316.2954469477.html": {
+"address": "Miesbacherstr. 13, 83620 Feldkirchen-Westerham",
+"cost": "20 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796016979,
+"venue": "AWO-Bürgertreff"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-a-inn/adventsgottesdienst-auf-dem-petersberg-trachtenverein-i317.193184055.html": {
 "address": "Petersbergweg, 83126 Flintsbach a. Inn",
@@ -2933,6 +2978,15 @@
 "ts": 1795699558,
 "venue": "Festsaal Schloss Neubeuern"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/neubeuern/sportlerball-i325.190110724.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796016979,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/teeniefasching-i325.190110714.html": {
 "address": "Dorfstraße 4, 83115 Neubeuern",
 "cost": "2,00 €",
@@ -3589,6 +3643,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699550,
 "venue": "Chiemseesaal"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/apres-ski-party-i329.3007365170.html": {
+"address": "Wendelsteinstrasse, 83209 Prien am Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796016979,
+"venue": "Wendelsteinpark"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/bei-uns-im-advent-adventhoagascht-priener-verserlschreiber-i329.2991099483.html": {
 "address": "Valdagnoplatz 2, 83209 Prien am Chiemsee",
@@ -4580,6 +4643,15 @@
 "ts": 1795700219,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/traumfabrik-kaleidoskopia-tour-i268.3006644072.html": {
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796016980,
+"venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/unheimliche-und-kuriose-geschichten-i221.2795858827.html": {
 "address": "Hammerweg 1, 83022 Rosenheim",
 "cost": "12,00 €",
@@ -4911,6 +4983,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699530,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/live-musik-im-queens-mia-zwa-i346.2575900783.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796016980,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/live-musik-im-queens-ottomane-polsterrock-i346.2575900783.html": {

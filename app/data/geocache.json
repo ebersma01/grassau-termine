@@ -650,6 +650,11 @@
 "lat": 47.98462,
 "lng": 12.80181
 },
+"feldkirchen-westerham, rosenheim": {
+"address": "Feldkirchen-Westerham, Landkreis Rosenheim, Bayern, 83620, Deutschland",
+"lat": 47.90161,
+"lng": 11.83964
+},
 "festsaal, reit im winkl": {
 "address": "Festsaal, Tiroler Straße, Unterbichl, Reit im Winkl, Landkreis Traunstein, Bayern, 83242, Deutschland",
 "lat": 47.67539,
@@ -1201,6 +1206,11 @@
 "lat": 47.61259,
 "lng": 12.18512
 },
+"miesbacherstr. 13, 83620 feldkirchen-westerham, rosenheim": {
+"address": "KiWest, 13, Miesbacher Straße, Westerham, Feldkirchen-Westerham, Landkreis Rosenheim, Bayern, 83620, Deutschland",
+"lat": 47.90023,
+"lng": 11.83332
+},
 "mitterharter strasse 3, 83059 kolbermoor": {
 "address": "3, Mitterharter Straße, Kolbermoor, Landkreis Rosenheim, Bayern, 83059, Deutschland",
 "lat": 47.84597,
@@ -1556,6 +1566,11 @@
 "address": "7, Schulweg, Thalham, Au bei Bad Aibling, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
 "lat": 47.79574,
 "lng": 11.97326
+},
+"schwarzenbergstr. 7, 83075 bad feilnbach": {
+"address": "7, Schwarzenbergstraße, Rabenstein, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.77193,
+"lng": 12.00332
 },
 "schwimmbadstrasse 10, 83334 inzell": {
 "address": "Schwimmbadstraße, Unterrain, Eck, Inzell, Landkreis Traunstein, Bayern, 83334, Deutschland",

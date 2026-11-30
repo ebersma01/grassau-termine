@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T06:28:28+01:00",
- "total": 3249,
+ "generated": "2026-11-30T06:36:22+01:00",
+ "total": 3179,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -21,7 +21,7 @@
   {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 2,
+   "found": 1,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -30,23 +30,23 @@
    "id": "achental",
    "name": "Achental (Marquartstein, Unterwössen, Schleching, Staudach)",
    "found": 6,
-   "events": 4,
+   "events": 5,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2099,
-   "events": 1984,
+   "found": 2057,
+   "events": 1943,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1506,
-   "events": 1397,
+   "found": 1467,
+   "events": 1361,
    "ok": true,
    "error": null
   },
@@ -61,8 +61,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 112,
-   "events": 112,
+   "found": 111,
+   "events": 111,
    "ok": true,
    "error": null
   },
