@@ -235,6 +235,11 @@
 "lat": 48.05147,
 "lng": 12.2266
 },
+"almfischer 3, 83236 übersee": {
+"address": "Almdorado, 3, Almfischer, Übersee, Landkreis Traunstein, Bayern, 83236, Deutschland",
+"lat": 47.81135,
+"lng": 12.49296
+},
 "alpengasthof hindenburghütte, reit im winkl": {
 "address": "Alpengasthof Hindenburghütte, Alpenstraße, Seegatterl, Reit im Winkl, Landkreis Traunstein, Bayern, 83242, Deutschland",
 "lat": 47.64666,
@@ -256,6 +261,11 @@
 "lat": 47.85521,
 "lng": 12.34337
 },
+"altenmarkter str. 10, 83370 seeon": {
+"address": "Zum Alten Wirt, 10, Altenmarkter Straße, Baderpoint, Seeon, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83370, Deutschland",
+"lat": 47.97529,
+"lng": 12.46121
+},
 "am anger 1, 83358 seebruck": {
 "address": "Heinrich Kirchner Galerie, 1, Am Anger, Graben, Seebruck, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
 "lat": 47.93452,
@@ -270,6 +280,11 @@
 "address": "26, Am Anger, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
 "lat": 47.81333,
 "lng": 12.38664
+},
+"am eichbergfeld 11, 83355 grabenstätt": {
+"address": "Grundschule Grabenstätt, 11, Am Eichbergfeld, Kalsperg, Winkl, Grabenstätt, Landkreis Traunstein, Bayern, 83355, Deutschland",
+"lat": 47.83972,
+"lng": 12.53952
 },
 "am hammerweg 1, im parkhaus (p 1), 83022 rosenheim": null,
 "am kirchsteig 9, 83569 vogtareuth, rosenheim": {
@@ -312,6 +327,11 @@
 "address": "Festhalle Hohenaschau, 6, An der Festhalle, Brückl, Hohenaschau, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
 "lat": 47.76739,
 "lng": 12.32219
+},
+"angermühle 1, 83352 altenmarkt a. d. alz": {
+"address": "Hotel Angermühle, 1, Angermühle, Baumburg, Altenmarkt an der Alz, Landkreis Traunstein, Bayern, 83352, Deutschland",
+"lat": 48.00307,
+"lng": 12.5308
 },
 "angerstraße 12, 83104 tuntenhausen-schönau, rosenheim": {
 "address": "Angerstraße, Höglhaus, Schönau, Tuntenhausen, Landkreis Rosenheim, Bayern, 83104, Deutschland",
@@ -420,6 +440,16 @@
 "address": "8, Bahnhofstraße, Kurf, Antwort, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
 "lat": 47.90732,
 "lng": 12.29884
+},
+"bahnhofstr. 9, 83075 bad feilnbach": {
+"address": "9, Bahnhofstraße, Rabenstein, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.7744,
+"lng": 12.00992
+},
+"bahnhofstr.9, 83075 bad feilnbach": {
+"address": "9, Bahnhofstraße, Rabenstein, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.7744,
+"lng": 12.00992
 },
 "bahnhofstraße 12, 83059 kolbermoor": {
 "address": "Heimat- und Industriemuseum, 12, Bahnhofstraße, Grubholz, Kolbermoor, Landkreis Rosenheim, Bayern, 83059, Deutschland",
@@ -650,6 +680,11 @@
 "lat": 47.98462,
 "lng": 12.80181
 },
+"feilnbacher str. 135, 83075 bad feilnbach": {
+"address": "Feilnbacher Straße, Eulenau, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.8221,
+"lng": 12.01383
+},
 "feldkirchen-westerham, rosenheim": {
 "address": "Feldkirchen-Westerham, Landkreis Rosenheim, Bayern, 83620, Deutschland",
 "lat": 47.90161,
@@ -730,6 +765,7 @@
 "lat": 47.88649,
 "lng": 12.41759
 },
+"gut sossau 31, 83355 grabenstätt": null,
 "hammerergraben 29, 83246 oberwössen": {
 "address": "Atelier Moni Stein, 29, Hammerergraben, Brem, Oberwössen, Unterwössen, Landkreis Traunstein, Bayern, 83246, Deutschland",
 "lat": 47.71232,
@@ -1069,6 +1105,11 @@
 "lat": 47.7734,
 "lng": 12.01979
 },
+"kufsteiner str. 50, 83075 bad feilnbach": {
+"address": "Tannenhof Wohnzimmer, 50, Kufsteiner Straße, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.7727,
+"lng": 12.01097
+},
 "kufsteiner str. 6, 83080 oberaudorf": {
 "address": "6, Kufsteiner Straße, Erlenau, Oberaudorf, Landkreis Rosenheim, Bayern, 83080, Deutschland",
 "lat": 47.64715,
@@ -1078,6 +1119,11 @@
 "address": "Kultur und Kongresszentrum KUKO, 4, Kufsteiner Straße, Innenstadt, Rosenheim, Bayern, 83022, Deutschland",
 "lat": 47.85271,
 "lng": 12.12446
+},
+"kufsteiner straße 50, 83075 bad feilnbach": {
+"address": "Tannenhof Wohnzimmer, 50, Kufsteiner Straße, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.7727,
+"lng": 12.01097
 },
 "kufsteiner straße 6, 83080 oberaudorf": {
 "address": "6, Kufsteiner Straße, Erlenau, Oberaudorf, Landkreis Rosenheim, Bayern, 83080, Deutschland",
@@ -1196,6 +1242,11 @@
 "lat": 47.90861,
 "lng": 12.30438
 },
+"max huberstr. 2, 83355 grabenstätt": {
+"address": "Metallbau Stefanutti, 2, Max-Huber-Straße, Gewerbegebiet Nickelberg, Obereggerhausen, Marwang, Grabenstätt, Landkreis Traunstein, Bayern, 83355, Deutschland",
+"lat": 47.85122,
+"lng": 12.54994
+},
 "max-josefs-platz 4, 83022 rosenheim": {
 "address": "Ellmaierhaus, 4, Max-Josefs-Platz, Innenstadt, Rosenheim, Bayern, 83022, Deutschland",
 "lat": 47.85509,
@@ -1220,6 +1271,11 @@
 "address": "14, Mozartstraße, Ort, Trostberg, Landkreis Traunstein, Bayern, 83308, Deutschland",
 "lat": 48.024,
 "lng": 12.55637
+},
+"münchnerstr. 21, 83075 bad feilnbach": {
+"address": "Kistlerwirt, 21, Münchner Straße, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.77609,
+"lng": 12.01127
 },
 "neubeuern": {
 "address": "Neubeuern, Landkreis Rosenheim, Bayern, 83115, Deutschland",
@@ -1572,6 +1628,11 @@
 "lat": 47.77193,
 "lng": 12.00332
 },
+"schwarzlackstr.6 , 83075 bad feilnbach": {
+"address": "Schafwollspinnerei Höfer, 6, Schwarzlackstraße, Litzldorf, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.76085,
+"lng": 12.05752
+},
 "schwimmbadstrasse 10, 83334 inzell": {
 "address": "Schwimmbadstraße, Unterrain, Eck, Inzell, Landkreis Traunstein, Bayern, 83334, Deutschland",
 "lat": 47.7659,
@@ -1621,6 +1682,11 @@
 "address": "St. Georg, 10, Seeoner Straße, Wöhr, Eggstätt, Landkreis Rosenheim, Bayern, 83125, Deutschland",
 "lat": 47.9282,
 "lng": 12.38159
+},
+"seestr. 120, 83209 prien am chiemsee": {
+"address": "Prienavera, 120, Seestraße, Stock, Osternach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.86393,
+"lng": 12.36688
 },
 "seestraße 120, 83209 prien": {
 "address": "Prienavera, 120, Seestraße, Stock, Osternach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
