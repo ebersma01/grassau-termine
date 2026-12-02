@@ -608,6 +608,11 @@
 "lat": 47.66766,
 "lng": 12.16879
 },
+"dorfstr. 55, 83088 kiefersfelden": {
+"address": "Dorfstraße, Klausfeld, Kiefersfelden, Landkreis Rosenheim, Bayern, 83088, Deutschland",
+"lat": 47.61079,
+"lng": 12.18496
+},
 "dorfstr. 8, 83229 aschau i.chiemgau": {
 "address": "Sachranger Dorfladen, 8, Dorfstraße, Schweibern, Sachrang, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
 "lat": 47.69094,
@@ -766,6 +771,11 @@
 "lng": 12.41759
 },
 "gut sossau 31, 83355 grabenstätt": null,
+"hackenstr.  91, 83224 rottau": {
+"address": "91, Hackenstraße, Rottau, Grassau, Landkreis Traunstein, Bayern, 83224, Deutschland",
+"lat": 47.79962,
+"lng": 12.41912
+},
 "hammerergraben 29, 83246 oberwössen": {
 "address": "Atelier Moni Stein, 29, Hammerergraben, Brem, Oberwössen, Unterwössen, Landkreis Traunstein, Bayern, 83246, Deutschland",
 "lat": 47.71232,
@@ -943,6 +953,11 @@
 "address": "2, Kapellenweg, Derndorf, Litzldorf, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
 "lat": 47.76086,
 "lng": 12.05318
+},
+"kapuzinerweg 1, 83022 rosenheim": {
+"address": "1, Kapuzinerweg, Stocket, Unterfürstätt, Westerndorf St. Peter, Rosenheim, Bayern, 83022, Deutschland",
+"lat": 47.85958,
+"lng": 12.12529
 },
 "kardinal-faulhaber-platz 10, 83022 rosenheim": {
 "address": "10, Kardinal-Faulhaber-Platz, Küpferling, Unterfürstätt, Fürstätt, Rosenheim, Bayern, 83022, Deutschland",
@@ -1166,6 +1181,7 @@
 "lat": 47.8569,
 "lng": 12.1298
 },
+"ludwigsplatz15, 83022 rosenheim": null,
 "marienplatz 1, 83043 bad aibling": {
 "address": "Rathaus Bad Aibling, 1, Marienplatz, Thürham, Harthausen, Mietraching, Bad Aibling, Landkreis Rosenheim, Bayern, 83043, Deutschland",
 "lat": 47.8641,
@@ -1623,6 +1639,11 @@
 "lat": 47.79574,
 "lng": 11.97326
 },
+"schustergasse 17, 83512 wasserburg": {
+"address": "17, Schustergasse, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06068,
+"lng": 12.23152
+},
 "schwarzenbergstr. 7, 83075 bad feilnbach": {
 "address": "7, Schwarzenbergstraße, Rabenstein, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
 "lat": 47.77193,
@@ -1809,6 +1830,11 @@
 "address": "5, Tiroler Straße, Innsiedlung, Oberaudorf, Landkreis Rosenheim, Bayern, 83080, Deutschland",
 "lat": 47.64739,
 "lng": 12.17754
+},
+"traunerstraße  1b, 83278 traunstein": {
+"address": "Traunerstraße, Vorberg, Baumgarten, Gemarkung Traunstein, Seiboldsdorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86662,
+"lng": 12.65143
 },
 "traunerstraße 1, 83278 traunstein": {
 "address": "1, Traunerstraße, Vorberg, Baumgarten, Gemarkung Traunstein, Seiboldsdorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
