@@ -220,6 +220,11 @@
 "lat": 48.07869,
 "lng": 12.39391
 },
+"84529 tittmoning": {
+"address": "84529, Tittmoning, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 48.0467,
+"lng": 12.74015
+},
 "abersdorf 3a, 83083 riedering": {
 "address": "3a, Abersdorf, Moosen, Riedering, Landkreis Rosenheim, Bayern, 83083, Deutschland",
 "lat": 47.85143,
@@ -298,6 +303,11 @@
 "lng": 12.18953
 },
 "am roseneck 18 im stadel, 83209 prien am chiemsee": null,
+"am roseneck 6, 83209 prien am chiemsee": {
+"address": "Haus C, 6, Am Roseneck, Stock, Osternach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.85981,
+"lng": 12.36302
+},
 "am salzstadel 15, 83022 rosenheim": {
 "address": "15, Am Salzstadel, Innenstadt, Rosenheim, Bayern, 83022, Deutschland",
 "lat": 47.85753,
@@ -359,6 +369,11 @@
 "lng": 12.37206
 },
 "aschauer straße 12, 83233 bernau": {
+"address": "Gasthaus Kampenwand, 12, Aschauer Straße, Westerham, Moos, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.81103,
+"lng": 12.37147
+},
+"aschauer straße 12, 83233 bernau a. chiemsee": {
 "address": "Gasthaus Kampenwand, 12, Aschauer Straße, Westerham, Moos, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
 "lat": 47.81103,
 "lng": 12.37147
@@ -588,6 +603,11 @@
 "lat": 47.81948,
 "lng": 12.37925
 },
+"chiemseestr.8, 83022 rosenheim": {
+"address": "8, Chiemseestraße, Beton Bernrieder, Kastenau, Rosenheim, Bayern, 83022, Deutschland",
+"lat": 47.85312,
+"lng": 12.13723
+},
 "chiemseeweg 13, 83093 bad endorf": {
 "address": "Chiemseeweg, Rachenthal, Hofham, Antwort, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
 "lat": 47.90132,
@@ -694,6 +714,11 @@
 "address": "Feldkirchen-Westerham, Landkreis Rosenheim, Bayern, 83620, Deutschland",
 "lat": 47.90161,
 "lng": 11.83964
+},
+"fembach 8, 83358 seebruck": {
+"address": "8, Fembach, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
+"lat": 47.93094,
+"lng": 12.42671
 },
 "festsaal, reit im winkl": {
 "address": "Festsaal, Tiroler Straße, Unterbichl, Reit im Winkl, Landkreis Traunstein, Bayern, 83242, Deutschland",
@@ -913,6 +938,11 @@
 "address": "18, Jensenstraße, Gries, Ernsdorf, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
 "lat": 47.85502,
 "lng": 12.35028
+},
+"jolling 14, 83093 bad endorf": {
+"address": "Solawi Jolling, 14, Jolling, Handwerkerpark Bad Endorf, Jolling, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
+"lat": 47.92105,
+"lng": 12.2861
 },
 "josef-heigenmooser-str. 45, 83339 chieming": {
 "address": "Grundschule und Mittelschule, 45, Josef-Heigenmooser-Straße, Egerer, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
@@ -1324,6 +1354,11 @@
 "lat": 47.6631,
 "lng": 12.11186
 },
+"oberdorfstr. 8, 83253 rimsting": {
+"address": "Pfarrheim St. Nikolaus, 8, Oberdorfstraße, Schafwaschen, Rimsting Bahnhof, Rimsting, Landkreis Rosenheim, Bayern, 83253, Deutschland",
+"lat": 47.87907,
+"lng": 12.33638
+},
 "oberfeldweg 1, 83080 oberaudorf": {
 "address": "Oberfeldweg, Erlenau, Oberaudorf, Landkreis Rosenheim, Bayern, 83080, Deutschland",
 "lat": 47.64605,
@@ -1423,6 +1458,11 @@
 "address": "Pfarrhaus, 6, Rainerstraße, Grubholz, Kolbermoor, Landkreis Rosenheim, Bayern, 83059, Deutschland",
 "lat": 47.8503,
 "lng": 12.06195
+},
+"rathausplatz 1 23, 83088 kiefersfelden": {
+"address": "Rathausplatz, Rain, Kiefersfelden, Landkreis Rosenheim, Bayern, 83088, Deutschland",
+"lat": 47.61285,
+"lng": 12.18949
 },
 "rathausplatz 1, 83059 kolbermoor": {
 "address": "Rathaus Kolbermoor, 1, Rathausplatz, Gehering, Hofleiten, Kolbermoor, Stephanskirchen, Landkreis Rosenheim, Bayern, 83059, Deutschland",
@@ -1729,6 +1769,11 @@
 "lat": 47.85236,
 "lng": 12.63509
 },
+"simon-spannbrucker-str. 3 u. 5, 83413 fridolfing": {
+"address": "Simon-Spannbrucker-Straße, Niederau, Götzing, Fridolfing, Landkreis Traunstein, Bayern, 83413, Deutschland",
+"lat": 47.99939,
+"lng": 12.82506
+},
 "sonnenwiechser straße 12, 83052 bruckmühl, rosenheim": {
 "address": "12, Sonnenwiechser Straße, Sonnenwiechs, Kirchdorf am Haunpold, Bruckmühl, Landkreis Rosenheim, Bayern, 83052, Deutschland",
 "lat": 47.88228,
@@ -1853,6 +1898,11 @@
 "lat": 47.94989,
 "lng": 11.96743
 },
+"unteröd 7, 83123 amerang": {
+"address": "Unteröd, Evenhausen, Amerang, Landkreis Rosenheim, Bayern, 83123, Deutschland",
+"lat": 48.02545,
+"lng": 12.30506
+},
 "vagen, rosenheim": {
 "address": "Vagen, Feldkirchen-Westerham, Landkreis Rosenheim, Bayern, 83620, Deutschland",
 "lat": 47.87434,
@@ -1864,6 +1914,11 @@
 "address": "Vogtareuth, Landkreis Rosenheim, Bayern, 83569, Deutschland",
 "lat": 47.94678,
 "lng": 12.18168
+},
+"vonficht 1, 83278 traunstein": {
+"address": "Studienseminar St. Michael, 1, Vonfichtstraße, Wegscheid, Gemarkung Traunstein, Traunstorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86364,
+"lng": 12.6338
 },
 "waltenbergweg 3, 83370 seeon": {
 "address": "Waltenbergstüberl, 3, Waltenbergweg, Bräuhausen, Weinberg, Seeon, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83370, Deutschland",
