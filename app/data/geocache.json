@@ -750,6 +750,11 @@
 "lat": 47.77256,
 "lng": 12.00608
 },
+"geigelsteinstr. 2, 83512 wasserburg": {
+"address": "2, Geigelsteinstraße, Burgerfeld, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.05114,
+"lng": 12.21996
+},
 "geigelsteinstraße  55, 83259 schleching": {
 "address": "55, Geigelsteinstraße, Ettenhausen, Schleching, Landkreis Traunstein, Bayern, 83259, Deutschland",
 "lat": 47.70418,
@@ -993,6 +998,11 @@
 "address": "10, Kardinal-Faulhaber-Platz, Küpferling, Unterfürstätt, Fürstätt, Rosenheim, Bayern, 83022, Deutschland",
 "lat": 47.85574,
 "lng": 12.11433
+},
+"karl-theodor-platz 7, 83278 traunstein": {
+"address": "7, Karl-Theodor-Platz, Au, Gemarkung Au, Seiboldsdorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86697,
+"lng": 12.64833
 },
 "karolinenplatz 1, 83109 großkarolinenfeld, rosenheim": {
 "address": "Evangelisch-Lutherisches Pfarramt, 1, Karolinenplatz, Großkarolinenfeld, Landkreis Rosenheim, Bayern, 83109, Deutschland",

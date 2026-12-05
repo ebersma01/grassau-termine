@@ -2267,6 +2267,15 @@
 "ts": 1795699552,
 "venue": "Feuerwehrhaus Bruckmühl"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/das-roemische-erbe-antike-identitaet-im-heute-i312.3015267561.html": {
+"address": "Sonnenwiechser Straße 12, 83052 Bruckmühl",
+"cost": "10,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796477521,
+"venue": "Galerie Markt Bruckmühl, Leiterin Melanie Rutsch"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/linux-statt-windows-i312.3015267585.html": {
 "address": "83052 Bruckmühl",
 "cost": null,
@@ -2274,6 +2283,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700200,
+"venue": "VHS Schulungszentrum"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/rehkitzrettung-mit-drohne-wenn-technik-leben-rettet-i312.3015267562.html": {
+"address": "83052 Bruckmühl",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796477521,
 "venue": "VHS Schulungszentrum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/schimmel-vermeiden-und-beseitigen-i312.3015267567.html": {
@@ -3059,6 +3077,24 @@
 "ts": 1795700224,
 "venue": "Kieferer Studio Sport HK"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/kiefersfelden/sonderausstellung-architektur-und-landschaftsmodelle-im-blaahaus-i323.3035187705.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796477521,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/kiefersfelden/sonderausstellung-architektur-und-landschaftsmodelle-im-blaahaus-vernissage-um-1500-i323.3035187705.html": {
+"address": "Innstraße 52, 83088 Kiefersfelden",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796477521,
+"venue": "Industriemuseum Blaahaus Kiefersfelden"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/kiefersfelden/sonderausstellung-james-clay-architekur-und-landschaftsmodelle-i323.3020390229.html": {
 "address": "Innstraße 52, 83088 Kiefersfelden",
 "cost": "kostenlos",
@@ -3553,6 +3589,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699536,
 "venue": "Gemeindesaal der Auferstehungskirche, Oberaudorf"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/autorenlesung-i327.2776049265.html": {
+"address": "Oberfeldweg 1, 83080 Oberaudorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796477521,
+"venue": "Pfarr- und Gemeindebücherei"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/barockmuseum-gemaeldegalerie-i327.798352305.html": {
 "address": "Kufsteiner Str. 14, 83080 Oberaudorf",
@@ -5066,6 +5111,15 @@
 "ts": 1796192863,
 "venue": "Auerbräu Festhalle"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/martin-frank-gruesse-aus-allegro-sued-i268.2916452347.html": {
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796477521,
+"venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/matinee-im-kuenstlerhof-schmetterlinge-im-winter-i224.3029642954.html": {
 "address": "Ludwigsplatz15, 83022 Rosenheim",
 "cost": "16,00 €",
@@ -5984,6 +6038,15 @@
 "ts": 1795757526,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-bis-ca-600-hm-e08fa50ac2a18284ee448ed9eab59b4c9.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1796477521,
+"venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-bis-ca-600-hm-e12ccb34174a799e61ca99d1383033487.html": {
 "address": "Marienplatz 2, 83512 Wasserburg",
 "cost": null,
@@ -6000,6 +6063,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1795691462,
+"venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-e2fa1ad878933820d32513605f9b99d6c.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1796477521,
 "venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-ec497ac64c0fcb55bdfabd2188464e535.html": {
@@ -6029,6 +6101,15 @@
 "ts": 1795691462,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/kaffeeratsch-gartenbauverein-wasserburg-e942b81efa2024616ef5d74326a39fd18.html": {
+"address": "Geigelsteinstr. 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1796477521,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/klubnacht-dj-heroic-e8b248fd839662b2b050d1fb4dcc58087.html": {
 "address": "Bahnhofsplatz 14, 83512 Wasserburg",
 "cost": null,
@@ -6054,6 +6135,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1796361816,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/persoenliche-vorbeugung-und-reaktion-im-zivilschutz-und-katastrophenfall-e91753cd42f953e04263766ea1543f683.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1796477521,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/private-begleitung-von-hilfebeduerftigen-mit-pflegebedarf-im-zivilschutz-und-katastrophenfall-ee23d9b3fb2c51230473783298cf34af7.html": {
@@ -6793,6 +6883,15 @@
 "pagetitle": "Adventskonzert der Bergener Querflöten- und Klavierschüler",
 "ts": 1795691414,
 "venue": "Festsaal Bergen"
+},
+"https://www.chiemsee-chiemgau.info/adventskonzert-mit-silke-aichhorn": {
+"address": "Gehstraße 1, 83313 Siegsdorf",
+"cost": "kostenlos",
+"lat": 47.8181,
+"lng": 12.6486,
+"pagetitle": "Harfenkonzert mit Silke Aichhorn",
+"ts": 1796477519,
+"venue": "Evangelische Kreuzkirche"
 },
 "https://www.chiemsee-chiemgau.info/adventskranzverkauf-seebruck-2026": {
 "address": "Pullacher Str.  14, 83358 Seebruck",
@@ -9881,6 +9980,15 @@
 "ts": 1795691416,
 "venue": "Burg bei Tengling"
 },
+"https://www.chiemsee-chiemgau.info/klarinettentrio-schmuck": {
+"address": "Klosterweg 1, 83370 Seeon",
+"cost": "8 €",
+"lat": 47.9747,
+"lng": 12.448,
+"pagetitle": "Kloster Seeon; Konzert; Mozartwoche; Klarinettentrio Schmuck",
+"ts": 1796477519,
+"venue": "Kloster Seeon, Festsaal"
+},
 "https://www.chiemsee-chiemgau.info/klavierduo-walachowski": {
 "address": "Klosterweg 1, 83370 Seeon",
 "cost": "21 €",
@@ -10853,6 +10961,15 @@
 "ts": 1795843499,
 "venue": "KurCafe Reit im Winkl"
 },
+"https://www.chiemsee-chiemgau.info/ostermarkt-am-lindl-sonntag": {
+"address": "83278 Traunstein",
+"cost": null,
+"lat": 47.8854132,
+"lng": 12.6400382,
+"pagetitle": "Ostermarkt am Lindl-Sonntag",
+"ts": 1796477519,
+"venue": "Innenstadt"
+},
 "https://www.chiemsee-chiemgau.info/ostermarkt-in-siegsdorf": {
 "address": "Rathausplatz 1, 83313 Siegsdorf",
 "cost": null,
@@ -11050,6 +11167,15 @@
 "pagetitle": "Philosophen-Stammtisch",
 "ts": 1796361812,
 "venue": "SG Dorfstüberl Götzing"
+},
+"https://www.chiemsee-chiemgau.info/pilsei-revival-party-back-to-the-good-old-times": {
+"address": "Bahnhofstr. 49, 83329 Waging",
+"cost": null,
+"lat": 47.93187,
+"lng": 12.72837,
+"pagetitle": "Pilsei Revival Party - BACK TO THE GOOD OLD TIMES",
+"ts": 1796477519,
+"venue": "Pubbine's"
 },
 "https://www.chiemsee-chiemgau.info/pixelkids-junge-musiktalente-am-dj-pult": {
 "address": "Haywards-Heath-Weg 1, 83278 Traunstein",
@@ -11383,6 +11509,15 @@
 "pagetitle": "Schafkopfübungsabend in Seeon",
 "ts": 1795691399,
 "venue": "Bürgertreff Seeon"
+},
+"https://www.chiemsee-chiemgau.info/schallplattenmarkt-1": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "20 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Schallplattenmarkt",
+"ts": 1796477519,
+"venue": "Kulturforum Klosterkirche Traunstein"
 },
 "https://www.chiemsee-chiemgau.info/schiessen-am-haegfeld": {
 "address": "83329 Waging am See",
@@ -11753,6 +11888,15 @@
 "ts": 1795691432,
 "venue": "Kurpark Ruhpolding"
 },
+"https://www.chiemsee-chiemgau.info/singen-macht-spass": {
+"address": "Karl-Theodor-Platz 7, 83278 Traunstein",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Singen macht Spaß!",
+"ts": 1796477519,
+"venue": "Gemeinschaftsraum in der Au"
+},
 "https://www.chiemsee-chiemgau.info/singen-unterm-christbaum-1": {
 "address": "Rathausplatz 1, 83246 Unterwössen",
 "cost": null,
@@ -11833,6 +11977,15 @@
 "pagetitle": "Sonderausstellung: „Bauernhof und Luxusvilla - Römische Landwirtschaft zwischen Inn und Salzach“",
 "ts": 1795691396,
 "venue": "Römermuseum Bedaium"
+},
+"https://www.chiemsee-chiemgau.info/sonderfahrt-zur-eroeffnung-des-bmw-ibu-biathlon-weltcup-2027": {
+"address": "Traunsteiner Straße 22, 83334 Inzell",
+"cost": "7 €",
+"lat": 47.7655216,
+"lng": 12.7473246,
+"pagetitle": "Sonderfahrt zur Eröffnung des BMW IBU Biathlon Weltcup 2027",
+"ts": 1796477519,
+"venue": "Busbahnhof"
 },
 "https://www.chiemsee-chiemgau.info/soulfulflow-yoga-matten-pilates": {
 "address": "Max Huberstr. 2, 83355 Grabenstätt",

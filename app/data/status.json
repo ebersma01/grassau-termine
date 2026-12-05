@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T06:23:47+01:00",
- "total": 3337,
+ "generated": "2026-12-05T14:32:03+01:00",
+ "total": 3303,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,10 +13,10 @@
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 0,
+   "found": 10,
    "events": 0,
    "ok": false,
-   "error": "keine Termine erkannt"
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
    "id": "achental",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2127,
-   "events": 2015,
+   "found": 2111,
+   "events": 1999,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1539,
-   "events": 1430,
+   "found": 1518,
+   "events": 1409,
    "ok": true,
    "error": null
   },
@@ -53,8 +53,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 126,
-   "events": 125,
+   "found": 123,
+   "events": 122,
    "ok": true,
    "error": null
   },
@@ -85,7 +85,7 @@
   {
    "id": "th-rosenheim",
    "name": "Technische Hochschule Rosenheim",
-   "found": 9,
+   "found": 10,
    "events": 1,
    "ok": true,
    "error": null
