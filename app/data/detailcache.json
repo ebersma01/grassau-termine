@@ -1322,6 +1322,15 @@
 "ts": 1795699550,
 "venue": "Rathaus Bad Feilnbach"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/faschingsgaudi-am-unsinnigen-donnerstag-i401.2722935325.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/fuehrung-deisenrieder-wetterstollen-i401.2838532936.html": {
 "address": "Feilnbacher Str. 135, 83075 Bad Feilnbach",
 "cost": "8,00 €",
@@ -2024,6 +2033,15 @@
 "ts": 1795699530,
 "venue": "KUNSTschmiede"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/brannenburg/weiberfasching-i310.8956038.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/brannenburg/weihnachts-brunch-auf-dem-wendelstein-i310.2845165395.html": {
 "address": "Sudelfeldstr. 104, 83098 Brannenburg",
 "cost": "89,00 €",
@@ -2725,6 +2743,24 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700228,
 "venue": "Pub"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/weiberfasching-kaffeekraenzchen-mit-dj-michi-und-stefan-i317.97405841.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/weiberfasching-mit-verschiedenen-auftritten-und-den-4-takt-i317.241446107.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/frasdorf/advents-hoagascht-beim-anderlbauer-i318.3028162439.html": {
 "address": "Hauptstrasse 4, 83112 Frasdorf",
@@ -3977,6 +4013,15 @@
 "ts": 1795699552,
 "venue": "Evangelisches Gemeindehaus"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-am-unsinnigen-donnerstag-mit-zed-mitchell-band-i327.2999416500.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-i327.1728329164.html": {
 "address": "Tiroler Str. 5, 83080 Oberaudorf",
 "cost": "kostenlos",
@@ -4651,6 +4696,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700226,
 "venue": "Praxisgemeinschaft Berührungsreich"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/unsinniger-donnerstag-mit-buntem-faschingstreiben-i329.3014798664.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/vereinetreffen-2027-i329.2613684622.html": {
 "address": "Rathausplatz 1, 83209 Prien am Chiemsee",
@@ -5399,6 +5453,15 @@
 "ts": 1796192864,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/the-music-of-ludovico-einaudi-tribute-klavierkonzert-i268.2916452356.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/the-original-usa-gospel-singers-band-i268.3003828301.html": {
 "address": "Kufsteiner Straße 4, 83022 Rosenheim",
 "cost": null,
@@ -5912,6 +5975,15 @@
 "ts": 1795700213,
 "venue": "Theaterbar des Theater Wasserburg"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/wasserburg-am-inn/betreutes-trinken-mit-rosalie-schlagheck-i383.2961805720.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564452,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-am-inn/betreutes-trinken-mit-susan-hecker-i383.2961805720.html": {
 "address": null,
 "cost": null,
@@ -5973,6 +6045,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1795930107,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/advent-in-der-sturm-galerie-von-vera-maria-sturm-an-der-frauenkirche-in-wasserburg-a-inn-ecbfc6a76e83e43f838d49b32a1e9407f.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564453,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/advent-in-der-sturm-galerie-von-vera-maria-sturm-an-der-frauenkirche-in-wasserburg-a-inn-efa6b08d66e1dddeff0ef486694121bc1.html": {
@@ -6038,6 +6119,15 @@
 "ts": 1795757526,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-weihnachtsfeier-e12fa416e82b5b8f69d9dfb9f6aef6567.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564453,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-bis-ca-600-hm-e08fa50ac2a18284ee448ed9eab59b4c9.html": {
 "address": "Marienplatz 2, 83512 Wasserburg",
 "cost": null,
@@ -6091,6 +6181,15 @@
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1795691462,
 "venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/der-weihnachts-kasperl-kommt-in-den-gasthof-staudham-wasserburg-e4ace12c482f563770c858677ef69d760.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796564453,
+"venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/jazz-im-gimplkeller-kilian-kemmer-trio-feat-matthieu-bordenave-eb45d3a3e7f74b0dfc3c954f6e07c4a14.html": {
 "address": "Marienplatz 25, 83512 Wasserburg",

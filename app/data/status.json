@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T14:32:03+01:00",
- "total": 3303,
+ "generated": "2026-12-06T14:40:54+01:00",
+ "total": 3252,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2111,
-   "events": 1999,
+   "found": 2093,
+   "events": 1981,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1518,
-   "events": 1409,
+   "found": 1481,
+   "events": 1374,
    "ok": true,
    "error": null
   },
@@ -109,7 +109,7 @@
   {
    "id": "wasserburg",
    "name": "Wasserburg am Inn",
-   "found": 25,
+   "found": 26,
    "events": 24,
    "ok": true,
    "error": null
