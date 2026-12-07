@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T14:40:54+01:00",
- "total": 3252,
+ "generated": "2026-12-07T16:35:08+01:00",
+ "total": 3198,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,10 +13,10 @@
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 10,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "keine Termine erkannt"
   },
   {
    "id": "achental",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2093,
-   "events": 1981,
+   "found": 2087,
+   "events": 1976,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1481,
-   "events": 1374,
+   "found": 1420,
+   "events": 1317,
    "ok": true,
    "error": null
   },
@@ -46,15 +46,15 @@
    "id": "dav-rosenheim",
    "name": "DAV Sektion Rosenheim",
    "found": 56,
-   "events": 5,
+   "events": 6,
    "ok": true,
    "error": null
   },
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 123,
-   "events": 122,
+   "found": 122,
+   "events": 121,
    "ok": true,
    "error": null
   },
@@ -69,8 +69,8 @@
   {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 10,
-   "events": 6,
+   "found": 9,
+   "events": 5,
    "ok": true,
    "error": null
   },

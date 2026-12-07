@@ -235,6 +235,11 @@
 "lat": 47.76125,
 "lng": 12.05118
 },
+"alkorstr. 14, 83512 wasserburg": {
+"address": "Wohnmobilstellplatz Am Badria, 14, Alkorstraße, Burgerfeld, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.05147,
+"lng": 12.2266
+},
 "alkorstr. 14, 83512 wasserburg a. inn": {
 "address": "Wohnmobilstellplatz Am Badria, 14, Alkorstraße, Burgerfeld, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
 "lat": 48.05147,
@@ -734,6 +739,11 @@
 "address": "Flintsbach am Inn, Landkreis Rosenheim, Bayern, 83126, Deutschland",
 "lat": 47.71187,
 "lng": 12.12216
+},
+"florianweg 5, 83209 prien-atzing": {
+"address": "Freiwillige Feuerwehr Atzing, 5, Florianweg, Mühlthal, Bachham, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.8418,
+"lng": 12.31457
 },
 "frasdorf": {
 "address": "Frasdorf, Landkreis Rosenheim, Bayern, 83112, Deutschland",
@@ -1444,6 +1454,11 @@
 "lat": 47.85417,
 "lng": 12.34555
 },
+"prien-atzing": {
+"address": "Prien, Kaltenbach, Bachham, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.84033,
+"lng": 12.32134
+},
 "pullacher str.  14, 83358 seebruck": {
 "address": "EDEKA, 14, Pullacher Straße, Gewerbegebiet Seebruck, Graben, Seebruck, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
 "lat": 47.94056,
@@ -1503,6 +1518,11 @@
 "address": "Rathausplatz, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
 "lat": 47.81425,
 "lng": 12.37598
+},
+"rathausplatz 1, 83250 marquartstein": {
+"address": "Rathausplatz, Gränzmühle, Marquartstein, Marquartstein (VGem), Landkreis Traunstein, Bayern, 83250, Deutschland",
+"lat": 47.75865,
+"lng": 12.4623
 },
 "rathausplatz 5, 83088 kiefersfelden": {
 "address": "Innsola, 5, Rathausplatz, Rain, Kiefersfelden, Landkreis Rosenheim, Bayern, 83088, Deutschland",
@@ -1753,6 +1773,11 @@
 "address": "St. Georg, 10, Seeoner Straße, Wöhr, Eggstätt, Landkreis Rosenheim, Bayern, 83125, Deutschland",
 "lat": 47.9282,
 "lng": 12.38159
+},
+"seeplatz 5, 83257 gstadt a. chiemsee": {
+"address": "5, Seeplatz, Aisching, Gstadt am Chiemsee, Breitbrunn am Chiemsee (VGem), Landkreis Rosenheim, Bayern, 83257, Deutschland",
+"lat": 47.88384,
+"lng": 12.41873
 },
 "seestr. 120, 83209 prien am chiemsee": {
 "address": "Prienavera, 120, Seestraße, Stock, Osternach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",

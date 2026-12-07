@@ -2924,6 +2924,15 @@
 "ts": 1795700233,
 "venue": "Karolinenkirche"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/gstadt-a-chiemsee/inspirationen-aus-dem-leben-aus-der-natur-i407.3036750711.html": {
+"address": "Seeplatz 5, 83257 Gstadt a. Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796657703,
+"venue": "Haus des Gastes Gstadt"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/gstadt-a-chiemsee/pilatesflow-i407.2893129872.html": {
 "address": "Breitbrunner Str. 11, 83257 Gstadt a. Chiemsee",
 "cost": "20 €",
@@ -3320,6 +3329,15 @@
 "ts": 1795700212,
 "venue": "Platz vor dem Alten Rathaus"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/elfersymposium-faschingsverein-mangfalltal-ev-i324.3020943636.html": {
+"address": "Rosenheimer Straße 8, 83059 Kolbermoor",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796657703,
+"venue": "Mareissaal"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/englisch-stammtisch-i324.2937871745.html": {
 "address": "Rathausplatz 1, 83059 Kolbermoor",
 "cost": "kostenlos",
@@ -3455,6 +3473,15 @@
 "ts": 1795699528,
 "venue": "Hofwirtschaft Biohof Schlarb"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/rauhnacht-kolbermoor-2026-i324.3036146386.html": {
+"address": "Rosenheimer Straße 1, 83059 Kolbermoor",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796657703,
+"venue": "Platz vor dem Alten Rathaus"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/seniorenkino-i324.2976039051.html": {
 "address": "Rathausplatz 1, 83059 Kolbermoor",
 "cost": "kostenlos",
@@ -3508,6 +3535,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1796192862,
 "venue": "Saxenkam/Freibichl"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/neubeuern/ausstellung-alexa-ahrabian-mit-nina-riedl-vernissage-i325.2340172756.html": {
+"address": "Marktplatz 4, 83115 Neubeuern",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796657703,
+"venue": "Galerie am Markt"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/evangelischer-gespraechskreis-i325.3021007580.html": {
 "address": "83115 Neubeuern",
@@ -4786,6 +4822,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699549,
 "venue": "Kneipp Verein e.V."
+},
+"http://veranstaltungen.chiemsee-alpenland.de/prien-atzing/daxnball-faschingsball-im-trachtenheim-atzing-i329.2990607974.html": {
+"address": "Florianweg 5, 83209 Prien-Atzing",
+"cost": "8,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796657703,
+"venue": "GTEV Atzing -"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien/aqua-fit-i329.2761173322.html": {
 "address": "Seestraße 120, 83209 Prien",
@@ -6101,6 +6146,15 @@
 "ts": 1795691462,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/basketball-2-damen-bundesliga-sued-heimspiel-des-tsv-1880-wasserburg-e0e8460cf22d40ae36ea29dcb696346d7.html": {
+"address": "Alkorstr. 14, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1796657703,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/christkindlshopping-eff2793d7d021ad41bef1c79efdb761dd.html": {
 "address": "Herrengasse 10, 83512 Wasserburg am Inn",
 "cost": null,
@@ -7298,6 +7352,15 @@
 "ts": 1795691443,
 "venue": "Camping Lindlbauer"
 },
+"https://www.chiemsee-chiemgau.info/ballonwochen": {
+"address": "Kreuzfeldstr. 44, 83334 Inzell",
+"cost": null,
+"lat": 47.76719850000001,
+"lng": 12.7534251,
+"pagetitle": "Ballonwochen",
+"ts": 1796657702,
+"venue": "Camping Lindlbauer"
+},
 "https://www.chiemsee-chiemgau.info/band-bayernand-konzert-programm-christkindlmarkt": {
 "address": "Stadtplatz null, 83278 Traunstein",
 "cost": null,
@@ -7675,6 +7738,15 @@
 "pagetitle": "Böllerschießen Altschützen",
 "ts": 1796361811,
 "venue": "Filialkirche St.Johann"
+},
+"https://www.chiemsee-chiemgau.info/bosnafest": {
+"address": "Rathausplatz 1, 83250 Marquartstein",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Bosnafest",
+"ts": 1796657702,
+"venue": "Rathausplatz Marquartstein"
 },
 "https://www.chiemsee-chiemgau.info/bosnagluehen-in-oberwoessen-1": {
 "address": "83246 Unterwössen",
@@ -8351,6 +8423,15 @@
 "ts": 1795691406,
 "venue": "Sportplatz Schleching"
 },
+"https://www.chiemsee-chiemgau.info/der-dorfplatz-glueht-gluehweinverkauf-olle-fuer-olle": {
+"address": "83259 Schleching",
+"cost": null,
+"lat": 47.7180049,
+"lng": 12.3860704,
+"pagetitle": "\"Der Dorfplatz glüht\" (Glühweinverkauf) - Olle für Olle",
+"ts": 1796657702,
+"venue": "Dorfplatz in Schleching"
+},
 "https://www.chiemsee-chiemgau.info/der-geschichte-auf-der-spur": {
 "address": "Stadtplatz 2, 83278 Traunstein",
 "cost": "kostenlos",
@@ -8737,6 +8818,15 @@
 "pagetitle": "Faschingskranzerl vom VdK",
 "ts": 1795691444,
 "venue": "Festsaal Siegsdorf"
+},
+"https://www.chiemsee-chiemgau.info/faschingskranzl-vdk-woessen-1": {
+"address": "Dorfstraße 10, 83246 Unterwössen",
+"cost": null,
+"lat": 47.7095222,
+"lng": 12.4806776,
+"pagetitle": "Faschingskranzl VdK Wössen",
+"ts": 1796657702,
+"venue": "Altes Schulhaus Oberwössen"
 },
 "https://www.chiemsee-chiemgau.info/faschingsumzug": {
 "address": "83242 Reit im Winkl",
@@ -9358,6 +9448,15 @@
 "pagetitle": "Glühweinhütte",
 "ts": 1795691387,
 "venue": "Sabines Meindl-Alm"
+},
+"https://www.chiemsee-chiemgau.info/gluehweinstand-des-musikvereins-staudach-egerndach-ev": {
+"address": "83224 Staudach-Egerndach",
+"cost": null,
+"lat": 47.7916318,
+"lng": 12.4451192,
+"pagetitle": "Glühweinstand des Musikvereins Staudach-Egerndach e.V.",
+"ts": 1796657702,
+"venue": "Tourist-Info Staudach-Egerndach"
 },
 "https://www.chiemsee-chiemgau.info/gluehweinverkauf-standkonzert-hammer": {
 "address": "Rupertusstraße 1, 83313 Siegsdorf",
@@ -10402,6 +10501,15 @@
 "pagetitle": "Volksmusik-Hoagart \"Live Aufgspuit Traunstein\"",
 "ts": 1795691424,
 "venue": "Kulturforum Klosterkirche Traunstein"
+},
+"https://www.chiemsee-chiemgau.info/live-im-bacchus-superbock": {
+"address": "Marktplatz 4, 83329 Waging am See",
+"cost": "kostenlos",
+"lat": 47.9335,
+"lng": 12.734,
+"pagetitle": "Live im Bacchus: Superbock",
+"ts": 1796657702,
+"venue": "Bacchus wein - café - bar"
 },
 "https://www.chiemsee-chiemgau.info/live-konzert-der-nino-aus-wien": {
 "address": "Hinter der Veste 4, 83278 Traunstein",
@@ -11555,6 +11663,15 @@
 "ts": 1796361811,
 "venue": "Unternbergbahn"
 },
+"https://www.chiemsee-chiemgau.info/salzburger-passionssingen-2027-pilatus-von-josef-radauer": {
+"address": "Dorfstr. 11, 83246 Unterwössen",
+"cost": "25 €",
+"lat": 47.7084049,
+"lng": 12.4811671,
+"pagetitle": "Salzburger Passionssingen 2027 \"Pilatus\" von Josef Radauer",
+"ts": 1796657703,
+"venue": "Pfarrkirche St. Martin"
+},
 "https://www.chiemsee-chiemgau.info/sankt-valentiner-seelenzuckerl-alpenlaendischer-advent": {
 "address": "St. Valentin 14, 83324 Ruhpolding",
 "cost": null,
@@ -11599,6 +11716,15 @@
 "pagetitle": "Saurier - Spurensuche durch die Urzeit",
 "ts": 1795691428,
 "venue": "MammutMuseum Siegsdorf"
+},
+"https://www.chiemsee-chiemgau.info/schaefflertanz": {
+"address": "83379 Wonneberg",
+"cost": null,
+"lat": 47.9147636,
+"lng": 12.719131199999993,
+"pagetitle": "Schäfflertanz",
+"ts": 1796657702,
+"venue": "Dorfplatz St. Leonhard"
 },
 "https://www.chiemsee-chiemgau.info/schafkopfuebungsabend-in-seeon": {
 "address": "Altenmarkter Str. 20, 83370 Seeon",
@@ -11716,6 +11842,15 @@
 "pagetitle": "Schneeschuhwanderung \"Besonderes Erlebnis bei Nacht\"",
 "ts": 1795691427,
 "venue": "Skischule Reit im Winkl"
+},
+"https://www.chiemsee-chiemgau.info/schneeschuhwanderung-durch-ruhpoldings-winterwelt": {
+"address": "Bahnhofstraße 8, 83324 Ruhpolding",
+"cost": "49 €",
+"lat": 47.7622,
+"lng": 12.6487,
+"pagetitle": "Schneeschuhwanderung durch Ruhpoldings Winterwelt",
+"ts": 1796657702,
+"venue": "Treffpunkt Tourist Info"
 },
 "https://www.chiemsee-chiemgau.info/schneeschuhwanderung-erlebnis-auf-schneeschuhen": {
 "address": "Dorfstraße 38 a, 83242 Reit im Winkl",
@@ -12770,6 +12905,15 @@
 "ts": 1795691404,
 "venue": "Gemeindebücherei Seeon"
 },
+"https://www.chiemsee-chiemgau.info/vorsilvester": {
+"address": "83259 Schleching",
+"cost": null,
+"lat": 47.7180049,
+"lng": 12.3860704,
+"pagetitle": "Vorsilvester",
+"ts": 1796657702,
+"venue": "Dorfplatz in Schleching"
+},
 "https://www.chiemsee-chiemgau.info/vortrag-die-freiheit-einer-roemerin": {
 "address": "Chiemseepark (Yachthafen) 7, 83358 Seebruck",
 "cost": "kostenlos",
@@ -12886,6 +13030,15 @@
 "pagetitle": "Weihnachtlicher Umtrunk",
 "ts": 1795691422,
 "venue": "Feuerwehrhaus in Pietling"
+},
+"https://www.chiemsee-chiemgau.info/weihnachtliches-erzaehlen-fuer-kindergartenkinder": {
+"address": "Schulstraße 5a, 83370 Seeon",
+"cost": null,
+"lat": 47.9744,
+"lng": 12.4605,
+"pagetitle": "Weihnachtliches Erzählen für Kindergartenkinder",
+"ts": 1796657702,
+"venue": "Gemeindebücherei Seeon"
 },
 "https://www.chiemsee-chiemgau.info/weihnachtliches-schlagerspecial-nicki-weihnachten-mit-nicki": {
 "address": "Crailsheimstraße 12, 83278 Traunstein",
@@ -13292,6 +13445,15 @@
 "ts": 1795691388,
 "venue": "Staatl. Berufsschule II"
 },
+"https://www.chiemsee-chiemgau.info/zertifizierter-yogakurs-am-vormittag-mit-ida-fabritius": {
+"address": "Am Zenzenberg 7, 83339 Chieming",
+"cost": "150 €",
+"lat": 47.89212,
+"lng": 12.540899999999965,
+"pagetitle": "Zertifizierter Yogakurs am Vormittag mit Ida Fabritius",
+"ts": 1796657703,
+"venue": "Pfarrheim Chieming"
+},
 "https://www.chiemsee-chiemgau.info/zipfelbobrennen-am-unternberg": {
 "address": "Raffner Alm 2, 83324 Ruhpolding",
 "cost": "5,00 €",
@@ -13362,6 +13524,15 @@
 "lng": null,
 "pagetitle": "Sektion Rosenheim - European Outdoor Film Festival",
 "ts": 1795691467,
+"venue": null
+},
+"https://www.dav-rosenheim.de/events/veranstaltung/Huttenwochenende-Hochries-zum-150-jahrigen-Jubilaum/164379": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Sektion Rosenheim - Hüttenwochenende Hochries zum 150-jährigen Jubiläum",
+"ts": 1796657704,
 "venue": null
 },
 "https://www.dav-rosenheim.de/events/veranstaltung/Jugendvollversammlung/164192": {
