@@ -1,4 +1,13 @@
 {
+"http://veranstaltungen.chiemsee-alpenland.de/altenbeuern/neubeurer-krippenweg-i2735.3036750635.html": {
+"address": "Friedhof Altenbeuern, 83115 Altenbeuern",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744390,
+"venue": "Neubeurer Krippenweg"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/amerang/advent-im-vierseithof-samstag-i345.3017928795.html": {
 "address": "Hopfgarten 2, 83123 Amerang",
 "cost": "kostenlos",
@@ -169,6 +178,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699524,
 "venue": "Fundmuseum Höhenberg"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/aschau-ichiemgau/gildeball-der-faschingsgilde-aschau-ev-i304.2755250513.html": {
+"address": "An der Festhalle 6, 83229 Aschau i.Chiemgau",
+"cost": "20,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744394,
+"venue": "Festhalle Hohenaschau"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/aschau-ichiemgau/gluehweinabend-mit-flohmarkt-i304.3020326562.html": {
 "address": "Dorfstr. 8, 83229 Aschau i.Chiemgau",
@@ -926,6 +944,15 @@
 "ts": 1796361815,
 "venue": "Brasserie Weissbräu"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/kinderfasching-der-endorfer-faschingsgilde-i374.2926184232.html": {
+"address": "Kirchplatz 1, 83093 Bad Endorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744393,
+"venue": "Kath. Pfarrsaal"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/kulturkreis-bad-endorf-weihnachtsausstellung-i374.3014717810.html": {
 "address": "Bahnhofstr. 21a, 83093 Bad Endorf",
 "cost": "kostenlos",
@@ -1032,6 +1059,24 @@
 "lat": null,
 "lng": null,
 "ts": 1795700216,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-hering-zum-langbuergnersee-i374.266518782.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796744393,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-hering-zum-ueberraschungsziel-i374.266518782.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796744393,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-obermaier-zum-langbuergnersee-i374.266518782.html": {
@@ -1393,6 +1438,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699556,
 "venue": "Dorfplatz Kematen"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/kinderfaschingszug-i401.3020326511.html": {
+"address": "Kreuthweg 23, 83075 Bad Feilnbach",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744393,
+"venue": "Sportheim des ASV Au"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/koenigsschiessen-der-sg-hubertus-au-i401.2700403178.html": {
 "address": "Schulweg 7, 83075 Bad Feilnbach",
@@ -2454,6 +2508,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700225,
+"venue": "Gasthof \"Unterwirt\""
+},
+"http://veranstaltungen.chiemsee-alpenland.de/eggstaett/kinderfasching-des-msc-i314.3020862164.html": {
+"address": "Kirchplatz 8, 83125 Eggstätt",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744393,
 "venue": "Gasthof \"Unterwirt\""
 },
 "http://veranstaltungen.chiemsee-alpenland.de/eggstaett/kinderfaschingsball-des-asv-eggstaett-i314.3020860190.html": {
@@ -3536,6 +3599,15 @@
 "ts": 1796192862,
 "venue": "Saxenkam/Freibichl"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/neubeuern/ausstellung-alexa-ahrabian-mit-nina-riedl-i325.2340172756.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796744394,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/ausstellung-alexa-ahrabian-mit-nina-riedl-vernissage-i325.2340172756.html": {
 "address": "Marktplatz 4, 83115 Neubeuern",
 "cost": "kostenlos",
@@ -3616,6 +3688,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700218,
 "venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/neubeuern/schlosskonzert-dominik-wagner-can-cakmur-i325.2959237661.html": {
+"address": "Schlossstr. 20, 83115 Neubeuern",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744394,
+"venue": "Festsaal Schloss Neubeuern"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/schlosskonzert-julia-bullock-christian-reif-i325.2959237643.html": {
 "address": "Schlossstr. 20, 83115 Neubeuern",
@@ -3788,6 +3869,15 @@
 "ts": 1795700233,
 "venue": null
 },
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/gefuehrte-wanderung-vom-eis-geformt-eine-spannende-zeitreise-auf-den-schlossberg-in-oberaudorf-i327.3037440726.html": {
+"address": "Kufsteiner Straße 6, 83080 Oberaudorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744391,
+"venue": "Treffpunkt: Rathausplatz"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/hans-berger-adventsingen-wacht-auf-ruft-uns-die-stimme-i327.2885011171.html": {
 "address": "Oberfeldweg 1, 83080 Oberaudorf",
 "cost": "20,00 €",
@@ -3958,6 +4048,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700233,
 "venue": "Hirschalm und Tourist-Information Oberaudorf"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/nachtfaschingszug-und-wsv-ball-mit-dem-motto-water-world-i327.27474680.html": {
+"address": "Kufsteiner Str. 4, 83080 Oberaudorf",
+"cost": "15,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744394,
+"venue": "Kursaal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/niederaudorfer-gluehweinfestl-i327.137201312.html": {
 "address": "Dorfstraße, 83080 Oberaudorf",
@@ -4427,6 +4526,15 @@
 "ts": 1795700216,
 "venue": "Chiemsee Saal"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/dynamisches-tierkreiszeichnen-in-den-rauhenaechten-i329.3034070844.html": {
+"address": "Bachstr.16, 83209 Prien am Chiemsee",
+"cost": "270,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744391,
+"venue": "Raum für Biografiearbeit"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/electro-on-ice-i329.2966232015.html": {
 "address": "83209 Prien am Chiemsee",
 "cost": "kostenlos",
@@ -4697,6 +4805,15 @@
 "ts": 1795700200,
 "venue": "Evangelisches Gemeindezentrum"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/schnupperstunde-dynamisches-tierkreiszeichnen-i329.3034070845.html": {
+"address": "Bachstraße 17, 83209 Prien am Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744391,
+"venue": "Raum für Biografiearbeit"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/seniorenwandergruppe-i329.2357713480.html": {
 "address": "Beilhackstr. 1, 83209 Prien am Chiemsee",
 "cost": null,
@@ -4750,6 +4867,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700227,
 "venue": "Marktgemeinde Prien"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/verlegt-in-den-chiemsee-saal-monika-baumgartner-wellkueren-die-heilige-nacht-i329.3009581922.html": {
+"address": "Alte Rathausstr. 11, 83209 Prien am Chiemsee",
+"cost": "32 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744391,
+"venue": "Chiemsee Saal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/vorsilvesterparty-i329.3007365156.html": {
 "address": "Wendelsteinstrasse, 83209 Prien am Chiemsee",
@@ -5002,6 +5128,24 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699530,
 "venue": "Im Freizeitzentrum Turner Hölzl"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/advent-wie-frueher-i221.3037508210.html": {
+"address": "Ludwigsplatz 26 - Im Mittertor, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744390,
+"venue": "Städtisches Museum"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/advent-wie-frueher-im-staedtischen-museum-i221.3037508208.html": {
+"address": "Ludwigsplatz 26 - Im Mittertor, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744390,
+"venue": "Städtisches Museum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/all-i-want-for-christmas-i268.2915797317.html": {
 "address": "Kufsteiner Straße 4, 83022 Rosenheim",
@@ -5416,6 +5560,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795700221,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/stadt-und-landball-2027-i303.1030463867.html": {
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1796744394,
+"venue": "KUKO Rosenheim"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/stadtfuehrung-auf-den-spuren-der-rosenheim-cops-i221.3017253241.html": {
 "address": "Am Hammerweg 1, im Parkhaus (P 1), 83022 Rosenheim",
@@ -7415,6 +7568,15 @@
 "ts": 1795691449,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
+"https://www.chiemsee-chiemgau.info/bauernzunft-neueste-alte-lieder-aller-zeiten": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "30,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Bauernzunft",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/bayerischer-musikabend": {
 "address": "Birnbacher Straße 1, 83242 Reit im Winkl",
 "cost": null,
@@ -8243,6 +8405,15 @@
 "ts": 1795691418,
 "venue": "Foyer Kulturforum Klosterkirche"
 },
+"https://www.chiemsee-chiemgau.info/citybeats-vinyl-only": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "kostenlos",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "CitybeaTS - Vinyl Only",
+"ts": 1796744389,
+"venue": "Foyer Kulturforum Klosterkirche"
+},
 "https://www.chiemsee-chiemgau.info/claudia-koreck-weihnachtskonzert": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
 "cost": "37,50 €",
@@ -8531,6 +8702,15 @@
 "ts": 1795691412,
 "venue": "Hotel \"Eichenhof\""
 },
+"https://www.chiemsee-chiemgau.info/dirk-rohrbach-wanderlust-abenteuer-in-amerika": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "20,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Dirk Rohrbach | Wanderlust",
+"ts": 1796744389,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/dirndlschaft-erlstaett-weihnachtsfeier": {
 "address": "Raiffeisenstr. 1, 83355 Grabenstätt",
 "cost": null,
@@ -8702,6 +8882,15 @@
 "ts": 1795691437,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
+"https://www.chiemsee-chiemgau.info/eroeffnung-der-chiemgauer-medienwochen-unser-leben-mit-ki": {
+"address": "Ludwigstraße 10, 83278 Traunstein",
+"cost": null,
+"lat": 47.870307,
+"lng": 12.6453858,
+"pagetitle": "Eröffnung der Chiemgauer Medienwochen",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/eroeffnung-krippenweg-1": {
 "address": "83236 Übersee",
 "cost": null,
@@ -8800,6 +8989,15 @@
 "pagetitle": "Faschingskonzert",
 "ts": 1795691446,
 "venue": "Achental Halle"
+},
+"https://www.chiemsee-chiemgau.info/faschingskranzl": {
+"address": "Traunsteiner Str. 21, 83379 Wonneberg",
+"cost": null,
+"lat": 47.89944,
+"lng": 12.6913,
+"pagetitle": "Faschingskranzl",
+"ts": 1796744389,
+"venue": "Landgasthof Alpenblick"
 },
 "https://www.chiemsee-chiemgau.info/faschingskranzl-1": {
 "address": "Weißachener Str. 23, 83346 Bergen",
@@ -9386,6 +9584,15 @@
 "ts": 1795691418,
 "venue": "Café Paula"
 },
+"https://www.chiemsee-chiemgau.info/gesundheitstag-traunstein-natuerlich-gesund": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "10,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Gesundheitstag | Traunstein",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/giovedi-vocale-ois-of-giovedi": {
 "address": "Klosterweg 1, 83370 Seeon",
 "cost": "21 €",
@@ -9575,6 +9782,15 @@
 "ts": 1795691444,
 "venue": "Gut Sossau"
 },
+"https://www.chiemsee-chiemgau.info/hardstyle-overload": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "30,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Hardstyle Overload",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/harter-starkbierfest": {
 "address": "Tabinger Straße 13, 83339 Chieming",
 "cost": null,
@@ -9592,6 +9808,15 @@
 "pagetitle": "Hatha Yoga mit Uschi Bauer",
 "ts": 1795691399,
 "venue": "Haus der Vereine Ising"
+},
+"https://www.chiemsee-chiemgau.info/hausfuehrung-mit-hans-peter-weiss": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "kostenlos",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Hausführung \"Hinter die Kulissen des Kulturforums\"",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
 },
 "https://www.chiemsee-chiemgau.info/heilige-messe-zum-neujahr": {
 "address": "Bahnhofstr. 7, 83346 Bergen",
@@ -9827,6 +10052,15 @@
 "ts": 1795691448,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
+"https://www.chiemsee-chiemgau.info/island-film-reise-mit-live-gesang": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "30,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Island | Filmreise mit Live-Gesang",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/jahreskonzert-der-jugendkapelle": {
 "address": "Blaue-Wand-Straße 1, 83313 Siegsdorf",
 "cost": null,
@@ -9862,6 +10096,15 @@
 "pagetitle": "Jazzbrunch im Café Paula",
 "ts": 1795691396,
 "venue": "Café Paula"
+},
+"https://www.chiemsee-chiemgau.info/jazzy-monday-kulturforum": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": null,
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Jazzy Monday",
+"ts": 1796744389,
+"venue": "Kulturforum Klosterkirche Traunstein"
 },
 "https://www.chiemsee-chiemgau.info/jeder-macht-geschichte-doch-nicht-jeder-wird-dabei-so-sichtbar": {
 "address": "Stadtplatz 2-3, 83278 Traunstein",
@@ -10997,6 +11240,15 @@
 "ts": 1795691401,
 "venue": "Tourist-Information Bergen"
 },
+"https://www.chiemsee-chiemgau.info/nachtwaechter-rundgang-anmeldung-erforderlich": {
+"address": "Stadtplatz 2, 83278 Traunstein",
+"cost": "5 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Nachtwächter-Rundgang - Anmeldung erforderlich",
+"ts": 1796744389,
+"venue": "Treffpunkt: Eingang Stadtmuseum Heimathaus"
+},
 "https://www.chiemsee-chiemgau.info/naehmaschinen-quartett": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
 "cost": "28 €",
@@ -11033,6 +11285,15 @@
 "ts": 1795691452,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
+"https://www.chiemsee-chiemgau.info/ned-mit-mir-senioren-praeventionskabarett": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": null,
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "\"Ned mit mir\"  Senioren-Präventionskabarett mit Tom Bauer",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/neuseeland": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
 "cost": "18 €",
@@ -11040,6 +11301,15 @@
 "lng": 12.6451387,
 "pagetitle": "Neuseeland",
 "ts": 1795691443,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
+"https://www.chiemsee-chiemgau.info/neuseeland-200-tage-am-schoensten-ende-der-welt": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "20,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Neuseeland",
+"ts": 1796744389,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
 "https://www.chiemsee-chiemgau.info/nikolaus-hutzenalm": {
@@ -11402,6 +11672,15 @@
 "ts": 1795691389,
 "venue": "Bertl-Hof"
 },
+"https://www.chiemsee-chiemgau.info/pop-up-yoga-in-der-klosterkirche": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": null,
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Pop up Yoga",
+"ts": 1796744390,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/praeventionskurs-gesunder-ruecken-1": {
 "address": "Maxhüttenstraße 17, 83346 Bergen",
 "cost": "125,00 €",
@@ -11725,6 +12004,15 @@
 "pagetitle": "Schäfflertanz",
 "ts": 1796657702,
 "venue": "Dorfplatz St. Leonhard"
+},
+"https://www.chiemsee-chiemgau.info/schaefflertanz-1": {
+"address": "Salzburger Str. 29a, 83329 Waging am See",
+"cost": null,
+"lat": 47.93426,
+"lng": 12.7376501,
+"pagetitle": "Schäfflertanz",
+"ts": 1796744389,
+"venue": "Seniorenheim St. Martin"
 },
 "https://www.chiemsee-chiemgau.info/schafkopfuebungsabend-in-seeon": {
 "address": "Altenmarkter Str. 20, 83370 Seeon",
@@ -12219,6 +12507,15 @@
 "lng": 12.7473246,
 "pagetitle": "Sonderfahrt zur Eröffnung des BMW IBU Biathlon Weltcup 2027",
 "ts": 1796477519,
+"venue": "Busbahnhof"
+},
+"https://www.chiemsee-chiemgau.info/sonderfahrt-zur-eroeffnung-des-lavita-ibu-biathlon-weltcup-2027": {
+"address": "Traunsteiner Straße 22, 83334 Inzell",
+"cost": "7 €",
+"lat": 47.7655216,
+"lng": 12.7473246,
+"pagetitle": "Sonderfahrt zur Eröffnung des LaVita IBU Biathlon Weltcup 2027",
+"ts": 1796744389,
 "venue": "Busbahnhof"
 },
 "https://www.chiemsee-chiemgau.info/soulfulflow-yoga-matten-pilates": {
@@ -12914,6 +13211,15 @@
 "ts": 1796657702,
 "venue": "Dorfplatz in Schleching"
 },
+"https://www.chiemsee-chiemgau.info/vortrag-bin-dann-mal-weg": {
+"address": "83379 Wonneberg",
+"cost": null,
+"lat": 47.91476,
+"lng": 12.71913,
+"pagetitle": "Vortrag: \"Bin dann mal weg\"",
+"ts": 1796744389,
+"venue": "ohne Angabe"
+},
 "https://www.chiemsee-chiemgau.info/vortrag-die-freiheit-einer-roemerin": {
 "address": "Chiemseepark (Yachthafen) 7, 83358 Seebruck",
 "cost": "kostenlos",
@@ -13489,6 +13795,15 @@
 "pagetitle": "ZSG Grabenstätt: Schützenweihnachtsfeier",
 "ts": 1795691412,
 "venue": "Schützenheim Grabenstätt"
+},
+"https://www.chiemsee-chiemgau.info/zumba-latin-dance-fitness-event": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "27,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Zumba und Latin Dance Fitness Event",
+"ts": 1796744389,
+"venue": "Kulturforum Klosterkirche Traunstein"
 },
 "https://www.chiemsee-chiemgau.info/zumbar-und-latin-dance-fitness-event": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",

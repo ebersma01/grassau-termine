@@ -271,6 +271,11 @@
 "lat": 47.85521,
 "lng": 12.34337
 },
+"altenbeuern, rosenheim": {
+"address": "Altenbeuern, Neubeuern, Landkreis Rosenheim, Bayern, 83115, Deutschland",
+"lat": 47.7776,
+"lng": 12.14816
+},
 "altenmarkter str. 10, 83370 seeon": {
 "address": "Zum Alten Wirt, 10, Altenmarkter Straße, Baderpoint, Seeon, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83370, Deutschland",
 "lat": 47.97529,
@@ -387,6 +392,16 @@
 "address": "Au, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
 "lat": 47.85113,
 "lng": 12.33225
+},
+"bachstr.16, 83209 prien am chiemsee": {
+"address": "Bachstraße, Trautersdorf, Au, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.8528,
+"lng": 12.34339
+},
+"bachstraße 17, 83209 prien am chiemsee": {
+"address": "17, Bachstraße, Trautersdorf, Au, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.85279,
+"lng": 12.34255
 },
 "bad aibing, rosenheim": null,
 "bad aibling": {
@@ -1231,6 +1246,7 @@
 "lat": 47.8569,
 "lng": 12.1298
 },
+"ludwigsplatz 26 - im mittertor, 83022 rosenheim": null,
 "ludwigsplatz15, 83022 rosenheim": null,
 "marienplatz 1, 83043 bad aibling": {
 "address": "Rathaus Bad Aibling, 1, Marienplatz, Thürham, Harthausen, Mietraching, Bad Aibling, Landkreis Rosenheim, Bayern, 83043, Deutschland",
@@ -1828,6 +1844,11 @@
 "address": "Stadtmuseum Heimathaus, 2-3, Stadtplatz, Altstadt, Empfing, Gemarkung Traunstein, Traunstorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
 "lat": 47.86943,
 "lng": 12.64705
+},
+"stadtplatz 2, 83278 traunstein": {
+"address": "Brothausturm, 2, Stadtplatz, Altstadt, Empfing, Gemarkung Traunstein, Traunstorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.86937,
+"lng": 12.6469
 },
 "stadtplatz 38, 83278 traunstein": {
 "address": "Salzmaieramt, 38, Stadtplatz, Altstadt, Empfing, Gemarkung Traunstein, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
