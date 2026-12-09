@@ -24,6 +24,11 @@
 "lat": 47.66365,
 "lng": 12.11381
 },
+"83093 bad endorf": {
+"address": "83093, Bad Endorf, Landkreis Rosenheim, Bayern, Deutschland",
+"lat": 47.90409,
+"lng": 12.30131
+},
 "83098 brannenburg": {
 "address": "83098, Brannenburg, Landkreis Rosenheim, Bayern, Deutschland",
 "lat": 47.72894,
@@ -48,6 +53,11 @@
 "address": "83125, Eggstätt, Landkreis Rosenheim, Bayern, Deutschland",
 "lat": 47.93321,
 "lng": 12.3852
+},
+"83126 flintsbach a. inn": {
+"address": "83126, Flintsbach am Inn, Landkreis Rosenheim, Bayern, Deutschland",
+"lat": 47.70442,
+"lng": 12.10471
 },
 "83209 herrenchiemsee": {
 "address": "Herrenchiemsee, Chiemsee, Breitbrunn am Chiemsee (VGem), Landkreis Rosenheim, Bayern, 83209, Deutschland",
@@ -1329,6 +1339,11 @@
 "lat": 47.85122,
 "lng": 12.54994
 },
+"max-huber-str. 1, 83355 grabenstätt": {
+"address": "Freiwillige Feuerwehr Grabenstätt, 1, Max-Huber-Straße, Gewerbegebiet Nickelberg, Obereggerhausen, Marwang, Grabenstätt, Landkreis Traunstein, Bayern, 83355, Deutschland",
+"lat": 47.85082,
+"lng": 12.54948
+},
 "max-josefs-platz 4, 83022 rosenheim": {
 "address": "Ellmaierhaus, 4, Max-Josefs-Platz, Innenstadt, Rosenheim, Bayern, 83022, Deutschland",
 "lat": 47.85509,
@@ -1911,6 +1926,11 @@
 "address": "104, Sudelfeldstraße, Thann, Milbing, Brannenburg, Landkreis Rosenheim, Bayern, 83098, Deutschland",
 "lat": 47.72535,
 "lng": 12.09388
+},
+"surauerstr. 3, 83512 wasserburg": {
+"address": "3, Surauerstraße, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.05643,
+"lng": 12.22682
 },
 "tabinger straße 13, 83339 chieming": {
 "address": "Gasthaus Zum Bräu, 13, Tabinger Straße, Siedenberg, Hart, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
