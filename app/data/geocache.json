@@ -947,6 +947,11 @@
 "lat": 47.79513,
 "lng": 12.32987
 },
+"höhenbergstr. 10, 83209 prien": {
+"address": "10, Höhenbergstraße, Gries, Au, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.85717,
+"lng": 12.34377
+},
 "im gewerbegebiet 15, 83093 bad endorf": {
 "address": "15, Im Gewerbegebiet, Dorfbach, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
 "lat": 47.91913,
@@ -1990,6 +1995,11 @@
 "address": "Vogtareuth, Landkreis Rosenheim, Bayern, 83569, Deutschland",
 "lat": 47.94678,
 "lng": 12.18168
+},
+"von-bippen-straße 21, 83059 kolbermoor": {
+"address": "Bürgerhaus Mangfalltreff, 21, Von-Bippen-Straße, Kolbermoor, Landkreis Rosenheim, Bayern, 83059, Deutschland",
+"lat": 47.8485,
+"lng": 12.06683
 },
 "vonficht 1, 83278 traunstein": {
 "address": "Studienseminar St. Michael, 1, Vonfichtstraße, Wegscheid, Gemarkung Traunstein, Traunstorf, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
