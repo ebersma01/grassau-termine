@@ -284,7 +284,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Bahnhof"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/aschau-ichiemgau/paradeisspiel-teufel-eva-und-der-suendenfall-i304.2781446538.html": {
@@ -383,7 +383,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700232,
+"ts": 1797023087,
 "venue": "Romantik Hotel Das Lindner, Weinkeller"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/7-kiwanis-forum-bad-aibling-i264.3007365116.html": {
@@ -392,7 +392,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "Mensa der Staatlichen Berufsschule Bad Aibling"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/afterwork-yoga-i1326.100526625.html": {
@@ -428,7 +428,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Kurhaus Bad Aibling"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/bad-aiblinger-bauernmarkt-i1326.100518914.html": {
@@ -473,7 +473,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "Kurhaus Bad Aibling, kl. Konzertsaal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/bei-den-lauschern-i1326.100549552.html": {
@@ -504,13 +504,13 @@
 "venue": "Abfahrt von diversen Haltestellen in Bad Aibling"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/dorfball-legendaerer-faschingsball-im-gmoahof-willing-i264.3020409795.html": {
-"address": null,
+"address": "Binderweg, 83043 Bad Aibling",
 "cost": null,
-"failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795700231,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023087,
+"venue": "Gmoahof Willing"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/entspannt-in-die-woche-eine-hypnose-reise-i1326.100549640.html": {
 "address": "Wilhelm-Leibl-Platz 3, 83043 Bad Aibling",
@@ -572,7 +572,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": "Kurhaus Bad Aibling - Das Veranstaltungshaus"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/kaffeehausmusik-salon-trio-susi-weiss-i1326.100491986.html": {
@@ -581,8 +581,26 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Kurhaus Bad Aibling, Allegro"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/kehraus-der-faschingsgilde-bad-aibling-i264.3005272079.html": {
+"address": "Binderweg 6, 83043 Bad Aibling",
+"cost": "5,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023096,
+"venue": "Gmoahof Willing"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/kinderfasching-im-kurhaus-i264.3019745203.html": {
+"address": "Wilhelm-Leibl-Platz 1, 83043 Bad Aibling",
+"cost": "3,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "Kurhaus Bad Aibling - Das Veranstaltungshaus"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/klavierkonzert-mit-janita-madeleine-wiesbacher-i264.3020942727.html": {
 "address": "Ghersburgstr. 19, 83043 Bad Aibling",
@@ -653,7 +671,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700229,
+"ts": 1797023085,
 "venue": "Romantik Hotel Das Lindner, Weinkeller"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-aibling/weihnachtliche-kaffeehausmusik-i1326.100694639.html": {
@@ -716,7 +734,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795757525,
+"ts": 1797023080,
 "venue": "St. Rupertus / Kuratiekirche Stephanskirchen"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/adventssingen-der-gebirgsschuetzen-kompanie-endorf-ev-i374.3013159298.html": {
@@ -797,7 +815,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Marias Kino"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/der-letzte-film-des-jahres-und-silvesterparty-mit-rock-nroll-petticoats-i374.2984507733.html": {
@@ -851,7 +869,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700234,
+"ts": 1797023090,
 "venue": "Gasthaus Hilger"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/handpan-relax-klangreise-ins-universum-i374.2852620960.html": {
@@ -905,7 +923,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "KultWerk Immling"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/immling-winterfestival-die-schneekoenigin-i374.3013100673.html": {
@@ -1098,13 +1116,13 @@
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-obermaier-zum-ueberraschungsziel-i374.266518782.html": {
-"address": "Ströbinger Straße 18, 83093 Bad Endorf",
-"cost": "kostenlos",
+"address": null,
+"cost": null,
+"failed": true,
 "lat": null,
 "lng": null,
-"pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795691459,
-"venue": "Treffpunkt: vor dem Eingang der Chiemgau Thermen"
+"ts": 1797023095,
+"venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/neujahrsanschiessen-i374.2752589798.html": {
 "address": "Ströbingerstr. 18, 83093 Bad Endorf",
@@ -1187,6 +1205,15 @@
 "ts": 1796107367,
 "venue": null
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/seniorennachmittag-i374.3003229700.html": {
+"address": "Landingerstrasse 8, 83093 Bad Endorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "BRK Heim"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/seniorennachmittag-weihnachtsfeier-i374.3003229700.html": {
 "address": "Landingerstrasse 8, 83093 Bad Endorf",
 "cost": "kostenlos",
@@ -1198,11 +1225,11 @@
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/showtanzfestival-der-endorfer-faschingsgilde-i374.2926184220.html": {
 "address": "Hans Kögl Str. 2, 83093 Bad Endorf",
-"cost": null,
+"cost": "18,00 €",
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Turnhalle in der Breitensportanlage"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/skat-spielen-i374.1087820634.html": {
@@ -1301,7 +1328,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "Heimgartensaal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/christbaum-wettschwimmen-mit-der-dlrg-bad-aibling-i401.3025458872.html": {
@@ -1526,7 +1553,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "LandWirtschaft Höß in Litzldorf"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/live-reportage-kanada-und-alaska-i401.2972561102.html": {
@@ -1535,7 +1562,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700234,
+"ts": 1797023090,
 "venue": "Heimgartensaal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/nikolaus-dorfhoibe-fuer-jung-und-alt-i401.3025458857.html": {
@@ -1598,7 +1625,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700234,
+"ts": 1797023090,
 "venue": "Trogerhaus"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/vorsilvester-party-des-grama-verein-kematen-i401.2700403267.html": {
@@ -1634,7 +1661,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700234,
+"ts": 1797023090,
 "venue": "Rathaus Bad Feilnbach"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/wir-warten-aufs-christkind-i401.2700403227.html": {
@@ -1661,7 +1688,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": "Eventstadl \"Seiseralm\""
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bernau-a-chiemsee/damensauna-im-bernamare-i309.2856048012.html": {
@@ -1881,13 +1908,13 @@
 "venue": "Sepp'n Bauer"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bernau-am-chiemsee/kinderfasching-i309.3005516498.html": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "Hittostraße 18a, 83233 Bernau am Chiemsee",
+"cost": "kostenlos",
 "lat": null,
 "lng": null,
-"ts": 1795700231,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023087,
+"venue": "Trachtenheim Hittenkirchen"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bernau-am-chiemsee/neujahrskonzert-der-musikkapelle-bernau-i309.3017252416.html": {
 "address": "Rottauerstr. 3, 83233 Bernau am Chiemsee",
@@ -1958,7 +1985,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "Evang. Gemeindehaus „Diakoniehaus“"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/brannenburg/advent-auf-dem-wendelstein-i310.10854450.html": {
@@ -2042,13 +2069,22 @@
 "ts": 1796932432,
 "venue": "Biber"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/brannenburg/faschingskehraus-i310.3006666679.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797023097,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/brannenburg/faschingsweinfest-i310.3006665445.html": {
 "address": "Schloßstr. 2, 83098 Brannenburg",
 "cost": null,
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Wendelsteinhalle Brannenburg"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/brannenburg/gluehweinstand-i310.3018476535.html": {
@@ -2067,6 +2103,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1796932450,
+"venue": "Wendelsteinhalle Brannenburg"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/brannenburg/nacht-ohne-reue-i310.3039438025.html": {
+"address": "Schloßstr. 2, 83098 Brannenburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
 "venue": "Wendelsteinhalle Brannenburg"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/brannenburg/nikolausmarkt-vor-dem-rathaus-i310.2851621673.html": {
@@ -2192,7 +2237,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795757526,
+"ts": 1797023082,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/benefizkonzert-musik-vom-und-fias-herz-mit-christine-und-maria-plank-i311.3028952810.html": {
@@ -2228,7 +2273,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795757525,
+"ts": 1797023082,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/familienkrippenfeier-i311.2961299068.html": {
@@ -2240,13 +2285,22 @@
 "ts": 1796932436,
 "venue": "kath. Pfarrkirche St. Johannes"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/faschingszug-in-breitbrunn-i311.3029643903.html": {
+"address": "83254 Breitbrunn a. Chiemsee",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "Breitbrunn am Chiemsee"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/fussball-hallenturnier-der-a-jugend-i311.3028974494.html": {
 "address": "Am Sportplatz 1, 83254 Breitbrunn a. Chiemsee",
 "cost": null,
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/fussball-hallenturnier-der-b-jugend-i311.3029038824.html": {
@@ -2282,7 +2336,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/gluehweinbar-i311.2888309706.html": {
@@ -2309,7 +2363,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700234,
+"ts": 1797023090,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/musikalischer-fruehschoppen-i311.3029038833.html": {
@@ -2327,7 +2381,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/seniorenmette-des-pfarrverbands-selige-irmengard-i311.2961299066.html": {
@@ -2354,7 +2408,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700232,
+"ts": 1797023087,
 "venue": "VHS Schulungszentrum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/bitcoin-verstehen-dein-aufbruch-in-eine-neue-weltij-1-teil-i312.3015267574.html": {
@@ -2417,7 +2471,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "VHS Schulungszentrum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/spaetroemische-wurzel-und-multiethnische-vernetzung-die-bajuwaren-i312.3015267559.html": {
@@ -2579,7 +2633,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "Hartseehalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/eggstaett/koenigschiessen-der-eggstaetter-schuetzenvereine-i314.3020862122.html": {
@@ -2588,7 +2642,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023083,
 "venue": "Gasthof \"Zum Sägwirt\""
 },
 "http://veranstaltungen.chiemsee-alpenland.de/eggstaett/letzte-hilfe-kurs-i314.3020862124.html": {
@@ -2597,7 +2651,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "Pfarrheim Eggstätt"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/eggstaett/neujahrsanboellern-der-moosschuetzen-i314.3020860183.html": {
@@ -2624,8 +2678,17 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": "Trachtenheim Eggstätt"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/eggstaett/rosenmontagsgaudi-am-rathausplatz-i314.3020862167.html": {
+"address": "Obinger Str.7, 83125 Eggstätt",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "Rathausplatz Eggstätt"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/eggstaett/sektschiessen-der-jungschuetzen-i314.3020860184.html": {
 "address": "Kirchplatz 8, 83125 Eggstätt",
@@ -2642,7 +2705,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700226,
+"ts": 1797023082,
 "venue": "Pfarrheim Eggstätt"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/eggstaett/theater-des-burschenvereins-i314.3003828276.html": {
@@ -2816,13 +2879,31 @@
 "ts": 1796932421,
 "venue": "am Rathaus"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/kehraus-der-kindertanzsportgruppe-des-asv-i317.3011735597.html": {
+"address": "Stadionweg, 83126 Flintsbach a.Inn",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023096,
+"venue": "Pub"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/kehraus-i317.2693395922.html": {
+"address": "Stadionweg, 83126 Flintsbach a.Inn",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023097,
+"venue": "Pub"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/kinderfasching-i317.3007290082.html": {
 "address": "Stadionweg, 83126 Flintsbach a.Inn",
 "cost": null,
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "Pub"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/kroenungsball-i317.2693395905.html": {
@@ -2840,7 +2921,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023085,
 "venue": "Pub"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/samstag-im-cafe-schickschnack-i2735.3000501695.html": {
@@ -2867,7 +2948,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "Pub"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/weiberfasching-kaffeekraenzchen-mit-dj-michi-und-stefan-i317.97405841.html": {
@@ -3194,6 +3275,15 @@
 "ts": 1795699527,
 "venue": "Industriemuseum Blaahaus"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/kiefersfelden/kieferer-dorffasching-i323.3017928831.html": {
+"address": "Dorfstraße 23 und 25, 83088 Kiefersfelden",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "Schulhof"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/kiefersfelden/kieferer-faschingsball-i323.2996481879.html": {
 "address": "Bahnhofstr. 26, 83088 Kiefersfelden",
 "cost": "6,00 €",
@@ -3281,7 +3371,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": "Industriemuseum Blaahaus Kiefersfelden"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/kiefersfelden/sonderausstellung-undichte-netze-i323.2995917502.html": {
@@ -3509,13 +3599,22 @@
 "ts": 1795699538,
 "venue": "Lehrbienenstand"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/kehraus-faschingsverein-mangfalltal-ev-i324.3020944034.html": {
+"address": "Rosenheimer Straße 8, 83059 Kolbermoor",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023096,
+"venue": "Mareissaal"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/kinderfasching-faschingsverein-mangfalltal-ev-i324.3021007638.html": {
 "address": "Rosenheimer Straße 8, 83059 Kolbermoor",
 "cost": null,
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Mareissaal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/kolbermoorer-adventsingen-i324.139363402.html": {
@@ -3560,7 +3659,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "Pauline-Thoma-Mittelschule"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/monatliches-treffen-radltreff-kolbermoor-i324.3038891305.html": {
@@ -3644,6 +3743,15 @@
 "ts": 1796657703,
 "venue": "Platz vor dem Alten Rathaus"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/rosenmontagsball-i324.3004870123.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797023095,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/seniorenkino-i324.2976039051.html": {
 "address": "Rathausplatz 1, 83059 Kolbermoor",
 "cost": "kostenlos",
@@ -3726,13 +3834,13 @@
 "venue": "Kulturhaus im Markt"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/feuerwehrball-i325.186328592.html": {
-"address": "Dorfstraße 4, 83115 Neubeuern",
+"address": null,
 "cost": null,
+"failed": true,
 "lat": null,
 "lng": null,
-"pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
-"venue": "Beurer Hof"
+"ts": 1797023087,
+"venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/herbstkonzert-der-musikkapelle-i325.96334847.html": {
 "address": "Schlossstr. 8, 83115 Neubeuern",
@@ -3767,7 +3875,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Beurer Hof"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/neubeurer-christkindlmarkt-i325.1444624725.html": {
@@ -3821,7 +3929,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "Beurer Hof"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/weiberkranzl-dirndlverein-altenbeuern-i325.248937042.html": {
@@ -3911,7 +4019,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Actionwelt am Sudelfeld"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/family-action-day-i310.3013619600.html": {
@@ -3920,7 +4028,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Sudelfeld am Wedellift"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/fruehschoppen-mit-musikalischer-umrahmung-i327.1435813241.html": {
@@ -3960,13 +4068,13 @@
 "venue": "Oberaudorfer Privatbrauerei"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/fussballuebertragung-manchester-united-fc-bayern-muenchen-beginn-21-uhr-i327.2999416496.html": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "Tiroler Str. 5, 83080 Oberaudorf",
+"cost": "kostenlos",
 "lat": null,
 "lng": null,
-"ts": 1795700233,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023088,
+"venue": "Oberaudorfer Privatbrauerei"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/gefuehrte-wanderung-vom-eis-geformt-eine-spannende-zeitreise-auf-den-schlossberg-in-oberaudorf-i327.3037440726.html": {
 "address": "Kufsteiner Straße 6, 83080 Oberaudorf",
@@ -4073,7 +4181,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795757525,
+"ts": 1797023080,
 "venue": "Cafe-Bar \"Leichtsinn\" am Kurpark"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/kostenlose-brauereifuehrung-in-der-privatbrauerei-oberaudorf-i327.3025458962.html": {
@@ -4145,7 +4253,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023087,
 "venue": "Hirschalm und Tourist-Information Oberaudorf"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/nachtfaschingszug-und-wsv-ball-mit-dem-motto-water-world-i327.27474680.html": {
@@ -4174,6 +4282,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699559,
 "venue": "Luegsteinsee"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/nostalgie-skifahren-am-sudelfeld-i327.2847973761.html": {
+"address": "83080 Oberaudorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "Skigebiet Sudelfeld"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/oberaudorfer-christkindlmarkt-fuer-jung-und-alt-i327.1433850809.html": {
 "address": "Bad-Trißl-Str. 4, 83080 Oberaudorf",
@@ -4298,7 +4415,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795700228,
+"ts": 1797023083,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-timeless-acoustic-i327.1728329164.html": {
@@ -4325,7 +4442,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/saisonopening-am-sudelfeld-i327.2381165150.html": {
@@ -4433,7 +4550,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "Katholisches Pfarrheim"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/weihnachtsbasar-der-audorfer-frauengemeinschaft-i327.4485481.html": {
@@ -4461,6 +4578,42 @@
 "lat": null,
 "lng": null,
 "ts": 1796932432,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/zamkemma-an-der-adventshuette-der-tourist-information-mit-julia-und-adreas-vom-wagnerhof-i327.3024029968.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797023082,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/zamkemma-an-der-adventshuette-der-tourist-information-mit-simone-braun-und-nina-berger-vom-berggasthof-bichlersee-i327.3024029968.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797023082,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/zamkemma-an-der-adventshuette-der-tourist-information-mit-sylvia-und-michi-mayer-vom-ilgerhof-i327.3024029968.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797023082,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/zamkemma-an-der-adventshuette-der-tourist-information-mit-wanderfuehrerin-sabine-mittermayer-i327.3024029968.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797023082,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/zamkemma-an-der-adventshuette-der-tourist-information-wegen-schlechter-witterung-geschlossen-i327.3024029968.html": {
@@ -4607,6 +4760,15 @@
 "ts": 1796107366,
 "venue": "Treffpunkt Prienavera Erlebnisbad"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/buecherflohmarktwochen-der-buecherei-prien-i329.3035138614.html": {
+"address": "Alte Rathausstr. 11, 83209 Prien am Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "Bücherei im Tourismusbüro"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/chiemgau-orchester-festliches-adventskonzert-i329.2878417920.html": {
 "address": "Alte Rathausstr. 11, 83209 Prien am Chiemsee",
 "cost": "20 €",
@@ -4676,7 +4838,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023085,
 "venue": "König Ludwig Saal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/gruener-markt-i329.2201270673.html": {
@@ -4739,7 +4901,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": "König Ludwig Saal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/konzert-bei-kerzenschein-mit-jonah-stabe-i329.3007388467.html": {
@@ -4757,7 +4919,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700229,
+"ts": 1797023085,
 "venue": "Schützenwirt Prien"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/konzert-mit-rocksteady-i329.3023593606.html": {
@@ -4775,7 +4937,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700234,
+"ts": 1797023090,
 "venue": "Schützenwirt Prien"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/kuenstlerlandschaft-chiemsee-26-kontinuitaet-und-die-vielfalt-der-gegenwart-i329.3000501720.html": {
@@ -4955,7 +5117,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700226,
+"ts": 1797023082,
 "venue": "Praxisgemeinschaft Berührungsreich"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/unsinniger-donnerstag-im-foyer-chiemsee-saal-i329.3038229447.html": {
@@ -4982,7 +5144,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700227,
+"ts": 1797023082,
 "venue": "Marktgemeinde Prien"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/verlegt-in-den-chiemsee-saal-monika-baumgartner-wellkueren-die-heilige-nacht-i329.3009581922.html": {
@@ -5288,7 +5450,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700234,
+"ts": 1797023090,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/artsunday-kreativitaet-verbindet-i221.2952524463.html": {
@@ -5369,7 +5531,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/der-etwas-andere-adventsmarkt-i283.2855140895.html": {
@@ -5405,7 +5567,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795757526,
+"ts": 1797023092,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/emil-bach-feng-shui-am-vortag-i224.3001059889.html": {
@@ -5426,6 +5588,15 @@
 "ts": 1795699542,
 "venue": "Kultur- und Kongresszentrum"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/fasching-2027-kehraus-i303.2600896352.html": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023096,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/faschingsshow-ppp-pumps-und-peruecken-gehen-in-pension-i224.3037508035.html": {
 "address": "Chiemseestr. 31, 83022 Rosenheim",
 "cost": "25,00 €",
@@ -5441,7 +5612,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023087,
 "venue": "Technische Hochschule Rosenheim"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/gerhard-polt-wellbrueder-ausm-biermoos-apropos-i268.2915797323.html": {
@@ -5477,7 +5648,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/irish-charms-benefizkonzert-i224.2998984555.html": {
@@ -5507,6 +5678,15 @@
 "ts": 1796192863,
 "venue": "Auerbräu Festhalle"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/kunst-fruehstueck-i221.3039352000.html": {
+"address": "Klepperstr. 19, 83026 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023080,
+"venue": "Kunstverein Rosenheim e.V."
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/martin-frank-gruesse-aus-allegro-sued-i268.2916452347.html": {
 "address": "Kufsteiner Straße 4, 83022 Rosenheim",
 "cost": null,
@@ -5531,7 +5711,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "Kultur- und Kongresszentrum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/mondrose-kinderstueck-i221.3034003464.html": {
@@ -5544,13 +5724,13 @@
 "venue": "Theaterinsel Rosenheim: Ensemble e.V."
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/neujahrskonzert-muenchner-symphoniker-max-mueller-i268.2916452331.html": {
-"address": null,
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
 "cost": null,
 "lat": null,
 "lng": null,
-"pagetitle": "",
-"ts": 1795700231,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023087,
+"venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/oeffentliches-eislaufen-in-der-spie-arena-i221.3028929970.html": {
 "address": null,
@@ -5648,7 +5828,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700227,
+"ts": 1797023082,
 "venue": "Technische Hochschule Rosenheim"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/ringvorlesung-von-der-forschung-zur-versorgung-startups-und-wissenschaftliche-ausgruendungen-als-i-i221.3000501806.html": {
@@ -5783,7 +5963,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023085,
 "venue": "Mittertor am Max-Josefs-Platz"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/sternwarte-oeffentliche-fuehrung-i221.2880232533.html": {
@@ -5801,7 +5981,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700228,
+"ts": 1797023083,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/taschenbuchoper-i268.2966661812.html": {
@@ -5900,7 +6080,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "Parkhaus P1"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/werke-fuer-klavier-zu-vier-haenden-i224.3002722970.html": {
@@ -5918,7 +6098,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/samerberg/dorfadvent-auf-weihnachten-zua-mit-adventsingen-beschreibung-i337.2832081948.html": {
@@ -6008,7 +6188,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": "Freiraum e.V."
 },
 "http://veranstaltungen.chiemsee-alpenland.de/uebersee/oberbayerische-holztage-2027-i432.367624.html": {
@@ -6053,7 +6233,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": "Theater Wasserburg GmbH"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/aus-dem-leben-eines-taugenichts-i383.2961805759.html": {
@@ -6143,7 +6323,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795700233,
+"ts": 1797023090,
 "venue": "Theater Wasserburg GmbH"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/fuehrung-durch-die-wasserburger-bierkatakomben-i346.2745401486.html": {
@@ -6215,7 +6395,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795700236,
+"ts": 1797023092,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/live-musik-im-queens-mardi-gras-i346.2575900783.html": {
@@ -6251,7 +6431,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795700231,
+"ts": 1797023087,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/live-musik-im-queens-trio-mio-i346.2575900783.html": {
@@ -6359,17 +6539,17 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795700228,
+"ts": 1797023084,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-am-inn/die-nacht-kurz-vor-den-waeldern-i383.2961805766.html": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "Salzburger Strasse 15, 83512 Wasserburg am Inn",
+"cost": "27,00 €",
 "lat": null,
 "lng": null,
-"ts": 1795699552,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797023095,
+"venue": "Theaterbar des Theater Wasserburg"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-am-inn/die-nacht-kurz-vor-den-waeldern-theatertag-i383.2961805766.html": {
 "address": "Salzburger Strasse 15, 83512 Wasserburg am Inn",
@@ -6569,6 +6749,15 @@
 "ts": 1795691462,
 "venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-ef0e91882dc8fbf1a52bbf951817b12e3.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797023097,
+"venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/der-weihnachts-kasperl-kommt-in-den-gasthof-staudham-wasserburg-e4ace12c482f563770c858677ef69d760.html": {
 "address": null,
 "cost": null,
@@ -6578,6 +6767,15 @@
 "ts": 1796564453,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/die-geburtshilfe-an-der-romed-klinik-stellt-sich-vor-ed82a1d0b14f251a2fdb969cc73136e11.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797023097,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/friedenslichtgottesdienst-eb5ca260857fae7635e22532bf6ac7969.html": {
 "address": "Surauerstr. 3, 83512 Wasserburg",
 "cost": null,
@@ -6585,6 +6783,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1796839449,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/griechischer-abend-mit-film-vortrag-und-snacks-ed7e09d073dbcfaa377b7f43438191cee.html": {
+"address": "Surauerstr. 3, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797023097,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/jazz-im-gimplkeller-kilian-kemmer-trio-feat-matthieu-bordenave-eb45d3a3e7f74b0dfc3c954f6e07c4a14.html": {
@@ -6657,6 +6864,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1796361816,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/seniorennachmittag-im-advent-ee1f5db5b2cb504da174b5dedba8b1f3f.html": {
+"address": "Surauerstr. 3, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797023097,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/stadtfuehrung-adventliches-wasserburg-e1f7315499528a146c8e00390377649c9.html": {
@@ -6791,7 +7007,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Es ist ein Fehler aufgetreten. - Webshop",
-"ts": 1795691467,
+"ts": 1797023097,
 "venue": null
 },
 "https://www.achental.com/event/marquartsteiner-sternenzeit/?occurrence=240573": {
@@ -8036,6 +8252,15 @@
 "ts": 1796932388,
 "venue": "Kriegerkapelle"
 },
+"https://www.chiemsee-chiemgau.info/bergerholung": {
+"address": "Salinenweg 45, 83334 Inzell",
+"cost": "90 €",
+"lat": 47.771077,
+"lng": 12.7287423,
+"pagetitle": "Bergerholung",
+"ts": 1797023079,
+"venue": "Kritische Akademie Inzell"
+},
 "https://www.chiemsee-chiemgau.info/beschwingt-ins-neue-jahr": {
 "address": "Schulstr. 2, 83334 Inzell",
 "cost": "kostenlos",
@@ -8575,6 +8800,15 @@
 "pagetitle": "Christkindlsuchen in Schleching",
 "ts": 1796932388,
 "venue": "Bürgerhaus"
+},
+"https://www.chiemsee-chiemgau.info/christmas-party-soula": {
+"address": "Martinistraße 7, 83370 Seeon",
+"cost": null,
+"lat": 47.97956,
+"lng": 12.46435,
+"pagetitle": "Christmas Party im Café SOULA",
+"ts": 1797023079,
+"venue": "Patch.Work GmbH"
 },
 "https://www.chiemsee-chiemgau.info/christmas-rock-party-mit-dj-ali-seehaeusl-panorama-weihnacht": {
 "address": "Beim Seehäusl 1, 83339 Chieming Stöttham",
@@ -9179,6 +9413,24 @@
 "ts": 1796932383,
 "venue": "Haus des Gastes, 83334 Inzell"
 },
+"https://www.chiemsee-chiemgau.info/fackelwanderung-1": {
+"address": "Rathausplatz 5, 83334 Inzell",
+"cost": "9 €",
+"lat": 47.7628009,
+"lng": 12.7481662,
+"pagetitle": "Fackelwanderung",
+"ts": 1797023079,
+"venue": "Haus des Gastes"
+},
+"https://www.chiemsee-chiemgau.info/fackelwanderung-2": {
+"address": "Rathausplatz 5, 83334 Inzell",
+"cost": "9 €",
+"lat": 47.763173,
+"lng": 12.7484138,
+"pagetitle": "Fackelwanderung",
+"ts": 1797023079,
+"venue": "Haus des Gastes, 83334 Inzell"
+},
 "https://www.chiemsee-chiemgau.info/familiengottesdienst-zum-heiligen-abend": {
 "address": "Kirchberggasse 10, 83324 Ruhpolding",
 "cost": null,
@@ -9619,6 +9871,15 @@
 "pagetitle": "Frühstücks-Buffet in der Panoramagaststätte Hochfellnblick",
 "ts": 1796932378,
 "venue": "Panoramagaststätte Hochfellnblick"
+},
+"https://www.chiemsee-chiemgau.info/fuehjahrskonzert-der-stadtkapelle": {
+"address": "Adolph-Kolping-Platz 1, 84529 Tittmoning",
+"cost": null,
+"lat": 48.06042,
+"lng": 12.766039999999975,
+"pagetitle": "Frühjahrskonzert der Stadtkapelle",
+"ts": 1797023079,
+"venue": "Schulturnhalle"
 },
 "https://www.chiemsee-chiemgau.info/fuehrung-durch-die-max-aicher-arena": {
 "address": "Reichenhaller Straße 79, 83334 Inzell",
@@ -10070,6 +10331,15 @@
 "ts": 1796744390,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
+"https://www.chiemsee-chiemgau.info/heaven-hell": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": "22,50 €",
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Heaven & Hell",
+"ts": 1797023079,
+"venue": "Kulturforum Klosterkirche Traunstein"
+},
 "https://www.chiemsee-chiemgau.info/heilige-messe-zum-neujahr": {
 "address": "Bahnhofstr. 7, 83346 Bergen",
 "cost": null,
@@ -10295,6 +10565,15 @@
 "ts": 1796932407,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
+"https://www.chiemsee-chiemgau.info/ising-open-sales": {
+"address": "Kirchberg 3, 83339 Chieming-Ising",
+"cost": "kostenlos",
+"lat": 47.923853594615856,
+"lng": 12.50671842460632,
+"pagetitle": "Ising Open Sales - Die Erfolgsgeschichte geht weiter",
+"ts": 1797023079,
+"venue": "Auf dem Gelände des Hotel \"Gut Ising\""
+},
 "https://www.chiemsee-chiemgau.info/island": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
 "cost": "28 €",
@@ -10348,6 +10627,15 @@
 "pagetitle": "Jahreskonzert  Musikkapelle Bergen",
 "ts": 1796932407,
 "venue": "Festsaal Bergen"
+},
+"https://www.chiemsee-chiemgau.info/jazz-im-marxhof": {
+"address": "Stetten 12, 83358 Seebruck",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Jazz im Marxhof - Wolfgang Hanninger & Diego Riedemann",
+"ts": 1797023079,
+"venue": "Marxhof-Cafe"
 },
 "https://www.chiemsee-chiemgau.info/jazzbrunch-im-cafe-paula-balazar-friends": {
 "address": "Seestr. 23, 83329 Waging",
@@ -11654,6 +11942,15 @@
 "ts": 1796932394,
 "venue": "Schloßökonomie Grabenstätt"
 },
+"https://www.chiemsee-chiemgau.info/offenes-schamanisches-seminar-mit-willee-regensburger": {
+"address": "Schlossstr. 17, 83355 Grabenstätt",
+"cost": null,
+"lat": 47.84318,
+"lng": 12.54392,
+"pagetitle": "Schamanische Bewusstseinsseminare mit Willee Regensburger",
+"ts": 1797023079,
+"venue": "Schloßökonomie Grabenstätt"
+},
 "https://www.chiemsee-chiemgau.info/offenes-wohnzimmer-3": {
 "address": "Traunerstraße 1, 83278 Traunstein",
 "cost": null,
@@ -11698,6 +11995,15 @@
 "pagetitle": "Oldtimer & Youngtimer Stammtisch Fridolfing",
 "ts": 1796932391,
 "venue": "Gasthof Gruber Pietling"
+},
+"https://www.chiemsee-chiemgau.info/open-air-fridolfing": {
+"address": "83413 Fridolfing",
+"cost": "kostenlos",
+"lat": 47.9899567,
+"lng": 12.8281112,
+"pagetitle": "10. Fridolfinger Open Air",
+"ts": 1797023079,
+"venue": "Gemeindewiese / Maibaum"
 },
 "https://www.chiemsee-chiemgau.info/open-stage-7": {
 "address": "Bahnhofstr. 32, 83236 Übersee",
@@ -11921,7 +12227,7 @@
 "lat": 47.87396041918582,
 "lng": 12.589832186508147,
 "pagetitle": "Pfarrei Erlstätt: Osternacht für Kinder",
-"ts": 1795757525,
+"ts": 1797023079,
 "venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
 },
 "https://www.chiemsee-chiemgau.info/pfarrei-grabenstaett-christmette-1": {
@@ -12085,6 +12391,15 @@
 "pagetitle": "Qigong Flow",
 "ts": 1796839443,
 "venue": "Grund- und Mittelschule Chieming"
+},
+"https://www.chiemsee-chiemgau.info/qigong-flow-beruhigend-belebend-und-wohltuend": {
+"address": "Altenmarkter Str. 20, 83370 Seeon",
+"cost": "95 €",
+"lat": 47.9762,
+"lng": 12.4631,
+"pagetitle": "Qigong Flow - beruhigend, belebend und wohltuend",
+"ts": 1797023079,
+"venue": "Bürgertreff Seeon"
 },
 "https://www.chiemsee-chiemgau.info/rauhnachtsmarkt-in-bergen": {
 "address": "83346 Bergen",
@@ -13139,6 +13454,15 @@
 "ts": 1796932376,
 "venue": "Sportplatz Erlstätt"
 },
+"https://www.chiemsee-chiemgau.info/tag-es-offenen-schulhauses-ostermarkt": {
+"address": "Schlossstr.  47, 83250 Marquartstein",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Tag es offenen Schulhauses - Ostermarkt",
+"ts": 1797023079,
+"venue": "Pädagogisches Zentrum Achental Franz von Sales Schule Niedernfels"
+},
 "https://www.chiemsee-chiemgau.info/tante-emma-dilemma-komoedie-des-theaterverein-hart": {
 "address": "Tabinger Str. 1, 83339 Chieming-Hart",
 "cost": null,
@@ -14189,7 +14513,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sektion Rosenheim - European Outdoor Film Festival",
-"ts": 1795691467,
+"ts": 1797023097,
 "venue": null
 },
 "https://www.dav-rosenheim.de/events/veranstaltung/European-Outdoor-Film-Festival/154090": {
@@ -14198,7 +14522,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sektion Rosenheim - European Outdoor Film Festival",
-"ts": 1795691467,
+"ts": 1797023098,
 "venue": null
 },
 "https://www.dav-rosenheim.de/events/veranstaltung/Huttenwochenende-Hochries-zum-150-jahrigen-Jubilaum/164379": {
@@ -14216,7 +14540,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sektion Rosenheim - Jugendvollversammlung",
-"ts": 1795691468,
+"ts": 1797023098,
 "venue": null
 },
 "https://www.dav-rosenheim.de/events/veranstaltung/Ordentliche-Mitgliederversammlung-2027/158523": {
@@ -14225,7 +14549,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sektion Rosenheim - Ordentliche Mitgliederversammlung 2027",
-"ts": 1795691468,
+"ts": 1797023098,
 "venue": null
 },
 "https://www.dav-rosenheim.de/events/veranstaltung/Zeit-zum-Atmen/154092": {
@@ -14234,7 +14558,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sektion Rosenheim - Zeit zum Atmen",
-"ts": 1795691467,
+"ts": 1797023098,
 "venue": null
 },
 "https://www.dav-rosenheim.de/service/mitgliedschaft/Digitaler%20Mitgliedsausweis": {
@@ -14244,6 +14568,15 @@
 "lng": null,
 "pagetitle": "Digitaler Mitgliedsausweis",
 "ts": 1795691468,
+"venue": null
+},
+"https://www.dav-rosenheim.de/service/mitgliedschaft/Mitglied%20werden": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Mitglied werden",
+"ts": 1797023097,
 "venue": null
 },
 "https://www.grassau.info/1-stefanikonzert-4": {
@@ -14900,7 +15233,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lesung am 13. Dezember 2026: Ruprechts großer Rutentest 8.0",
-"ts": 1795691467,
+"ts": 1797023097,
 "venue": "Foyer im Ausstellungszentrum Lokschuppen"
 },
 "https://www.muenchenticket.de/event/24-chiemgauer-musikfruehling-40072/452877/": {
@@ -15072,6 +15405,15 @@
 "lng": null,
 "pagetitle": "Ringvorlesung: Von der Forschung zur Versorgung - Startups und wissenschaftliche Ausgründungen als Innovationstreiber im Gesundheitswesen",
 "ts": 1795691467,
+"venue": null
+},
+"https://www.th-rosenheim.de/die-hochschule/aktuelles/veranstaltungen/detailansicht-veranstaltungen-th-rosenheim/schnee-von-gestern-wie-der-klimawandel-die-alpen-veraendert": {
+"address": "Hochschulstr. 1, 83024 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Schnee von gestern? Wie der Klimawandel die Alpen verändert",
+"ts": 1797023097,
 "venue": null
 },
 "https://www.th-rosenheim.de/die-hochschule/aktuelles/veranstaltungen/detailansicht-veranstaltungen-th-rosenheim/weihnachtskonzert-abend-nacht-hoffnung": {

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T20:54:12+01:00",
- "total": 3264,
+ "generated": "2026-12-11T22:05:03+01:00",
+ "total": 3257,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -30,15 +30,15 @@
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
    "found": 2106,
-   "events": 1993,
+   "events": 1994,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1459,
-   "events": 1358,
+   "found": 1454,
+   "events": 1353,
    "ok": true,
    "error": null
   },
@@ -53,8 +53,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 123,
-   "events": 120,
+   "found": 121,
+   "events": 118,
    "ok": true,
    "error": null
   },
@@ -77,8 +77,8 @@
   {
    "id": "reit-im-winkl",
    "name": "Reit im Winkl",
-   "found": 11,
-   "events": 11,
+   "found": 10,
+   "events": 10,
    "ok": true,
    "error": null
   },
