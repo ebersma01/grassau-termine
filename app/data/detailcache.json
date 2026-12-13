@@ -770,7 +770,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795930106,
+"ts": 1797189337,
 "venue": "Lieblingskräuter Auszeitraum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/buergerball-i374.2926184214.html": {
@@ -1058,7 +1058,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795699548,
+"ts": 1797189337,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-hering-nach-hirnsberg-i374.266518782.html": {
@@ -4400,6 +4400,15 @@
 "ts": 1795699524,
 "venue": "Oberaudorfer Privatbrauerei"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-backwood-i327.1728329164.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797189337,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-halifax-friends-i327.1728329164.html": {
 "address": null,
 "cost": null,
@@ -4451,7 +4460,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795930106,
+"ts": 1797189337,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-tsw-the-secret-w-i327.1728329164.html": {
@@ -4928,7 +4937,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1795930106,
+"ts": 1797189337,
 "venue": "Chiemsee Saal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/konzert-mit-grasset4-i329.3023593599.html": {
@@ -5560,6 +5569,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699549,
 "venue": "Stadtbibliothek Rosenheim"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/der-koenig-der-loewen-live-in-concert-i268.2937871733.html": {
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797189337,
+"venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/die-katzen-christmas-swing-i268.2916385796.html": {
 "address": "Kufsteiner Straße 4, 83022 Rosenheim",
@@ -6476,7 +6494,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795930107,
+"ts": 1797189337,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/stadtfuehrung-adventliches-wasserburg-i346.3024792712.html": {
@@ -6623,6 +6641,15 @@
 "ts": 1796564453,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/advent-in-der-sturm-galerie-von-vera-maria-sturm-an-der-frauenkirche-in-wasserburg-a-inn-eec4cef79d2fd3d2181c96776be0e9124.html": {
+"address": "Marienplatz 4, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797189337,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/advent-in-der-sturm-galerie-von-vera-maria-sturm-an-der-frauenkirche-in-wasserburg-a-inn-efa6b08d66e1dddeff0ef486694121bc1.html": {
 "address": "Marienplatz 4, 83512 Wasserburg",
 "cost": null,
@@ -6740,6 +6767,15 @@
 "ts": 1795691462,
 "venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-bis-ca-600-hm-e70062129179fbe664f79d6e59580f51c.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797189337,
+"venue": "BADRIA-Parkplatz, Zustiegsmöglichkeiten bei der Haltestelle Watzmannstraße (nur freitags) und in Gri"
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dav-werktagstour-e2fa1ad878933820d32513605f9b99d6c.html": {
 "address": "Marienplatz 2, 83512 Wasserburg",
 "cost": null,
@@ -6792,6 +6828,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1797023097,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/dj-robert-und-dj-herr-lehmann-eb345c51d9bf14a25d782ea75e1aeaf6a.html": {
+"address": "Bahnhofsplatz 14, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797189337,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/friedenslichtgottesdienst-eb5ca260857fae7635e22532bf6ac7969.html": {
@@ -6873,6 +6918,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1796477521,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/private-begleitung-von-hilfebeduerftigen-mit-pflegebedarf-im-zivilschutz-und-katastrophenfall-e321db152a500444b23ce35e9ed71b453.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797189337,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/private-begleitung-von-hilfebeduerftigen-mit-pflegebedarf-im-zivilschutz-und-katastrophenfall-ee23d9b3fb2c51230473783298cf34af7.html": {
@@ -10112,7 +10166,7 @@
 "lat": 47.8695,
 "lng": 12.6487,
 "pagetitle": "Georgiritt und Schwerttanz Traunstein",
-"ts": 1795930105,
+"ts": 1797189334,
 "venue": "Stadtplatz"
 },
 "https://www.chiemsee-chiemgau.info/geselliges-tanzen-3": {
@@ -12137,7 +12191,7 @@
 "lat": 47.7623,
 "lng": 12.6431,
 "pagetitle": "Ostern in Ruhpolding - Musikalischer Osterspaziergang",
-"ts": 1795930105,
+"ts": 1797189334,
 "venue": "Kath. Pfarrkirche St. Georg"
 },
 "https://www.chiemsee-chiemgau.info/osternacht-mit-speisenweihe-in-ising": {
@@ -14468,7 +14522,7 @@
 "lat": 47.9747,
 "lng": 12.448,
 "pagetitle": "Kloster Seeon; Konzert; Mozartwoche; Sieglinde Zehetbauer; Verena von Kerssenbrock; Iris Schmid-Linnemann; Frühlingserwachen Lust und Liebe",
-"ts": 1795930105,
+"ts": 1797189334,
 "venue": "Kloster Seeon, Festsaal"
 },
 "https://www.chiemsee-chiemgau.info/zen-im-wirbel-des-alltags-kraft-finden": {
@@ -14497,6 +14551,15 @@
 "pagetitle": "Zipfelbobrennen am Unternberg",
 "ts": 1796932404,
 "venue": "Meine Bergwelt GmbH Unternbergbahn"
+},
+"https://www.chiemsee-chiemgau.info/zsg-grabenstaett-gau-sportleiterversammlung": {
+"address": "Am Eichbergfeld 11, 83355 Grabenstätt",
+"cost": null,
+"lat": 47.8399,
+"lng": 12.5397,
+"pagetitle": "ZSG Grabenstätt: Sportleiterversammlung des Schützengau Traunstein",
+"ts": 1797189334,
+"venue": "Schützenheim Grabenstätt"
 },
 "https://www.chiemsee-chiemgau.info/zsg-grabenstaett-luftgewehrschiessen-fuer-gaeste-1": {
 "address": "Am Eichbergfeld 11, 83355 Grabenstätt",
