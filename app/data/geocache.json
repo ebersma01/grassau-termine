@@ -311,6 +311,11 @@
 "lat": 47.81333,
 "lng": 12.38664
 },
+"am anger 26, 83233 bernau am chiemsee": {
+"address": "26, Am Anger, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.81333,
+"lng": 12.38664
+},
 "am eichbergfeld 11, 83355 grabenstätt": {
 "address": "Grundschule Grabenstätt, 11, Am Eichbergfeld, Kalsperg, Winkl, Grabenstätt, Landkreis Traunstein, Bayern, 83355, Deutschland",
 "lat": 47.83972,
@@ -357,6 +362,11 @@
 "address": "Amerang, Landkreis Rosenheim, Bayern, 83123, Deutschland",
 "lat": 47.99197,
 "lng": 12.30854
+},
+"an der alten spinnerei 5, 83059 kolbermoor": {
+"address": "Kesselhaus, 5, An der Alten Spinnerei, Gewerbegebiet Spinnerei-Nord, Grubholz, Kolbermoor, Landkreis Rosenheim, Bayern, 83059, Deutschland",
+"lat": 47.85036,
+"lng": 12.05839
 },
 "an der festhalle 6, 83229 aschau i.chiemgau": {
 "address": "Festhalle Hohenaschau, 6, An der Festhalle, Brückl, Hohenaschau, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
@@ -532,6 +542,11 @@
 "lng": 12.34137
 },
 "bergstation gondelbahn, reit im winkl": null,
+"bergstraße 32, 83093 bad endorf": {
+"address": "Schwemmer, 32, Bergstraße, Hofham, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
+"lat": 47.90883,
+"lng": 12.306
+},
 "bernau": {
 "address": "Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
 "lat": 47.81163,
@@ -831,6 +846,11 @@
 "lat": 47.79371,
 "lng": 12.41209
 },
+"griesstätt, rosenheim": {
+"address": "Griesstätt, Landkreis Rosenheim, Bayern, 83556, Deutschland",
+"lat": 47.99287,
+"lng": 12.19565
+},
 "großkarolinenfeld, rosenheim": {
 "address": "Großkarolinenfeld, Landkreis Rosenheim, Bayern, 83109, Deutschland",
 "lat": 47.89122,
@@ -938,6 +958,11 @@
 "lat": 47.82333,
 "lng": 12.34633
 },
+"hochfellnstr. 1, 83209 prien am chiemsee": {
+"address": "Aktiva Medici, 1, Hochfellnstraße, Trautersdorf, Ernsdorf, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.85204,
+"lng": 12.34534
+},
 "hochschulstr. 1, 83024 rosenheim": {
 "address": "1, Hochschulstraße, Scharn, Unterfürstätt, Westerndorf St. Peter, Rosenheim, Baiern (VGem Glonn), Bayern, 83024, Deutschland",
 "lat": 47.86712,
@@ -1015,6 +1040,7 @@
 "lat": 47.86065,
 "lng": 12.12815
 },
+"kaltenbacher straße 15, 83355 grabenstätt": null,
 "kaltenweg 6, 83075 bad feilnbach": {
 "address": "6, Kaltenweg, Gries, Dettendorf, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
 "lat": 47.82348,
@@ -1294,6 +1320,7 @@
 "lat": 48.06121,
 "lng": 12.23301
 },
+"marienplatz 25, 83512 deutschland, wasserburg am inn": null,
 "marienplatz 25, 83512 wasserburg": {
 "address": "25, Marienplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
 "lat": 48.06021,
@@ -1736,6 +1763,11 @@
 "lat": 47.79655,
 "lng": 11.97229
 },
+"schmiedsteige 3, 83556 griesstätt, rosenheim": {
+"address": "Grundschule Griesstätt, 3, Schmiedsteige, Goßmaning, Griesstätt, Landkreis Rosenheim, Bayern, 83556, Deutschland",
+"lat": 47.99138,
+"lng": 12.18148
+},
 "schulstr. 11, 83229 aschau i.chiemgau": {
 "address": "Villa Kunterbunt, 11, Schulstraße, Haindorf, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
 "lat": 47.77814,
@@ -1932,6 +1964,11 @@
 "lat": 47.9231,
 "lng": 12.42185
 },
+"stetten 4, 83253 rimsting": {
+"address": "4, Stetten, Rimsting Bahnhof, Rimsting, Landkreis Rosenheim, Bayern, 83253, Deutschland",
+"lat": 47.89357,
+"lng": 12.34961
+},
 "stettener str. 83209 prien/atzing, 83112 frasdorf": null,
 "strohhof 18c, 83413 fridolfing": {
 "address": "Strohhof, Dietwies, Pietling, Fridolfing, Landkreis Traunstein, Bayern, 83413, Deutschland",
@@ -1962,6 +1999,11 @@
 "address": "3, Surauerstraße, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
 "lat": 48.05643,
 "lng": 12.22682
+},
+"surauerstr. 5, 83512 wasserburg": {
+"address": "Christuskirche, 5, Surauerstraße, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.05623,
+"lng": 12.22691
 },
 "tabinger straße 13, 83339 chieming": {
 "address": "Gasthaus Zum Bräu, 13, Tabinger Straße, Siedenberg, Hart, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
