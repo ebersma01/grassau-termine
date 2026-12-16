@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T22:03:52+01:00",
- "total": 3120,
+ "generated": "2026-12-16T01:32:47+01:00",
+ "total": 3110,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -29,32 +29,32 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2024,
-   "events": 1915,
+   "found": 2012,
+   "events": 1902,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1365,
-   "events": 1267,
+   "found": 1364,
+   "events": 1265,
    "ok": true,
    "error": null
   },
   {
    "id": "dav-rosenheim",
    "name": "DAV Sektion Rosenheim",
-   "found": 61,
-   "events": 8,
+   "found": 64,
+   "events": 9,
    "ok": true,
    "error": null
   },
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 117,
-   "events": 114,
+   "found": 116,
+   "events": 112,
    "ok": true,
    "error": null
   },
@@ -86,7 +86,7 @@
    "id": "th-rosenheim",
    "name": "Technische Hochschule Rosenheim",
    "found": 10,
-   "events": 3,
+   "events": 4,
    "ok": true,
    "error": null
   },

@@ -34,6 +34,11 @@
 "lat": 47.72894,
 "lng": 12.0699
 },
+"83109 großkarolinenfeld, rosenheim": {
+"address": "83109, Großkarolinenfeld, Landkreis Rosenheim, Bayern, Deutschland",
+"lat": 47.90029,
+"lng": 12.06775
+},
 "83115 neubeuern": {
 "address": "83115, Neubeuern, Landkreis Rosenheim, Bayern, Deutschland",
 "lat": 47.78061,
@@ -908,6 +913,11 @@
 "lng": 12.28938
 },
 "hauptstraße 18, 83527 haag, wasserburg am inn": null,
+"hauptstraße 30 a, 83112 frasdorf": {
+"address": "Hauptstraße, Stelzenberg, Frasdorf, Landkreis Rosenheim, Bayern, 83112, Deutschland",
+"lat": 47.80303,
+"lng": 12.28818
+},
 "hauptstraße 8, 83620 vagen, rosenheim": {
 "address": "8, Hauptstraße, Vagen, Feldkirchen-Westerham, Landkreis Rosenheim, Bayern, 83620, Deutschland",
 "lat": 47.87444,
@@ -1543,6 +1553,11 @@
 "lat": 47.84033,
 "lng": 12.32134
 },
+"priener str. 6, 83253 rimsting/chiemsee": {
+"address": "Priener Straße, St. Salvator, Pinswang, Rimsting, Landkreis Rosenheim, Bayern, 83253, Deutschland",
+"lat": 47.8555,
+"lng": 12.33499
+},
 "pullacher str.  14, 83358 seebruck": {
 "address": "EDEKA, 14, Pullacher Straße, Gewerbegebiet Seebruck, Graben, Seebruck, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83358, Deutschland",
 "lat": 47.94056,
@@ -1712,6 +1727,11 @@
 "address": "Samerberg, Landkreis Rosenheim, Bayern, 83122, Deutschland",
 "lat": 47.7833,
 "lng": 12.2167
+},
+"schaumburgerstr. 9, 83278 traunstein": {
+"address": "9, Schaumburgerstraße, Altstadt, Empfing, Gemarkung Traunstein, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
+"lat": 47.87004,
+"lng": 12.64718
 },
 "scheibenstr. 18, 83278 traunstein": {
 "address": "18, Scheibenstraße, Vorberg, Baumgarten, Gemarkung Traunstein, Traunstein, Landkreis Traunstein, Bayern, 83278, Deutschland",
