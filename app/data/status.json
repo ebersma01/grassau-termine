@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:33:02+01:00",
- "total": 3118,
+ "generated": "2026-12-17T12:06:18+01:00",
+ "total": 3143,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,10 +13,10 @@
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 10,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "keine Termine erkannt"
   },
   {
    "id": "achental",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2019,
-   "events": 1909,
+   "found": 2038,
+   "events": 1930,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1362,
-   "events": 1264,
+   "found": 1366,
+   "events": 1269,
    "ok": true,
    "error": null
   },
@@ -46,15 +46,15 @@
    "id": "dav-rosenheim",
    "name": "DAV Sektion Rosenheim",
    "found": 64,
-   "events": 9,
+   "events": 10,
    "ok": true,
    "error": null
   },
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 112,
-   "events": 108,
+   "found": 117,
+   "events": 112,
    "ok": true,
    "error": null
   },
@@ -86,7 +86,7 @@
    "id": "th-rosenheim",
    "name": "Technische Hochschule Rosenheim",
    "found": 10,
-   "events": 4,
+   "events": 3,
    "ok": true,
    "error": null
   },
