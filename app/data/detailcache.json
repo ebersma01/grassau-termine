@@ -1628,6 +1628,15 @@
 "ts": 1797023084,
 "venue": "LandWirtschaft Höß in Litzldorf"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/kulinarische-filmtage-im-gasthof-pfeiffenthaler-ein-muenchner-im-himmel-i401.2853010988.html": {
+"address": "Kufsteiner Str. 10, 83075 Bad Feilnbach",
+"cost": "55,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797675080,
+"venue": "Gasthof Pfeiffenthaler"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/live-reportage-kanada-und-alaska-i401.2972561102.html": {
 "address": "Gartenstraße 8, 83075 Bad Feilnbach",
 "cost": "15,00 €",
@@ -5381,6 +5390,15 @@
 "ts": 1796932427,
 "venue": "Treffpunkt Beilhackparkplatz"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/stauber-friends-a-tribute-to-erroll-garner-i329.3043426320.html": {
+"address": "Kirchenweg 13, 83209 Prien am Chiemsee",
+"cost": "22,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1797675080,
+"venue": "Evangelische Christuskirche"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/stress-ueberforderung-wissen-das-beruehrt-i329.3020390408.html": {
 "address": "Bernauer Straße 21, 83209 Prien am Chiemsee",
 "cost": "kostenlos",
@@ -7226,6 +7244,15 @@
 "ts": 1796564453,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/derbiest-und-mahlzahn-kinowerkstatt-wasserburg-e01c4040c976bea2c34a922635f24d363.html": {
+"address": "Bahnhofsplatz 14, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797675080,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/die-geburtshilfe-an-der-romed-klinik-stellt-sich-vor-ed82a1d0b14f251a2fdb969cc73136e11.html": {
 "address": "Marienplatz 2, 83512 Wasserburg",
 "cost": "kostenlos",
@@ -7388,6 +7415,24 @@
 "ts": 1797023097,
 "venue": null
 },
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/silvesterparty-mit-dj-robert-the-greatest-ea5ff37409c0b0b75335d3927c222a8c5.html": {
+"address": "Bahnhofsplatz 14, 83512 Wasserburg",
+"cost": "12 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797675080,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/skikurs-tsv-wasserburg-e1cda40aa8092e84897fb0206c08b88e8.html": {
+"address": "Alkorstr. 14, 83512 Wasserburg",
+"cost": "199 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797675080,
+"venue": null
+},
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/skikurs-tsv-wasserburg-e86862a6d87ece16c4077ffc7a7f9aa9a.html": {
 "address": "Alkorstr. 14, 83512 Wasserburg",
 "cost": "199 €",
@@ -7395,6 +7440,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1797590565,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/skikurs-tsv-wasserburg-ef4aae1b196ed7e5179676fdfb9c018d4.html": {
+"address": "Alkorstr. 14, 83512 Wasserburg",
+"cost": "199 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1797675080,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/stadtfuehrung-adventliches-wasserburg-e1f7315499528a146c8e00390377649c9.html": {
@@ -8007,6 +8061,15 @@
 "lng": 12.5892504,
 "pagetitle": "Theaterchen O",
 "ts": 1797590561,
+"venue": "k1 Kultur- und Veranstaltungszentrum"
+},
+"https://www.chiemsee-chiemgau.info/1aaa-muster-va-k1-63": {
+"address": "Munastr.  1, 83301 Traunreut",
+"cost": "16 €",
+"lat": 47.9647282,
+"lng": 12.5892504,
+"pagetitle": "Springbreak Zumba-Party",
+"ts": 1797675080,
 "venue": "k1 Kultur- und Veranstaltungszentrum"
 },
 "https://www.chiemsee-chiemgau.info/2-tages-langlaufkurs-classic-2": {
@@ -12365,6 +12428,24 @@
 "ts": 1796932404,
 "venue": "Postsaal Trostberg"
 },
+"https://www.chiemsee-chiemgau.info/luftgewehrschiessen-fuer-gaeste-in-oberwoessen-6": {
+"address": "Dorfstraße 19, 83246 Unterwössen",
+"cost": null,
+"lat": 47.7074188,
+"lng": 12.4807517,
+"pagetitle": "Luftgewehrschießen für Gäste in Oberwössen",
+"ts": 1797675080,
+"venue": "Schützengesellschaft Hochwand Oberwössen"
+},
+"https://www.chiemsee-chiemgau.info/luftgewehrschiessen-in-unterwoessen-fuer-gaeste-2": {
+"address": "Hauptstraße 71, 83246 Unterwössen",
+"cost": null,
+"lat": 47.7345388,
+"lng": 12.4596565,
+"pagetitle": "Luftgewehrschießen in Unterwössen für Gäste",
+"ts": 1797675080,
+"venue": "Schützenstüberl im Alten Bad, 1. Stock"
+},
 "https://www.chiemsee-chiemgau.info/madagaskar-alles-auf-anfang": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
 "cost": "20,50 €",
@@ -13226,7 +13307,7 @@
 "lat": 47.8428,
 "lng": 12.5418,
 "pagetitle": "Pfarrei Grabenstätt: - Informationsabend - Erstkommunion 2027",
-"ts": 1795691404,
+"ts": 1797675080,
 "venue": "Pfarrkirche 'St. Maximilian'"
 },
 "https://www.chiemsee-chiemgau.info/pfarrei-grabenstaett-jahresschlussandacht": {

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T11:42:45+01:00",
- "total": 3156,
+ "generated": "2026-12-19T11:11:21+01:00",
+ "total": 3133,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 2105,
-   "events": 1998,
+   "found": 2092,
+   "events": 1985,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1351,
-   "events": 1256,
+   "found": 1340,
+   "events": 1245,
    "ok": true,
    "error": null
   },
@@ -53,8 +53,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 114,
-   "events": 109,
+   "found": 112,
+   "events": 107,
    "ok": true,
    "error": null
   },
@@ -69,16 +69,16 @@
   {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 7,
-   "events": 3,
+   "found": 6,
+   "events": 2,
    "ok": true,
    "error": null
   },
   {
    "id": "reit-im-winkl",
    "name": "Reit im Winkl",
-   "found": 9,
-   "events": 9,
+   "found": 8,
+   "events": 8,
    "ok": true,
    "error": null
   },
@@ -109,8 +109,8 @@
   {
    "id": "wasserburg",
    "name": "Wasserburg am Inn",
-   "found": 26,
-   "events": 24,
+   "found": 25,
+   "events": 25,
    "ok": true,
    "error": null
   }
