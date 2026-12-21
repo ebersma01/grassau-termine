@@ -521,6 +521,11 @@
 "lat": 47.7744,
 "lng": 12.00992
 },
+"bahnhofstraße 10, 83052 bruckmühl, rosenheim": {
+"address": "10, Bahnhofstraße, Sonnenwiechs, Kirchdorf am Haunpold, Bruckmühl, Landkreis Rosenheim, Bayern, 83052, Deutschland",
+"lat": 47.88146,
+"lng": 11.91499
+},
 "bahnhofstraße 12, 83059 kolbermoor": {
 "address": "Heimat- und Industriemuseum, 12, Bahnhofstraße, Grubholz, Kolbermoor, Landkreis Rosenheim, Bayern, 83059, Deutschland",
 "lat": 47.85156,
@@ -1061,6 +1066,11 @@
 "lng": 12.12815
 },
 "kaltenbacher straße 15, 83355 grabenstätt": null,
+"kaltenweg  6, 83075 bad feilnbach": {
+"address": "6, Kaltenweg, Gries, Dettendorf, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.82348,
+"lng": 11.97289
+},
 "kaltenweg 6, 83075 bad feilnbach": {
 "address": "6, Kaltenweg, Gries, Dettendorf, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
 "lat": 47.82348,
