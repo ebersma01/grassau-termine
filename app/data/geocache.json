@@ -99,6 +99,11 @@
 "lat": 47.74318,
 "lng": 12.30993
 },
+"83233 bernau": {
+"address": "83233, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, Deutschland",
+"lat": 47.81509,
+"lng": 12.37495
+},
 "83233 bernau a. chiemsee": {
 "address": "83233, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, Deutschland",
 "lat": 47.81509,
@@ -372,6 +377,11 @@
 "address": "Kesselhaus, 5, An der Alten Spinnerei, Gewerbegebiet Spinnerei-Nord, Grubholz, Kolbermoor, Landkreis Rosenheim, Bayern, 83059, Deutschland",
 "lat": 47.85036,
 "lng": 12.05839
+},
+"an der bergbahn 8, 83229 aschau i.chiemgau": {
+"address": "Kampenwandbahn Talstation, 8, An der Bergbahn, Brückl, Hohenaschau, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
+"lat": 47.76501,
+"lng": 12.32559
 },
 "an der festhalle 6, 83229 aschau i.chiemgau": {
 "address": "Festhalle Hohenaschau, 6, An der Festhalle, Brückl, Hohenaschau, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
@@ -917,6 +927,11 @@
 "lat": 47.77896,
 "lng": 12.32492
 },
+"harrasser straße 143, 83209 prien am chiemsee": {
+"address": "143, Harrasser Straße, Harras, Bach, Prien am Chiemsee, Landkreis Rosenheim, Bayern, 83209, Deutschland",
+"lat": 47.8398,
+"lng": 12.37155
+},
 "hauptstr. 32, 83112 frasdorf": {
 "address": "Rathaus Frasdorf, 32, Hauptstraße, Westerndorf, Frasdorf, Landkreis Rosenheim, Bayern, 83112, Deutschland",
 "lat": 47.80314,
@@ -1034,6 +1049,11 @@
 "address": "Asam-Mühle, 14, Irlachstraße, Thürham, Harthausen, Mietraching, Bad Aibling, Landkreis Rosenheim, Bayern, 83043, Deutschland",
 "lat": 47.86272,
 "lng": 12.00873
+},
+"jahnstr. 10, 83123 amerang": {
+"address": "Gemeindehalle, 10, Jahnstraße, Lattenberg, Amerang, Landkreis Rosenheim, Bayern, 83123, Deutschland",
+"lat": 47.98954,
+"lng": 12.30517
 },
 "jahnstraße 1, 83022 rosenheim": {
 "address": "SPIE Arena, 1, Jahnstraße, Kaltwies, Rosenheim, Bayern, 83022, Deutschland",
@@ -1201,6 +1221,11 @@
 "lat": 47.69137,
 "lng": 12.26248
 },
+"kirchstraße 1, 83112 frasdorf": {
+"address": "1, Kirchstraße, Umrathshausen, Frasdorf, Landkreis Rosenheim, Bayern, 83112, Deutschland",
+"lat": 47.8076,
+"lng": 12.31867
+},
 "kirchstraße 9, 83126 flintsbach a.inn": {
 "address": "Rathaus Flintsbach, 9, Kirchstraße, Falkenstein, Flintsbach am Inn, Landkreis Rosenheim, Bayern, 83126, Deutschland",
 "lat": 47.72579,
@@ -1367,6 +1392,11 @@
 "lng": 12.23213
 },
 "marienplatz 4, 83512 wasserburg": {
+"address": "Frauenkirche, 4, Marienplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
+"lat": 48.06088,
+"lng": 12.2329
+},
+"marienplatz 4, 83512 wasserburg am inn": {
 "address": "Frauenkirche, 4, Marienplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
 "lat": 48.06088,
 "lng": 12.2329
@@ -2200,6 +2230,11 @@
 "address": "3, Wilhelm-Leibl-Platz, Harthausen, Mietraching, Bad Aibling, Landkreis Rosenheim, Bayern, 83043, Deutschland",
 "lat": 47.86185,
 "lng": 12.00833
+},
+"wilhelm-leibl-straße 22, 83075 bad feilnbach": {
+"address": "22, Wilhelm-Leibl-Straße, Kutterling, Litzldorf, Bad Feilnbach, Landkreis Rosenheim, Bayern, 83075, Deutschland",
+"lat": 47.76209,
+"lng": 12.02948
 },
 "willi-ernst-ring 18, 27, 83512 wasserburg a. inn": null,
 "übersee": {

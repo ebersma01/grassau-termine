@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T12:59:02+01:00",
- "total": 3000,
+ "generated": "2026-12-22T12:47:45+01:00",
+ "total": 3037,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1985,
-   "events": 1879,
+   "found": 1990,
+   "events": 1882,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1256,
-   "events": 1170,
+   "found": 1289,
+   "events": 1201,
    "ok": true,
    "error": null
   },
@@ -62,7 +62,7 @@
    "id": "lokschuppen",
    "name": "Ausstellungszentrum Lokschuppen Rosenheim",
    "found": 5,
-   "events": 3,
+   "events": 4,
    "ok": true,
    "error": null
   },
