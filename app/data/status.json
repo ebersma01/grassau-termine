@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T12:47:45+01:00",
- "total": 3037,
+ "generated": "2026-12-23T12:39:01+01:00",
+ "total": 3063,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1990,
-   "events": 1882,
+   "found": 1994,
+   "events": 1887,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1289,
-   "events": 1201,
+   "found": 1309,
+   "events": 1220,
    "ok": true,
    "error": null
   },
@@ -53,8 +53,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 112,
-   "events": 107,
+   "found": 114,
+   "events": 108,
    "ok": true,
    "error": null
   },
@@ -102,7 +102,7 @@
    "id": "uebersee",
    "name": "Übersee",
    "found": 5,
-   "events": 1,
+   "events": 2,
    "ok": true,
    "error": null
   },

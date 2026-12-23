@@ -230,6 +230,11 @@
 "lat": 47.97223,
 "lng": 12.45914
 },
+"83376 truchtlaching": {
+"address": "Truchtlaching, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83376, Deutschland",
+"lat": 47.95844,
+"lng": 12.50042
+},
 "83413 fridolfing": {
 "address": "83413, Fridolfing, Landkreis Traunstein, Bayern, Deutschland",
 "lat": 47.99435,
@@ -490,6 +495,11 @@
 "lat": 47.9054,
 "lng": 12.3016
 },
+"bahnhofplatz 3, 83080 oberaudorf": {
+"address": "3, Bahnhofplatz, Hoffeld, Oberaudorf, Landkreis Rosenheim, Bayern, 83080, Deutschland",
+"lat": 47.65311,
+"lng": 12.17468
+},
 "bahnhofsplatz 12, 83512 wasserburg": {
 "address": "12, Bahnhofsplatz, Altstadt, Weikertsham, Wasserburg am Inn, Landkreis Rosenheim, Bayern, 83512, Deutschland",
 "lat": 48.06292,
@@ -672,6 +682,11 @@
 "address": "Ising, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
 "lat": 47.92468,
 "lng": 12.5055
+},
+"chiemseestr. 16, 83376 truchtlaching": {
+"address": "16, Chiemseestraße, Truchtlaching, Seeon-Seebruck, Landkreis Traunstein, Bayern, 83376, Deutschland",
+"lat": 47.95753,
+"lng": 12.50149
 },
 "chiemseestr. 31, 83022 rosenheim": {
 "address": "TAM OST, 31, Chiemseestraße, Kastenau, Rosenheim, Bayern, 83022, Deutschland",
@@ -1215,6 +1230,11 @@
 "address": "Widemann - Unterwirt, 8, Kirchplatz, Wöhr, Eggstätt, Landkreis Rosenheim, Bayern, 83125, Deutschland",
 "lat": 47.92718,
 "lng": 12.38065
+},
+"kirchplatz 9, 83233 bernau": {
+"address": "Alter Wirt, 9, Kirchplatz, Westerham, Moos, Kraimoos, Bernau am Chiemsee, Landkreis Rosenheim, Bayern, 83233, Deutschland",
+"lat": 47.81195,
+"lng": 12.37401
 },
 "kirchstr. 14, 83229 aschau i.chiemgau": {
 "address": "St. Michael, 14, Kirchstraße, Schweibern, Sachrang, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
