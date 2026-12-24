@@ -185,6 +185,11 @@
 "lat": 47.85495,
 "lng": 12.8189
 },
+"83324 ruhpolding": {
+"address": "83324, Ruhpolding, Landkreis Traunstein, Bayern, Deutschland",
+"lat": 47.73018,
+"lng": 12.62734
+},
 "83334 inzell": {
 "address": "83334, Inzell, Landkreis Traunstein, Bayern, Deutschland",
 "lat": 47.76821,
@@ -707,6 +712,11 @@
 "address": "Chiemseeweg, Rachenthal, Hofham, Antwort, Bad Endorf, Landkreis Rosenheim, Bayern, 83093, Deutschland",
 "lat": 47.90132,
 "lng": 12.30477
+},
+"christl-probst-straße 19, 83324 ruhpolding": {
+"address": "Gemeindezentrum, 19, Christl-Probst-Straße, Niedervachenau, Ruhpolding, Landkreis Traunstein, Bayern, 83324, Deutschland",
+"lat": 47.75869,
+"lng": 12.65488
 },
 "deutschland, rosenheim": {
 "address": "Rosenheim, Bayern, Deutschland",

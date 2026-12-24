@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T12:39:01+01:00",
- "total": 3063,
+ "generated": "2026-12-24T12:39:59+01:00",
+ "total": 3057,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,10 +13,10 @@
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 0,
+   "found": 10,
    "events": 0,
    "ok": false,
-   "error": "keine Termine erkannt"
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
    "id": "achental",
@@ -29,16 +29,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1994,
-   "events": 1887,
+   "found": 1982,
+   "events": 1877,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1309,
-   "events": 1220,
+   "found": 1303,
+   "events": 1219,
    "ok": true,
    "error": null
   },
@@ -53,8 +53,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 114,
-   "events": 108,
+   "found": 116,
+   "events": 109,
    "ok": true,
    "error": null
   },
@@ -101,8 +101,8 @@
   {
    "id": "uebersee",
    "name": "Übersee",
-   "found": 5,
-   "events": 2,
+   "found": 4,
+   "events": 1,
    "ok": true,
    "error": null
   },
