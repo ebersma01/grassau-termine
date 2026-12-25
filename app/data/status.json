@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T12:39:59+01:00",
- "total": 3057,
+ "generated": "2026-12-25T12:42:45+01:00",
+ "total": 3024,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,10 +13,18 @@
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 10,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "keine Termine erkannt"
+  },
+  {
+   "id": "th-rosenheim",
+   "name": "Technische Hochschule Rosenheim",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.th-rosenheim.de', port=443): Max retries exceeded with url: /die-hochschule/aktuelles/veranstaltungen (Caused by ConnectTimeoutErr"
   },
   {
    "id": "achental",
@@ -29,16 +37,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1982,
-   "events": 1877,
+   "found": 1962,
+   "events": 1859,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1303,
-   "events": 1219,
+   "found": 1296,
+   "events": 1211,
    "ok": true,
    "error": null
   },
@@ -53,8 +61,8 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 116,
-   "events": 109,
+   "found": 114,
+   "events": 107,
    "ok": true,
    "error": null
   },
@@ -62,7 +70,7 @@
    "id": "lokschuppen",
    "name": "Ausstellungszentrum Lokschuppen Rosenheim",
    "found": 5,
-   "events": 4,
+   "events": 2,
    "ok": true,
    "error": null
   },
@@ -83,14 +91,6 @@
    "error": null
   },
   {
-   "id": "th-rosenheim",
-   "name": "Technische Hochschule Rosenheim",
-   "found": 10,
-   "events": 2,
-   "ok": true,
-   "error": null
-  },
-  {
    "id": "tiroler-festspiele",
    "name": "Tiroler Festspiele Erl",
    "found": 7,
@@ -101,7 +101,7 @@
   {
    "id": "uebersee",
    "name": "Übersee",
-   "found": 4,
+   "found": 3,
    "events": 1,
    "ok": true,
    "error": null
@@ -109,8 +109,8 @@
   {
    "id": "wasserburg",
    "name": "Wasserburg am Inn",
-   "found": 26,
-   "events": 24,
+   "found": 27,
+   "events": 23,
    "ok": true,
    "error": null
   }
