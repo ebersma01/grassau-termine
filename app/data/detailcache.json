@@ -1187,6 +1187,15 @@
 "ts": 1798025933,
 "venue": null
 },
+"http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-obermaier-nach-pelham-i374.266518782.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1798370353,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-obermaier-zum-langbuergnersee-i374.266518782.html": {
 "address": null,
 "cost": null,
@@ -2718,13 +2727,13 @@
 "venue": "Galerie Markt Bruckmühl, Leiterin Melanie Rutsch"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/der-kreative-anker-selbsthilfegruppe-depression-i312.3038891369.html": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "83052 Bruckmühl",
+"cost": "kostenlos",
 "lat": null,
 "lng": null,
-"ts": 1797105064,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370353,
+"venue": "VHS Schulungszentrum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/geld-know-how-und-money-mindset-i312.3038891355.html": {
 "address": "83052 Bruckmühl",
@@ -4068,13 +4077,13 @@
 "venue": "Kirche Wiederkunft Christi Kolbermoor"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/krippenfuehrung-i324.3030333637.html": {
-"address": null,
+"address": "Bahnhofstraße 12, 83059 Kolbermoor",
 "cost": null,
-"failed": true,
 "lat": null,
 "lng": null,
-"ts": 1797105063,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370351,
+"venue": "Heimat- und Industriemuseum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/kroenungsball-faschingsverein-mangfalltal-ev-i324.3020894292.html": {
 "address": "Rosenheimer Straße 8, 83059 Kolbermoor",
@@ -4266,13 +4275,13 @@
 "venue": "Kesselhaus"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/maxlrain/die-kirchseeoner-perchten-zu-gast-in-maxlrain-i264.3039390710.html": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "Aiblinger Straße 1, 83104 Maxlrain",
+"cost": "kostenlos",
 "lat": null,
 "lng": null,
-"ts": 1797105063,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370351,
+"venue": "Maxlrain"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/adventszauber-mit-schaubrennen-und-oelpressen-i325.2736353619.html": {
 "address": "83115 Neubeuern",
@@ -4541,7 +4550,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1797105064,
+"ts": 1798370353,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/fussballuebertragung-fc-bayern-muenchen-slavia-prag-beginn-21-uhr-i327.2999416496.html": {
@@ -4965,6 +4974,15 @@
 "lat": null,
 "lng": null,
 "ts": 1798283252,
+"venue": null
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-phontom-i327.1728329164.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1798370353,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-timeless-acoustic-i327.1728329164.html": {
@@ -5498,6 +5516,15 @@
 "ts": 1797590563,
 "venue": "Chiemsee Yoga Atelier"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/kaffeegenuss-von-den-gipfeln-dieser-welt-i329.3042070186.html": {
+"address": "Alte Rathausstr. 11, 83209 Prien am Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370353,
+"venue": "Bücherei im Tourismusbüro"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/kalt-klar-bei-dir-5x-eisbaden-am-chiemsee-i329.3000583969.html": {
 "address": "Jensenstr. 18, 83209 Prien am Chiemsee",
 "cost": "133,00 €",
@@ -6003,13 +6030,13 @@
 "venue": "Die \"Kasperlwerkstatt\""
 },
 "http://veranstaltungen.chiemsee-alpenland.de/riedering/kasperl-und-das-gluecksschweinchen-i224.3030812569.html": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "Abersdorf 3a, 83083 Riedering",
+"cost": "6,00 €",
 "lat": null,
 "lng": null,
-"ts": 1797105063,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370351,
+"venue": "Die \"Kasperlwerkstatt\""
 },
 "http://veranstaltungen.chiemsee-alpenland.de/riedering/kasperl-und-der-weihnachtsesel-i224.3030812562.html": {
 "address": null,
@@ -6884,6 +6911,15 @@
 "ts": 1797940058,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/the-michael-jackson-tribute-show-i268.2937871780.html": {
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370353,
+"venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/the-music-of-ludovico-einaudi-tribute-klavierkonzert-i268.2916452356.html": {
 "address": "Kufsteiner Straße 4, 83022 Rosenheim",
 "cost": null,
@@ -7164,13 +7200,13 @@
 "venue": "Badria-Halle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/cafe-miteinander-i346.2892038919.html": {
-"address": null,
+"address": "Willi-Ernst-Ring 18, 27, 83512 Wasserburg a. Inn",
 "cost": null,
-"failed": true,
 "lat": null,
 "lng": null,
-"ts": 1797105063,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370351,
+"venue": "Mehrgenerationenhaus Wasserburg"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/der-besuch-der-alten-dame-mit-vorreden-ab-1815-i383.2961909748.html": {
 "address": null,
@@ -7233,6 +7269,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1798283260,
+"venue": "Theater Wasserburg GmbH"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/die-stuehle-theatertag-i383.2961805728.html": {
+"address": "Salzburger Strasse 15, 83512 Wasserburg a. Inn",
+"cost": "27,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798370353,
 "venue": "Theater Wasserburg GmbH"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/fuehrung-durch-die-wasserburger-bierkatakomben-i346.2745401486.html": {
@@ -7548,6 +7593,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1797282220,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/a-tribute-to-christy-moore-der-band-50-shades-of-folk-e0c40c315d2f0b30492cfded3801e0d4e.html": {
+"address": "Marienplatz 2, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1798370353,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/advent-in-der-sturm-galerie-von-vera-maria-sturm-an-der-frauenkirche-in-wasserburg-a-inn-ea17f09b72b09d8a7efb67d624aa3de14.html": {
@@ -8198,6 +8252,15 @@
 "ts": 1798283270,
 "venue": null
 },
+"https://www.achental.com/event/flohmarkt/?occurrence=240579": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Flohmarkt",
+"ts": 1798370349,
+"venue": null
+},
 "https://www.achental.com/event/marquartsteiner-sternenzeit/?occurrence=240573": {
 "address": null,
 "cost": null,
@@ -8609,7 +8672,7 @@
 "lat": 47.9647282,
 "lng": 12.5892504,
 "pagetitle": "True Collins - Die größte Phil Collins & Genesis Tribute Show Europas",
-"ts": 1797105063,
+"ts": 1798370349,
 "venue": "k1 Kultur- und Veranstaltungszentrum"
 },
 "https://www.chiemsee-chiemgau.info/1aaa-muster-va-k1-60": {
@@ -9761,7 +9824,7 @@
 "lat": 47.8735,
 "lng": 12.5912,
 "pagetitle": "Burschenverein Erlstätt: Theateraufführung",
-"ts": 1797105061,
+"ts": 1798370349,
 "venue": "Gasthof Fliegl"
 },
 "https://www.chiemsee-chiemgau.info/cajetan-solo": {
@@ -9952,6 +10015,15 @@
 "pagetitle": "INFOMAX Chiemgau Langlauftournee",
 "ts": 1798198917,
 "venue": "Langlaufstadion"
+},
+"https://www.chiemsee-chiemgau.info/chiemgauer-musikfruehling-kinderkonzert-musikalische-kaleidoskop": {
+"address": "Ludwigstraße 10+12, 83278 Traunstein",
+"cost": null,
+"lat": 47.87031210000001,
+"lng": 12.6451387,
+"pagetitle": "Chiemgauer Musikfrühling - Kinderkonzert \"Das musikalische Kaleidoskop\"",
+"ts": 1798370349,
+"venue": "Kulturforum Klosterkirche Traunstein"
 },
 "https://www.chiemsee-chiemgau.info/chiemgauer-musikfruehling-toujours-beethoven": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
@@ -11138,7 +11210,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Fotoausstellung \"Einfach Alm - wenn der Tag sich selbst genügt\" von Manuela Federl",
-"ts": 1797105061,
+"ts": 1798370349,
 "venue": "Trachten Strohmayer + Erl Mode Atelier"
 },
 "https://www.chiemsee-chiemgau.info/fourte-und-al-dente": {
@@ -11354,7 +11426,7 @@
 "lat": 47.9747,
 "lng": 12.448,
 "pagetitle": "Kloster Seeon; Konzert; Mozartwoche; Ganghofer Musikanten; Barmstoana Sängerinnen; Ein musikalisches Fest zwischen Fürstenhöfen und Bauernstuben",
-"ts": 1797105061,
+"ts": 1798370349,
 "venue": "Kloster Seeon, Festsaal"
 },
 "https://www.chiemsee-chiemgau.info/ganzkoerpergymnastik": {
@@ -11669,7 +11741,7 @@
 "lat": 47.67825,
 "lng": 12.47044,
 "pagetitle": "Gottesdienst",
-"ts": 1797105061,
+"ts": 1798370349,
 "venue": "Pfarrkirche St. Pankratius"
 },
 "https://www.chiemsee-chiemgau.info/grassauer-blechblaeser-neujahrskonzert": {
@@ -13928,7 +14000,7 @@
 "lat": 47.67673,
 "lng": 12.46965,
 "pagetitle": "Osterhasal-Party im KurCafe",
-"ts": 1797105063,
+"ts": 1798370349,
 "venue": "KurCafe Reit im Winkl"
 },
 "https://www.chiemsee-chiemgau.info/ostermarkt-am-lindl-sonntag": {
@@ -14090,7 +14162,7 @@
 "lat": 47.87396041918582,
 "lng": 12.589832186508147,
 "pagetitle": "Pfarrei Erlstätt: Feier der Osternacht mit Speisenweihe",
-"ts": 1797105061,
+"ts": 1798370349,
 "venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
 },
 "https://www.chiemsee-chiemgau.info/pfarrei-erlstaett-festgottesdienst-mit-speisenweihe": {
@@ -14099,7 +14171,7 @@
 "lat": 47.87396041918582,
 "lng": 12.589832186508147,
 "pagetitle": "Pfarrei Erlstätt: Oster- Festgottesdienst mit Speisenweihe",
-"ts": 1797105061,
+"ts": 1798370349,
 "venue": "Pfarrkirche 'St. Peter und Paul im Thale'"
 },
 "https://www.chiemsee-chiemgau.info/pfarrei-erlstaett-kinderosternacht": {
