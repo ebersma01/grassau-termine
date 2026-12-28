@@ -815,7 +815,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797189337,
+"ts": 1798463975,
 "venue": "Lieblingskräuter Auszeitraum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/buergerball-i374.2926184214.html": {
@@ -1139,7 +1139,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1797189337,
+"ts": 1798463976,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/naturwanderung-mit-herrn-hering-nach-hirnsberg-i374.266518782.html": {
@@ -2743,6 +2743,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1797590565,
 "venue": "VHS Schulungszentrum"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/kabarett-mit-michl-mueller-limbo-of-life-i312.2965670681.html": {
+"address": "Bahnhofstraße 10, 83052 Bruckmühl",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798463976,
+"venue": "Kulturmühle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/linux-statt-windows-i312.3015267585.html": {
 "address": "83052 Bruckmühl",
@@ -4841,6 +4850,15 @@
 "ts": 1796932420,
 "venue": "Kurpark"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/oberaudorfer-vorsilvester-mit-feuerwerk-i327.2394135760.html": {
+"address": "Carl-Hagen-Str. 7, 83080 Oberaudorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798463973,
+"venue": "Hirschalm"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/oberaudorfer-vorsilvester-mit-laser-show-i327.2394135760.html": {
 "address": "Carl-Hagen-Str. 7, 83080 Oberaudorf",
 "cost": "kostenlos",
@@ -4928,7 +4946,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1797189337,
+"ts": 1798463976,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-bavarian-blend-i327.1728329164.html": {
@@ -5000,7 +5018,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1797189337,
+"ts": 1798463975,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/rockn-roast-mit-tsw-the-secret-w-i327.1728329164.html": {
@@ -6341,7 +6359,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797189337,
+"ts": 1798463976,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/die-katzen-christmas-swing-i268.2916385796.html": {
@@ -7271,6 +7289,15 @@
 "ts": 1798283260,
 "venue": "Theater Wasserburg GmbH"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/die-stuehle-i383.2961805728.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1798463976,
+"venue": null
+},
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/die-stuehle-theatertag-i383.2961805728.html": {
 "address": "Salzburger Strasse 15, 83512 Wasserburg a. Inn",
 "cost": "27,00 €",
@@ -7434,13 +7461,13 @@
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/oedipus-theatertag-i383.2961805705.html": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "Salzburger Strasse 15, 83512 Wasserburg a. Inn",
+"cost": "27,00 €",
 "lat": null,
 "lng": null,
-"ts": 1797189337,
-"venue": null
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798463975,
+"venue": "Theater Wasserburg GmbH"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/offene-stadtfuehrung-i346.2889430831.html": {
 "address": "Marienplatz 2, 83512 Wasserburg a. Inn",
@@ -7683,6 +7710,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1796657703,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/basketball-2-damen-bundesliga-sued-heimspiel-des-tsv-1880-wasserburg-ed1e1c587b7997668c324a292f41ea4c1.html": {
+"address": "Alkorstr. 14, 83512 Wasserburg",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1798463976,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/blaesermusik-zur-weihnachtszeit-e767bd7ce09d1e3d1bdc97deb0e3147b7.html": {
@@ -11150,6 +11186,15 @@
 "ts": 1795691434,
 "venue": "Feuerwehrhaus Grabenstätt"
 },
+"https://www.chiemsee-chiemgau.info/ffw-kinderfaschingskranzl-im-alten-bad": {
+"address": "Hauptstraße 71, 83246 Unterwössen",
+"cost": null,
+"lat": 47.7345388,
+"lng": 12.4596565,
+"pagetitle": "FFW Kinderfaschingskranzl im Alten Bad",
+"ts": 1798463971,
+"venue": "Gemeindesaal"
+},
 "https://www.chiemsee-chiemgau.info/ffw-wolkersdorf-adventsumdrunk": {
 "address": "Haidstraße null, 83278 Traunstein-Wolkersdorf",
 "cost": null,
@@ -11318,7 +11363,7 @@
 "lat": 47.869,
 "lng": 12.6519,
 "pagetitle": "FriedensChor mit Amithra",
-"ts": 1796932376,
+"ts": 1798463971,
 "venue": "Offener Raum"
 },
 "https://www.chiemsee-chiemgau.info/friedenslicht-uebergabe-in-seebruck-2026": {
@@ -11606,7 +11651,7 @@
 "lat": 47.8695,
 "lng": 12.6487,
 "pagetitle": "Georgiritt und Schwerttanz Traunstein",
-"ts": 1797189334,
+"ts": 1798463971,
 "venue": "Stadtplatz"
 },
 "https://www.chiemsee-chiemgau.info/geselliges-tanzen-3": {
@@ -12211,6 +12256,15 @@
 "pagetitle": "Jahreskonzert  Musikkapelle Bergen",
 "ts": 1798198924,
 "venue": "Festsaal Bergen"
+},
+"https://www.chiemsee-chiemgau.info/jamsession-24-chiemgauer-musikfruehling": {
+"address": "Klosterweg1 null, 83370 Seeon",
+"cost": "24 €",
+"lat": 47.9757962,
+"lng": 12.4611214,
+"pagetitle": "Kloster Seeon; Kultur- und Bildungszentrum; Bezirk Oberbayern; 24. Chiemgauer Musikfrühling; Klosterstüberl",
+"ts": 1798463971,
+"venue": "Kloster Seeon, Klosterstüberl"
 },
 "https://www.chiemsee-chiemgau.info/jazz-im-marxhof": {
 "address": "Stetten 12, 83358 Seebruck",
@@ -13130,6 +13184,15 @@
 "ts": 1795691390,
 "venue": "Zieglerwirtsstube im Heimathaus"
 },
+"https://www.chiemsee-chiemgau.info/lesung-unbeugsam-autorinnen-im-widerstand-gegen-den-faschismus": {
+"address": "Traunerstraße 1, 83278 Traunstein",
+"cost": null,
+"lat": 47.869,
+"lng": 12.6519,
+"pagetitle": "Lesung \"Unbeugsam - Autorinnen im Widerstand gegen den Faschismus\"",
+"ts": 1798463971,
+"venue": "Offener Raum"
+},
 "https://www.chiemsee-chiemgau.info/lesung-und-austausch-das-maedchen-und-das-meer": {
 "address": "Martinistraße 7, 83370 Seeon",
 "cost": null,
@@ -14045,7 +14108,7 @@
 "lat": 47.7623,
 "lng": 12.6431,
 "pagetitle": "Ostern in Ruhpolding - Musikalischer Osterspaziergang",
-"ts": 1797189334,
+"ts": 1798463971,
 "venue": "Kath. Pfarrkirche St. Georg"
 },
 "https://www.chiemsee-chiemgau.info/osternacht-mit-speisenweihe-in-ising": {
@@ -16574,7 +16637,7 @@
 "lat": 47.9747,
 "lng": 12.448,
 "pagetitle": "Kloster Seeon; Konzert; Mozartwoche; Sieglinde Zehetbauer; Verena von Kerssenbrock; Iris Schmid-Linnemann; Frühlingserwachen Lust und Liebe",
-"ts": 1797189334,
+"ts": 1798463971,
 "venue": "Kloster Seeon, Festsaal"
 },
 "https://www.chiemsee-chiemgau.info/zen-im-wirbel-des-alltags-kraft-finden": {
@@ -16610,7 +16673,7 @@
 "lat": 47.8399,
 "lng": 12.5397,
 "pagetitle": "ZSG Grabenstätt: Sportleiterversammlung des Schützengau Traunstein",
-"ts": 1797189334,
+"ts": 1798463971,
 "venue": "Schützenheim Grabenstätt"
 },
 "https://www.chiemsee-chiemgau.info/zsg-grabenstaett-luftgewehrschiessen-fuer-gaeste-1": {

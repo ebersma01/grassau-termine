@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T12:19:14+01:00",
- "total": 3029,
+ "generated": "2026-12-28T14:19:36+01:00",
+ "total": 2983,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -11,20 +11,20 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
-   "id": "immling",
-   "name": "Immling Festival (Gut Immling)",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "keine Termine erkannt"
-  },
-  {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 5,
+   "found": 4,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+  },
+  {
+   "id": "th-rosenheim",
+   "name": "Technische Hochschule Rosenheim",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.th-rosenheim.de', port=443): Max retries exceeded with url: /die-hochschule/aktuelles/veranstaltungen (Caused by ConnectTimeoutErr"
   },
   {
    "id": "achental",
@@ -37,16 +37,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1955,
-   "events": 1853,
+   "found": 1938,
+   "events": 1837,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1304,
-   "events": 1218,
+   "found": 1266,
+   "events": 1185,
    "ok": true,
    "error": null
   },
@@ -61,8 +61,16 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 113,
-   "events": 106,
+   "found": 112,
+   "events": 105,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "immling",
+   "name": "Immling Festival (Gut Immling)",
+   "found": 1,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -79,14 +87,6 @@
    "name": "Reit im Winkl",
    "found": 7,
    "events": 7,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "th-rosenheim",
-   "name": "Technische Hochschule Rosenheim",
-   "found": 10,
-   "events": 2,
    "ok": true,
    "error": null
   },
