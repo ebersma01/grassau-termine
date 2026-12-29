@@ -1297,6 +1297,7 @@
 "lat": 47.6645,
 "lng": 12.17647
 },
+"klosterweg1, 83370 seeon": null,
 "knesinger str. 14, 83339 chieming-hart": {
 "address": "Baywa, 14, Knesinger Straße, Kötzing, Hart, Chieming, Landkreis Traunstein, Bayern, 83339, Deutschland",
 "lat": 47.9268,
@@ -1842,6 +1843,11 @@
 "address": "Schloss Amerang, 1, Schloßplatz, Oberratting, Amerang, Landkreis Rosenheim, Bayern, 83123, Deutschland",
 "lat": 47.98193,
 "lng": 12.30657
+},
+"schlossbergstr. 5, 83229 aschau i.chiemgau": {
+"address": "Eiskeller, 5, Schloßbergstraße, Brückl, Hohenaschau, Aschau im Chiemgau, Landkreis Rosenheim, Bayern, 83229, Deutschland",
+"lat": 47.76642,
+"lng": 12.32264
 },
 "schlossstr.  47, 83250 marquartstein": {
 "address": "47, Schloßstraße, Niedernfels, Marquartstein, Marquartstein (VGem), Landkreis Traunstein, Bayern, 83250, Deutschland",

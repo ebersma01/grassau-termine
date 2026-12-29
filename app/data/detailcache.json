@@ -161,6 +161,15 @@
 "ts": 1798198934,
 "venue": "Aschau i.Ch."
 },
+"http://veranstaltungen.chiemsee-alpenland.de/aschau-ichiemgau/blech-trifft-club-i304.2980022701.html": {
+"address": "Schlossbergstr. 5, 83229 Aschau i.Chiemgau",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798548289,
+"venue": "Eiskeller Club"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/aschau-ichiemgau/dj-hektix-old-school-und-einmalig-i304.3033912500.html": {
 "address": "Kampenwandstr. 31, 83229 Aschau i.Chiemgau",
 "cost": "kostenlos",
@@ -914,7 +923,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548283,
 "venue": "Schwemmer Hofcafé"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/gtev-dbachecker-hirnsberg-pietzing-ev-veranstaltungen-bettlhochzeit-anmeldung-erforderlich-i374.3013537537.html": {
@@ -1355,7 +1364,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548282,
 "venue": "Kath. Pfarrsaal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-endorf/vdk-stammtisch-weihnachtsfeier-i374.266518818.html": {
@@ -1688,7 +1697,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548286,
 "venue": "Gasthaus Bärenstub´n"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/kulinarische-filmtage-im-gasthof-hoess-die-einfachen-dinge-i401.3016744401.html": {
@@ -2039,7 +2048,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548288,
 "venue": "Trachtenheim Hittenkirchen"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bernau-a-chiemsee/wochenmarkt-am-bernauer-rathausplatz-i309.1519801746.html": {
@@ -2111,7 +2120,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548282,
 "venue": "Co*WorkSpace Chiemgau"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bernau-am-chiemsee/grosser-bernauer-krampuslauf-i309.2850029639.html": {
@@ -2408,7 +2417,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548286,
 "venue": "Wendelsteinhalle, Leseraum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/brannenburg/vortrag-lola-montez-i310.2990586284.html": {
@@ -2552,7 +2561,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548284,
 "venue": "ChiemseeHalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/breitbrunn-a-chiemsee/fussball-hallenturnier-der-d-und-c-jugend-i311.3029038828.html": {
@@ -3065,7 +3074,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282218,
+"ts": 1798548286,
 "venue": "AWO-Bürgertreff"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-a-inn/adventsgottesdienst-auf-dem-petersberg-trachtenverein-i317.193184055.html": {
@@ -3092,7 +3101,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548288,
 "venue": "Ortskern Flintsbach"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-a-inn/krippenspiel-der-landjugend-flintsbach-i317.1513692658.html": {
@@ -3191,7 +3200,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548288,
 "venue": "Pub"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/gluehweinfest-an-der-gemeinde-i317.2753016357.html": {
@@ -3227,7 +3236,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548289,
 "venue": "Pub"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/kinderfasching-i317.3007290082.html": {
@@ -3254,7 +3263,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548282,
 "venue": "Pub"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/mottoball-i317.2693395907.html": {
@@ -3267,13 +3276,13 @@
 "venue": "Pub"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/mottoball-motto-dschungel-im-bann-des-urwalds-i317.2693395907.html": {
-"address": "Stadionweg, 83126 Flintsbach a.Inn",
+"address": null,
 "cost": null,
+"failed": true,
 "lat": null,
 "lng": null,
-"pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
-"venue": "Pub"
+"ts": 1798548284,
+"venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/flintsbach-ainn/samstag-im-cafe-schickschnack-i2735.3000501695.html": {
 "address": null,
@@ -3506,7 +3515,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548288,
 "venue": "Turnhalle Griesstätt"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/grosskarolinenfeld/andreas-m-braeu-die-gesetze-des-lichts-i224.3008693135.html": {
@@ -4055,7 +4064,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548289,
 "venue": "Rathaus - Sitzungssaal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/kolbermoor/kindertheater-kasperl-und-der-entlaufene-loewe-i324.3034638518.html": {
@@ -4424,7 +4433,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282218,
+"ts": 1798548286,
 "venue": "Beurer Halle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/neubeuern/teeniefasching-i325.190110714.html": {
@@ -4453,6 +4462,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699536,
 "venue": "Gemeindesaal der Auferstehungskirche, Oberaudorf"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/7-audorfer-trachtenmarkt-i327.350356965.html": {
+"address": "Oberfeldweg 9, 83080 Oberaudorf",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798548289,
+"venue": "Schulturnhalle"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/oberaudorf/autorenlesung-i327.2776049265.html": {
 "address": "Oberfeldweg 1, 83080 Oberaudorf",
@@ -5345,6 +5363,15 @@
 "ts": 1798198944,
 "venue": "Kronasthaus Prien"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/acht-fuesse-fuer-ein-halleluja-i329.3049116328.html": {
+"address": "Kirchenweg 13, 83209 Prien am Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798548284,
+"venue": "Evangelische Christuskirche"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/adventskonzert-der-musikschule-prien-i329.2849014148.html": {
 "address": "Alte Rathausstr. 11, 83209 Prien am Chiemsee",
 "cost": "kostenlos",
@@ -5369,7 +5396,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548286,
 "venue": "Wendelsteinpark"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/ausverkauft-konzert-bei-kerzenschein-mit-jonah-stabe-i329.3007388467.html": {
@@ -5380,6 +5407,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1797590563,
 "venue": "Chiemsee Saal"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/axel-hacke-liest-und-erzaehlt-i329.2917620565.html": {
+"address": "Stauden 3, 83209 Prien am Chiemsee",
+"cost": "29 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798548289,
+"venue": "König Ludwig Saal"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/bei-uns-im-advent-adventhoagascht-priener-verserlschreiber-i329.2991099483.html": {
 "address": "Valdagnoplatz 2, 83209 Prien am Chiemsee",
@@ -5642,6 +5678,15 @@
 "ts": 1798283261,
 "venue": "Schützenwirt Prien"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/konzert-mit-uncle-beat-i329.3042295038.html": {
+"address": "Au 3, 83209 Prien am Chiemsee",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798548289,
+"venue": "Schützenwirt Prien"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/kuenstlerlandschaft-chiemsee-26-kontinuitaet-und-die-vielfalt-der-gegenwart-i329.3000501720.html": {
 "address": "Alte Rathaussstraße 22, 83209 Prien am Chiemsee",
 "cost": "kostenlos",
@@ -5846,7 +5891,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548288,
 "venue": "Marktgemeinde Prien"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/unsinniger-donnerstag-mit-buntem-faschingstreiben-i329.3014798664.html": {
@@ -5936,7 +5981,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548282,
 "venue": "Evangelische Christuskirche"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/wirbelsaeulengymnastik-i329.2999474322.html": {
@@ -5972,7 +6017,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548282,
 "venue": "Kneipp Verein e.V."
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/zusatztermin-konzert-bei-kerzenschein-mit-jonah-stabe-i329.3046336151.html": {
@@ -6158,10 +6203,10 @@
 "http://veranstaltungen.chiemsee-alpenland.de/rimsting/infoabend-beckenboden-pilates-feldenkrais-methode-i334.3040799964.html": {
 "address": null,
 "cost": null,
+"failed": true,
 "lat": null,
 "lng": null,
-"pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548284,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rimsting/silvesterwanderung-auf-die-ratzinger-hoehe-i334.2750787886.html": {
@@ -6206,7 +6251,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282217,
+"ts": 1798548284,
 "venue": "Stadel-Studio"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rohrdorf/latte-mit-schuss-i224.2994049801.html": {
@@ -6971,7 +7016,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797282219,
+"ts": 1798548288,
 "venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/unheimliche-und-kuriose-geschichten-i221.2795858827.html": {
@@ -7090,6 +7135,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1796107367,
 "venue": "Alter Wirt Seeon"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/seeon/kaleidoskop-geschichten-vom-menschsein-leseglueck-2027-i1089.372231.html": {
+"address": "Klosterweg1, 83370 Seeon",
+"cost": "21 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798548289,
+"venue": "Kloster Seeon, Klosterstüberl"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/seeon/moon-yoga-mit-den-twins-i423.370920.html": {
 "address": "Waltenbergweg 3, 83370 Seeon",
@@ -7421,7 +7475,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1797282219,
+"ts": 1798548288,
 "venue": null
 },
 "http://veranstaltungen.chiemsee-alpenland.de/wasserburg-a-inn/live-musik-im-queens-ottomane-polsterrock-i346.2575900783.html": {
@@ -7620,6 +7674,15 @@
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
 "ts": 1797282220,
+"venue": null
+},
+"http://veranstaltungen.wasserburg.de/wasserburg-a-inn/13-showtanzfestival-stadtgarde-wasserburg-e278d711174bfb15352f604d20fe268e7.html": {
+"address": "Alkorstr. 14, 83512 Wasserburg",
+"cost": "10 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
+"ts": 1798548289,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/a-tribute-to-christy-moore-der-band-50-shades-of-folk-e0c40c315d2f0b30492cfded3801e0d4e.html": {
@@ -9401,7 +9464,7 @@
 "lat": 47.8695,
 "lng": 12.6487,
 "pagetitle": "Bauernmarkt Traunstein - Lebensqualität aus Bauernhand",
-"ts": 1796932373,
+"ts": 1798548280,
 "venue": "Stadtplatz"
 },
 "https://www.chiemsee-chiemgau.info/bauernzunft": {
@@ -9836,6 +9899,24 @@
 "ts": 1798198908,
 "venue": "Hofbräuhaus Traunstein, Josef Sailer GmbH & Co. KG"
 },
+"https://www.chiemsee-chiemgau.info/brauereifuehrung-mit-vip-braumeisterverkostung": {
+"address": "Hofgasse 6-11, 83278 Traunstein",
+"cost": "49.9 €",
+"lat": 47.868965,
+"lng": 12.6507064,
+"pagetitle": "Brauereiführung mit VIP-Braumeisterverkostung",
+"ts": 1798548279,
+"venue": "Hofbräuhaus Traunstein, Josef Sailer GmbH & Co. KG"
+},
+"https://www.chiemsee-chiemgau.info/brotbacken": {
+"address": "Fasanenweg 6, 83413 Fridolfing",
+"cost": null,
+"lat": 47.9847558,
+"lng": 12.8021326,
+"pagetitle": "Brotbacken",
+"ts": 1798548279,
+"venue": "SG Dorfstüberl Götzing"
+},
 "https://www.chiemsee-chiemgau.info/bulldog-und-oldtimerfreunde-grabenstaett": {
 "address": "Raiffeisenstr. 1, 83355 Grabenstätt",
 "cost": null,
@@ -9907,6 +9988,15 @@
 "pagetitle": "CAMBA Frühschoppen mit Live-Musik",
 "ts": 1795691389,
 "venue": "Camba Bavaria"
+},
+"https://www.chiemsee-chiemgau.info/capriccioso-24-chiemgauer-musikfruehling": {
+"address": "Klosterweg 1, 83370 Seeon",
+"cost": "21 €",
+"lat": 47.9747,
+"lng": 12.448,
+"pagetitle": "Kloster Seeon; Kultur- und Bildungszentrum; Bezirk Oberbayern; 24. Chiemgauer Musikfrühling;",
+"ts": 1798548280,
+"venue": "Kirche St. Walburg"
 },
 "https://www.chiemsee-chiemgau.info/carmen-lopez-und-ricardo-volkert-mit-ensemble-andalusische-weihnacht": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
@@ -10724,7 +10814,7 @@
 "lat": 47.913,
 "lng": 12.6498,
 "pagetitle": "Dorfschießen SG Kammer-Rettenbach",
-"ts": 1797282214,
+"ts": 1798548279,
 "venue": "Landgasthaus Jobst"
 },
 "https://www.chiemsee-chiemgau.info/duo-millefleurs": {
@@ -11095,6 +11185,15 @@
 "pagetitle": "Feministischer Bücherkreis",
 "ts": 1796932382,
 "venue": "Offener Raum"
+},
+"https://www.chiemsee-chiemgau.info/fenzl-konzert-loop-sessions": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "26,00 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "FENZL",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
 },
 "https://www.chiemsee-chiemgau.info/ferienprogramm-chieming-puppentheater-kunterbunt": {
 "address": "Hauptstrasse 20 b, 83339 Chieming",
@@ -11969,6 +12068,15 @@
 "ts": 1798198921,
 "venue": "Kulturforum Klosterkirche Traunstein"
 },
+"https://www.chiemsee-chiemgau.info/heinz-josef-braun-stefan-murr": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "17 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Heinz-Josef Braun & Stefan Murr",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
+},
 "https://www.chiemsee-chiemgau.info/heitauer-tagesfahrt-adventssingen": {
 "address": "83358 Seeon-Seebruck",
 "cost": "58 €",
@@ -12058,6 +12166,15 @@
 "pagetitle": "Der etwas andere Hüttenabend - Live mit \"Maschtei\"",
 "ts": 1798198914,
 "venue": "Stoaner Alm"
+},
+"https://www.chiemsee-chiemgau.info/i-baend-niederbayerischer-austropop": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "34 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "i-Bänd",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
 },
 "https://www.chiemsee-chiemgau.info/ibu-biathlon-weltcup-in-ruhpolding-sprint-frauen": {
 "address": "Biathlonzentrum 1, 83324 Ruhpolding",
@@ -12336,6 +12453,15 @@
 "lng": 12.6397,
 "pagetitle": "johanna Bittenbinder, Heinz-Josef Braun & Stefan Murr",
 "ts": 1798198919,
+"venue": "NUTS - die Kulturfabrik"
+},
+"https://www.chiemsee-chiemgau.info/johanna-bittenbinder-heinz-josef-braun-stefan-murr-1": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "28 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Johanna Bittenbinder, Heinz-Josef Braun, Stefan Murr",
+"ts": 1798548279,
 "venue": "NUTS - die Kulturfabrik"
 },
 "https://www.chiemsee-chiemgau.info/jonah-stabe-1": {
@@ -12677,7 +12803,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kita Mäusebande Erlstätt: \"Tag der offenen Türe\"",
-"ts": 1797282214,
+"ts": 1798548279,
 "venue": "KiTa Mäusebande Erlstätt"
 },
 "https://www.chiemsee-chiemgau.info/klarinettentrio-schmuck": {
@@ -12794,7 +12920,7 @@
 "lat": 47.90109,
 "lng": 12.69523090000007,
 "pagetitle": "Kräuterwanderung",
-"ts": 1797282214,
+"ts": 1798548280,
 "venue": "Gabriele Fietz-Bohleber"
 },
 "https://www.chiemsee-chiemgau.info/kramperllauf": {
@@ -13498,6 +13624,15 @@
 "pagetitle": "Live Musik am Wintermarkt mit MASCHTEI",
 "ts": 1798198911,
 "venue": "Wintermarkt im Kurpark"
+},
+"https://www.chiemsee-chiemgau.info/matthias-walz-musik-kabarett": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "28 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Matthias Walz",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
 },
 "https://www.chiemsee-chiemgau.info/max-goldt": {
 "address": "Crailsheimstraße 12, 83278 Traunstein",
@@ -14210,6 +14345,15 @@
 "ts": 1795691402,
 "venue": "Stadtplatz"
 },
+"https://www.chiemsee-chiemgau.info/perlseer-dirndl": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "30 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Perlseer Dirndl",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
+},
 "https://www.chiemsee-chiemgau.info/pfarrei-erlstaett-christmette-1": {
 "address": "Erlstätt null, 83355 Grabenstätt",
 "cost": null,
@@ -14288,7 +14432,7 @@
 "lat": 47.8523,
 "lng": 12.5634,
 "pagetitle": "Pfarrei Grabenstätt: Patrozinium Loretokirche Marwang",
-"ts": 1797282214,
+"ts": 1798548280,
 "venue": "Loretokirche"
 },
 "https://www.chiemsee-chiemgau.info/pfarrverband-weltgebetstag-der-frauen-1": {
@@ -14316,6 +14460,15 @@
 "lng": 12.6397,
 "pagetitle": "Phil Höckestaller aka Hundling",
 "ts": 1797435177,
+"venue": "NUTS - die Kulturfabrik"
+},
+"https://www.chiemsee-chiemgau.info/phil-hoecketstaller-aka-hundling": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "25 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Phil Höcketstaller aka Hundling",
+"ts": 1798548279,
 "venue": "NUTS - die Kulturfabrik"
 },
 "https://www.chiemsee-chiemgau.info/philosophen-stammtisch-2": {
@@ -14561,6 +14714,15 @@
 "ts": 1797435178,
 "venue": "Postsaal Trostberg"
 },
+"https://www.chiemsee-chiemgau.info/rock-comedy-show-mit-bewie-bauer": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "27 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Rock-Comedy-Show mit Bewie Bauer",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
+},
 "https://www.chiemsee-chiemgau.info/rock-dj-nacht-im-forum-italicum-nuovo": {
 "address": "Marktplatz 2, 83329 Waging am See",
 "cost": "kostenlos",
@@ -14669,6 +14831,15 @@
 "ts": 1796932376,
 "venue": "RUKI Theater"
 },
+"https://www.chiemsee-chiemgau.info/rupimental-feat-willi-schwenkmeier": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "23 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Rupimental feat. Willi Schwenkmeier",
+"ts": 1798548279,
+"venue": "NUTS - die Kulturfabrik"
+},
 "https://www.chiemsee-chiemgau.info/saisonstart-ski-alpin-2026-2027-am-unternberg": {
 "address": "Raffner Alm 2, 83324 Ruhpolding",
 "cost": null,
@@ -14677,6 +14848,15 @@
 "pagetitle": "Saisonstart Ski Alpin 2026/2027 am Unternberg",
 "ts": 1796361811,
 "venue": "Unternbergbahn"
+},
+"https://www.chiemsee-chiemgau.info/saltbrennt-traunstein-konzert": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "30 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Saltbrennt",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
 },
 "https://www.chiemsee-chiemgau.info/salzburger-passionssingen-2027-pilatus-von-josef-radauer": {
 "address": "Dorfstr. 11, 83246 Unterwössen",
@@ -14803,6 +14983,15 @@
 "pagetitle": "Schlafe! Dornröschen im Bett zu spielen",
 "ts": 1796932376,
 "venue": "k1 Kultur- und Veranstaltungszentrum"
+},
+"https://www.chiemsee-chiemgau.info/schlagerabend-traunstein": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "32 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Schlagerabend",
+"ts": 1798548279,
+"venue": "NUTS - die Kulturfabrik"
 },
 "https://www.chiemsee-chiemgau.info/schneefest-oberwoessen-2": {
 "address": "Dorfstraße null, 83246 Oberwössen",
@@ -15170,7 +15359,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Silvesterparty",
-"ts": 1797282214,
+"ts": 1798548279,
 "venue": "Landgasthof Angermühle"
 },
 "https://www.chiemsee-chiemgau.info/silvesterparty": {
@@ -15470,6 +15659,15 @@
 "ts": 1797435176,
 "venue": "NUTS - die Kulturfabrik"
 },
+"https://www.chiemsee-chiemgau.info/stefan-kroell-kabarett": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "28 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Stefan Kröll",
+"ts": 1798548280,
+"venue": "NUTS - die Kulturfabrik"
+},
 "https://www.chiemsee-chiemgau.info/stefan-otto-voll-ottomatisch": {
 "address": "Waginger Str.  5, 83301 Traunreut",
 "cost": null,
@@ -15523,6 +15721,15 @@
 "pagetitle": "Sternritt",
 "ts": 1798198906,
 "venue": "Reitstall Maria Posch in Süssen"
+},
+"https://www.chiemsee-chiemgau.info/sternschnuppe-lustiges-familien-mitsing-konzert": {
+"address": "Hofgasse 6-11, 83278 Traunstein",
+"cost": "15 €",
+"lat": 47.868965,
+"lng": 12.6507064,
+"pagetitle": "Sternschnuppe | Familien-Mitsing-Konzert",
+"ts": 1798548280,
+"venue": "Hofbräuhaus Traunstein, Josef Sailer GmbH & Co. KG"
 },
 "https://www.chiemsee-chiemgau.info/stricktreff-in-seeon-buergertreff": {
 "address": "Altenmarkter Str. 20, 83370 Seeon",
@@ -16559,6 +16766,15 @@
 "ts": 1796932382,
 "venue": "Rathausplatz Unterwössen"
 },
+"https://www.chiemsee-chiemgau.info/wolfgang-krebs-traunstein": {
+"address": "Crailsheimstraße 12, 83278 Traunstein",
+"cost": "33 €",
+"lat": 47.8685,
+"lng": 12.6397,
+"pagetitle": "Wolfgang Krebs",
+"ts": 1798548279,
+"venue": "NUTS - die Kulturfabrik"
+},
 "https://www.chiemsee-chiemgau.info/woody-brass-connection-programm-christkindlmarkt": {
 "address": "Stadtplatz null, 83278 Traunstein",
 "cost": null,
@@ -16745,7 +16961,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sektion Rosenheim - Banff Mountain Film Festival World Tour",
-"ts": 1797282223,
+"ts": 1798548289,
 "venue": null
 },
 "https://www.dav-rosenheim.de/events/veranstaltung/European-Outdoor-Film-Festival/154089": {
@@ -16781,7 +16997,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sektion Rosenheim - Hüttenwochenende Hochrieshütte zum 150-jährigen Jubiläum",
-"ts": 1797282223,
+"ts": 1798548289,
 "venue": null
 },
 "https://www.dav-rosenheim.de/events/veranstaltung/Jugendvollversammlung/164192": {
@@ -16855,6 +17071,15 @@
 "pagetitle": "1. Stefani Konzert",
 "ts": 1798198902,
 "venue": "Hefter-Kultur Saal"
+},
+"https://www.grassau.info/2-rottauer-schubkarrnrennen": {
+"address": "Hackenstr.  91, 83224 Rottau",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "2. Rottauer Schubkarrnrennen",
+"ts": 1798548279,
+"venue": "Vereinsstadel Rottau"
 },
 "https://www.grassau.info/2-stefanikonzert-4": {
 "address": "Theodor-von-Hötzendorff-Str. 3, 83224 Grassau",
