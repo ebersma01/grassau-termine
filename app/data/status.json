@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:44:50+01:00",
- "total": 2996,
+ "generated": "2026-12-30T13:03:44+01:00",
+ "total": 3013,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,7 +13,7 @@
   {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 3,
+   "found": 2,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -37,16 +37,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1952,
-   "events": 1850,
+   "found": 1957,
+   "events": 1856,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1268,
-   "events": 1186,
+   "found": 1265,
+   "events": 1183,
    "ok": true,
    "error": null
   },
@@ -61,15 +61,15 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 112,
-   "events": 105,
+   "found": 139,
+   "events": 131,
    "ok": true,
    "error": null
   },
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 1,
+   "found": 11,
    "events": 1,
    "ok": true,
    "error": null
