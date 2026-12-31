@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T13:03:44+01:00",
- "total": 3013,
+ "generated": "2026-12-31T13:30:43+01:00",
+ "total": 2982,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,7 +13,7 @@
   {
    "id": "nuts",
    "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 2,
+   "found": 1,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -30,23 +30,23 @@
    "id": "achental",
    "name": "Achental (Marquartstein, Unterwössen, Schleching, Staudach)",
    "found": 6,
-   "events": 5,
+   "events": 4,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1957,
-   "events": 1856,
+   "found": 1945,
+   "events": 1847,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1265,
-   "events": 1183,
+   "found": 1239,
+   "events": 1161,
    "ok": true,
    "error": null
   },
@@ -61,15 +61,15 @@
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 139,
-   "events": 131,
+   "found": 141,
+   "events": 132,
    "ok": true,
    "error": null
   },
   {
    "id": "immling",
    "name": "Immling Festival (Gut Immling)",
-   "found": 11,
+   "found": 1,
    "events": 1,
    "ok": true,
    "error": null
@@ -78,7 +78,7 @@
    "id": "lokschuppen",
    "name": "Ausstellungszentrum Lokschuppen Rosenheim",
    "found": 5,
-   "events": 2,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -109,8 +109,8 @@
   {
    "id": "wasserburg",
    "name": "Wasserburg am Inn",
-   "found": 27,
-   "events": 23,
+   "found": 28,
+   "events": 22,
    "ok": true,
    "error": null
   }
