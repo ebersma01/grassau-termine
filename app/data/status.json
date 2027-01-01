@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T13:30:43+01:00",
- "total": 2982,
+ "generated": "2027-01-01T13:58:01+01:00",
+ "total": 3003,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -11,9 +11,9 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
-   "id": "nuts",
-   "name": "NUTS – Die Kulturfabrik Traunstein",
-   "found": 1,
+   "id": "lokschuppen",
+   "name": "Ausstellungszentrum Lokschuppen Rosenheim",
+   "found": 5,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -37,16 +37,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1945,
-   "events": 1847,
+   "found": 1966,
+   "events": 1868,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1239,
-   "events": 1161,
+   "found": 1228,
+   "events": 1149,
    "ok": true,
    "error": null
   },
@@ -54,7 +54,7 @@
    "id": "dav-rosenheim",
    "name": "DAV Sektion Rosenheim",
    "found": 61,
-   "events": 8,
+   "events": 9,
    "ok": true,
    "error": null
   },
@@ -75,10 +75,10 @@
    "error": null
   },
   {
-   "id": "lokschuppen",
-   "name": "Ausstellungszentrum Lokschuppen Rosenheim",
-   "found": 5,
-   "events": 1,
+   "id": "nuts",
+   "name": "NUTS – Die Kulturfabrik Traunstein",
+   "found": 13,
+   "events": 11,
    "ok": true,
    "error": null
   },
@@ -94,7 +94,7 @@
    "id": "tiroler-festspiele",
    "name": "Tiroler Festspiele Erl",
    "found": 7,
-   "events": 2,
+   "events": 1,
    "ok": true,
    "error": null
   },
