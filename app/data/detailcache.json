@@ -1715,7 +1715,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797675080,
+"ts": 1798889806,
 "venue": "Gasthof Pfeiffenthaler"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bad-feilnbach/live-reportage-kanada-und-alaska-i401.2972561102.html": {
@@ -2751,6 +2751,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1798808279,
+"venue": "VHS Schulungszentrum"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/heizungserneuerung-welche-heizung-passt-zu-meinem-gebaeudeij-i312.3038891360.html": {
+"address": "83052 Bruckmühl",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798889806,
 "venue": "VHS Schulungszentrum"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/bruckmuehl/kabarett-mit-michl-mueller-limbo-of-life-i312.2965670681.html": {
@@ -5891,7 +5900,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungen & Brauchtum",
-"ts": 1797675080,
+"ts": 1798889806,
 "venue": "Evangelische Christuskirche"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/prien-am-chiemsee/stress-ueberforderung-wissen-das-beruehrt-i329.3020390408.html": {
@@ -6695,6 +6704,15 @@
 "ts": 1798283260,
 "venue": "Kultur- und Kongresszentrum"
 },
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/meisterkonzert-ramon-ortega-quero-oboe-zagreb-soloists-i221.3020944037.html": {
+"address": "Kuftsteiner Str. 4, 83022 Rosenheim",
+"cost": "72,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798889806,
+"venue": "Kultur- und Kongresszentrum"
+},
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/mondrose-kinderstueck-i221.3034003464.html": {
 "address": "Chiemseestr.8, 83022 Rosenheim",
 "cost": null,
@@ -6811,6 +6829,15 @@
 "pagetitle": "Veranstaltungen & Brauchtum",
 "ts": 1795699524,
 "venue": "Ballhaus Rosenheim - Stucksaal"
+},
+"http://veranstaltungen.chiemsee-alpenland.de/rosenheim/ramon-ortega-oboe-i268.2966661830.html": {
+"address": "Kufsteiner Straße 4, 83022 Rosenheim",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen & Brauchtum",
+"ts": 1798889806,
+"venue": "KULTUR+KONGRESS ZENTRUM ROSENHEIM, KUKO"
 },
 "http://veranstaltungen.chiemsee-alpenland.de/rosenheim/rian-weihnachtsshows-2026-i221.3037585488.html": {
 "address": "Kapuzinerweg, 83022 Rosenheim",
@@ -7988,7 +8015,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Stadt Wasserburg am Inn | Terminkalender |",
-"ts": 1797675080,
+"ts": 1798889806,
 "venue": null
 },
 "http://veranstaltungen.wasserburg.de/wasserburg-a-inn/die-geburtshilfe-an-der-romed-klinik-stellt-sich-vor-ed82a1d0b14f251a2fdb969cc73136e11.html": {
@@ -8448,6 +8475,15 @@
 "lng": null,
 "pagetitle": "Flohmarkt",
 "ts": 1798370349,
+"venue": null
+},
+"https://www.achental.com/event/gartenfest-mit-der-musikkapelle-woessen/?occurrence=240555": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Gartenfest mit der Musikkapelle Wössen",
+"ts": 1798889806,
 "venue": null
 },
 "https://www.achental.com/event/jahreskonzert-woessner-musikkapelle/?occurrence=240553": {
@@ -8915,7 +8951,7 @@
 "lat": 47.9647282,
 "lng": 12.5892504,
 "pagetitle": "Springbreak Zumba-Party",
-"ts": 1797675080,
+"ts": 1798889805,
 "venue": "k1 Kultur- und Veranstaltungszentrum"
 },
 "https://www.chiemsee-chiemgau.info/1aaa-muster-va-k1-64": {
@@ -9025,6 +9061,15 @@
 "pagetitle": "Abenteuer Römerzeit mit der Römergruppe LEG IX HISPANA",
 "ts": 1795691395,
 "venue": "Römermuseum Bedaium"
+},
+"https://www.chiemsee-chiemgau.info/abschlusskonzert-24-chiemgauer-musikfruehling": {
+"address": "Klosterweg 1, 83370 Seeon",
+"cost": "24 €",
+"lat": 47.9747,
+"lng": 12.448,
+"pagetitle": "Kloster Seeon; Kultur- und Bildungszentrum; Bezirk Oberbayern; 24. Chiemgauer Musikfrühling; Finale: Dahin! Dahin!",
+"ts": 1798889805,
+"venue": "Kloster Seeon, Festsaal"
 },
 "https://www.chiemsee-chiemgau.info/abschlusskonzert-gesang-1": {
 "address": "Hinterm Bichl 2, 83224 Grassau",
@@ -11870,6 +11915,15 @@
 "ts": 1795691396,
 "venue": "Alte Wache - Rathaus EG"
 },
+"https://www.chiemsee-chiemgau.info/gemeinde-grabenstaett-maimarkt": {
+"address": "83355 Grabenstätt",
+"cost": null,
+"lat": 47.84347743620868,
+"lng": 12.541954289340993,
+"pagetitle": "Gemeinde Grabenstätt:  Maimarkt",
+"ts": 1798889805,
+"venue": "Marktplatz Grabenstätt"
+},
 "https://www.chiemsee-chiemgau.info/gemeinde-grabenstaett-und-tsv-grabenstaett-kinderfasching": {
 "address": "Am Eichbergfeld 13a, 83355 Grabenstätt",
 "cost": null,
@@ -13085,6 +13139,15 @@
 "ts": 1795691397,
 "venue": "Christkindlmarkt Bühne"
 },
+"https://www.chiemsee-chiemgau.info/konzert-im-winkl": {
+"address": "Tiroler Straße 37, 83242 Reit im Winkl",
+"cost": "kostenlos",
+"lat": 47.67552,
+"lng": 12.46548,
+"pagetitle": "Konzert im Winkl",
+"ts": 1798889805,
+"venue": "Festsaal"
+},
 "https://www.chiemsee-chiemgau.info/konzertreihe-t-stone-jazz-3": {
 "address": "Ludwigstraße 10+12, 83278 Traunstein",
 "cost": null,
@@ -13712,7 +13775,7 @@
 "lat": 47.7074188,
 "lng": 12.4807517,
 "pagetitle": "Luftgewehrschießen für Gäste in Oberwössen",
-"ts": 1797675080,
+"ts": 1798889805,
 "venue": "Schützengesellschaft Hochwand Oberwössen"
 },
 "https://www.chiemsee-chiemgau.info/luftgewehrschiessen-in-unterwoessen-fuer-gaeste-2": {
@@ -13721,7 +13784,7 @@
 "lat": 47.7345388,
 "lng": 12.4596565,
 "pagetitle": "Luftgewehrschießen in Unterwössen für Gäste",
-"ts": 1797675080,
+"ts": 1798889805,
 "venue": "Schützenstüberl im Alten Bad, 1. Stock"
 },
 "https://www.chiemsee-chiemgau.info/madagaskar-alles-auf-anfang": {
@@ -14666,7 +14729,7 @@
 "lat": 47.8428,
 "lng": 12.5418,
 "pagetitle": "Pfarrei Grabenstätt: - Informationsabend - Erstkommunion 2027",
-"ts": 1797675080,
+"ts": 1798889805,
 "venue": "Pfarrkirche 'St. Maximilian'"
 },
 "https://www.chiemsee-chiemgau.info/pfarrei-grabenstaett-jahresschlussandacht": {

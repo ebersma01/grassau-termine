@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T13:58:01+01:00",
- "total": 3003,
+ "generated": "2027-01-02T12:36:46+01:00",
+ "total": 3001,
  "sources": [
   {
    "id": "herrenchiemsee-festspiele",
@@ -13,7 +13,7 @@
   {
    "id": "lokschuppen",
    "name": "Ausstellungszentrum Lokschuppen Rosenheim",
-   "found": 5,
+   "found": 1,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -37,16 +37,16 @@
   {
    "id": "chiemgau-tourismus",
    "name": "Chiemgau Tourismus (Landkreis Traunstein)",
-   "found": 1966,
-   "events": 1868,
+   "found": 1961,
+   "events": 1863,
    "ok": true,
    "error": null
   },
   {
    "id": "chiemsee-alpenland",
    "name": "Chiemsee-Alpenland (Prien, Bernau, Aschau, Rimsting …)",
-   "found": 1228,
-   "events": 1149,
+   "found": 1236,
+   "events": 1154,
    "ok": true,
    "error": null
   },
@@ -54,15 +54,15 @@
    "id": "dav-rosenheim",
    "name": "DAV Sektion Rosenheim",
    "found": 61,
-   "events": 9,
+   "events": 8,
    "ok": true,
    "error": null
   },
   {
    "id": "grassau-info",
    "name": "Tourist-Info Grassau & Rottau",
-   "found": 141,
-   "events": 132,
+   "found": 140,
+   "events": 131,
    "ok": true,
    "error": null
   },
